@@ -1,7 +1,7 @@
 # IFYS Reel template v2 – OpenMontage / HyperFrames (validated by Stephanie, 16/12/2026)
 From 18/12/2026, EVERY Reel (06:00 lieux, 14:00 activités, 18:00 saveurs) is built with this template,
 in "extreme quality": HyperFrames (the render engine of OpenMontage) – kinetic letter-by-letter titles,
-crossfades with varied entrances (zoom, slide, rise), slow Ken Burns on every photo, Story-style progress bar,
+cinematic transitions between every scene (zoom-through, whip pans with motion blur, light leaks, white flash, focus pull, film burn), cinema letterbox opening and closing, camera shake on the answer, motion-blur streak on each word, slow Ken Burns on every photo, Story-style progress bar,
 film grain + vignette, quiz cards that slide in, « RÉPONSE X ✓ » stamp, « On y va ? » end card.
 Structure (same game as before): hook « Devine… » → quiz A/B/C → N°1 = the answer → N°2…N°7 → « On y va ? ».
 One French word per screen + EN + ΕΛ, each screen ≥ 3.3 s. Total ≈ 30–37 s.

@@ -38,9 +38,41 @@ def add(kind, dur, **d):
     global t; S.append(dict(kind=kind, start=round(t, 2), dur=dur, **d)); t += dur
 add("hook", 4.5, **spec["hook"]); add("quiz", 4.2, **spec["quiz"])
 for i, it in enumerate(spec["items"]): add("item", 3.6 if i == 0 else 3.3, n=i + 1, reveal=(i == 0), **it)
-add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.45
+add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.6
 ENTR = [("opacity:0,scale:1.25", "opacity:1,scale:1"), ("opacity:0,x:140", "opacity:1,x:0"),
         ("opacity:0,y:160", "opacity:1,y:0"), ("opacity:0,scale:.86", "opacity:1,scale:1")]
+
+FX = ["zoom", "whipL", "leak", "flash", "whipR", "focus", "burn"]
+def transition(i, old, new, T):
+    k = FX[(i - 1) % len(FX)]; D = OV
+    if k == "zoom":
+        return [f'tl.to("{old}",{{scale:2.2,opacity:0,filter:"blur(10px)",duration:{D},ease:"power3.in"}},{T});',
+                f'tl.fromTo("{new}",{{scale:.55,opacity:0,filter:"blur(10px)"}},{{scale:1,opacity:1,filter:"blur(0px)",duration:{D*.75},ease:"power3.out"}},{T+D*.25});']
+    if k in ("whipL", "whipR"):
+        sg = -1 if k == "whipL" else 1
+        return [f'tl.to("{old}",{{x:{sg*900},skewX:{-sg*10},filter:"blur(22px)",opacity:.2,duration:{D*.6},ease:"power3.in"}},{T});',
+                f'tl.fromTo("{new}",{{x:{-sg*900},skewX:{sg*10},filter:"blur(22px)",opacity:0}},{{x:0,skewX:0,filter:"blur(0px)",opacity:1,duration:{D*.7},ease:"expo.out"}},{T+D*.3});']
+    if k == "leak":
+        return [f'tl.fromTo("#leak-warm",{{opacity:0}},{{opacity:.55,duration:{D*.5},ease:"power1.in"}},{T});',
+                f'tl.fromTo("#leak-1",{{opacity:0,x:-500}},{{opacity:.95,x:200,duration:{D*.8},ease:"sine.inOut"}},{T});',
+                f'tl.fromTo("#leak-2",{{opacity:0,x:400}},{{opacity:.85,x:-150,duration:{D*.9},ease:"sine.inOut"}},{T+.05});',
+                f'tl.fromTo("{new}",{{opacity:0,scale:1.08}},{{opacity:1,scale:1,duration:{D*.5},ease:"power2.out"}},{T+D*.45});',
+                f'tl.to("{old}",{{opacity:0,duration:{D*.4}}},{T+D*.45});',
+                f'tl.to(["#leak-warm","#leak-1","#leak-2"],{{opacity:0,duration:.45,ease:"power2.out"}},{T+D*.8});']
+    if k == "flash":
+        return [f'tl.to("{old}",{{filter:"brightness(2.6)",scale:1.06,duration:{D*.55},ease:"power2.in"}},{T});',
+                f'tl.fromTo("#flash",{{opacity:0}},{{opacity:1,duration:{D*.25},ease:"power2.in"}},{T+D*.35});',
+                f'tl.set("{old}",{{opacity:0}},{T+D*.6});',
+                f'tl.fromTo("{new}",{{opacity:0}},{{opacity:1,duration:.01}},{T+D*.6});',
+                f'tl.to("#flash",{{opacity:0,duration:.4,ease:"power2.out"}},{T+D*.6});']
+    if k == "focus":
+        return [f'tl.to("{old}",{{filter:"blur(28px)",scale:1.08,opacity:0,duration:{D},ease:"power1.in"}},{T});',
+                f'tl.fromTo("{new}",{{filter:"blur(28px)",scale:.94,opacity:0}},{{filter:"blur(0px)",scale:1,opacity:1,duration:{D*.9},ease:"power2.out"}},{T+D*.3});']
+    return [f'tl.fromTo("#burn-a",{{opacity:0,x:600}},{{opacity:1,x:-200,duration:{D*.6},ease:"power1.in"}},{T});',
+            f'tl.fromTo("#burn-b",{{opacity:0,x:700}},{{opacity:.9,x:-400,duration:{D*.7},ease:"power1.in"}},{T+.05});',
+            f'tl.set("{old}",{{opacity:0}},{T+D*.55});',
+            f'tl.fromTo("{new}",{{opacity:0}},{{opacity:1,duration:{D*.3}}},{T+D*.5});',
+            f'tl.to(["#burn-a","#burn-b"],{{opacity:0,duration:.45,ease:"power2.out"}},{T+D*.7});']
 
 def letters(txt, cls, idp):
     return "".join(f'<span class="ch {cls}" id="{idp}-{k}">{e(c) if c != " " else "&nbsp;"}</span>' for k, c in enumerate(txt))
@@ -77,9 +109,10 @@ for i, s in enumerate(S):
 <div class="trans" id="{sid}-tr"><span>EN · {e(s["en"])}</span><span>ΕΛ · {e(s["gr"])}</span></div>
 <div class="fact" id="{sid}-fact">{e(s.get("fact", ""))}</div></div>'''
         if s["reveal"]:
-            J.append(f'tl.from("#{sid}-stamp",{{scale:2.2,opacity:0,rotation:-12,duration:.45,ease:"back.out(2)"}},{b});'); b += .3
+            J.append(f'tl.from("#{sid}-stamp",{{scale:2.2,opacity:0,rotation:-12,duration:.45,ease:"back.out(2)"}},{b});')
+            J.append(f'tl.fromTo("#{sid}-bg",{{y:0}},{{y:14,duration:.05,yoyo:true,repeat:5,ease:"none"}},{b+.35});'); b += .3
         J += [f'tl.from("#{sid}-num",{{scale:0,duration:.45,ease:"back.out(2.2)"}},{b});',
-              f'tl.from("#{sid}-w .ch",{{yPercent:110,opacity:0,duration:.45,stagger:.03,ease:"power4.out"}},{b+.15});',
+              f'tl.from("#{sid}-w",{{x:-260,opacity:0,filter:"blur(18px)",skewX:-12,duration:.55,ease:"expo.out"}},{b+.15});',
               f'tl.from("#{sid}-tr",{{opacity:0,y:24,duration:.45}},{b+.6});',
               f'tl.from("#{sid}-fact",{{opacity:0,x:-30,duration:.45}},{b+.85});']
     else:
@@ -91,21 +124,24 @@ for i, s in enumerate(S):
               f'tl.from("#{sid}-chip",{{scale:.6,opacity:0,duration:.45,ease:"back.out(2)"}},{b+1.0});',
               f'tl.from("#{sid}-ifys",{{opacity:0,duration:.4}},{b+1.3});']
     H.append(f'<section id="{sid}" class="clip scene" data-start="{st}" data-duration="{du}" data-track-index="{1 + i % 2}">{inner}</section>')
-    a, z = ENTR[i % 4] if i else ("opacity:0", "opacity:1")
-    J.insert(0, f'tl.fromTo("#{sid}",{{{a}}},{{{z},duration:{OV if i else .01},ease:"power2.out"}},{st});')
+    if i: J += transition(i, f"#sc{i-1}", f"#{sid}", st)
     J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1.04,x:{-24 if i%2 else 24}}},{{scale:1.17,x:{24 if i%2 else -24},duration:{du},ease:"none"}},{st});')
 items = [s for s in S if s["kind"] == "item"]
 segs = "".join(f'<div class="seg"><div class="fill" id="seg{s["n"]}"></div></div>' for s in items)
 J += [f'tl.fromTo("#seg{s["n"]}",{{scaleX:0}},{{scaleX:1,duration:{s["dur"]},ease:"none"}},{s["start"]});' for s in items]
 steps = int(T * 12)
-J += [f'tl.from("#hud",{{opacity:0,duration:.4}},0.2);',
+J += [f'tl.fromTo("#lb-top",{{yPercent:0}},{{yPercent:-100,duration:.9,ease:"power3.inOut"}},0.15);',
+      f'tl.fromTo("#lb-bot",{{yPercent:0}},{{yPercent:100,duration:.9,ease:"power3.inOut"}},0.15);',
+      f'tl.to("#lb-top",{{yPercent:-62,duration:.8,ease:"power3.inOut"}},{T-1.4});',
+      f'tl.to("#lb-bot",{{yPercent:62,duration:.8,ease:"power3.inOut"}},{T-1.4});',
+      f'tl.from(".logo,.pin,.bar",{{opacity:0,duration:.4}},0.6);',
       f'tl.to("#grain",{{x:-40,y:-60,duration:{1/12:.4f},ease:"steps(1)",yoyo:true,repeat:{steps - 1}}},0);']
 CSS = open(HERE + "/style.css").read()
 page = f'''<!doctype html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>IFYS Reel</title>
 <script src="gsap.min.js"></script><style>{CSS}</style></head><body>
 <div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="{T}" data-fps="30">
 {"".join(H)}
-<div id="hud" class="clip" data-start="0" data-duration="{T}" data-track-index="5"><div class="vig"></div><div class="grainbox"><div id="grain"></div></div><div class="logo">IFY<i>S</i></div><div class="pin">📍 {e(spec["location"])}</div><div class="bar">{segs}</div></div>
+<div id="hud" class="clip" data-start="0" data-duration="{T}" data-track-index="5"><div class="vig"></div><div class="grainbox"><div id="grain"></div></div><div id="leak-warm"></div><div id="leak-1" class="leak"></div><div id="leak-2" class="leak l2"></div><div id="burn-a" class="burn"></div><div id="burn-b" class="burn b2"></div><div id="flash"></div><div id="lb-top" class="lb"></div><div id="lb-bot" class="lb bot"></div><div class="logo">IFY<i>S</i></div><div class="pin">📍 {e(spec["location"])}</div><div class="bar">{segs}</div></div>
 </div>
 <script>window.__timelines=window.__timelines||{{}};const tl=gsap.timeline({{paused:true}});
 {chr(10).join(J)}

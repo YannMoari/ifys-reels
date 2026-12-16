@@ -37,3 +37,11 @@ body{margin:0;background:#000}
 .vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.45) 100%)}
 .grainbox{position:absolute;inset:0;overflow:hidden;opacity:.07;mix-blend-mode:overlay}
 #grain{position:absolute;left:-100px;top:-100px;width:1280px;height:2120px;background:url(grain.png);background-size:512px 512px}
+#leak-warm{position:absolute;inset:-200px;background:rgba(255,150,60,.55);mix-blend-mode:screen;opacity:0}
+.leak{position:absolute;left:-700px;top:-300px;width:2400px;height:2400px;background:radial-gradient(circle at 40% 45%,rgba(255,214,140,1) 0%,rgba(255,140,60,.6) 25%,rgba(255,90,40,0) 55%);mix-blend-mode:screen;opacity:0}
+.leak.l2{left:-300px;top:400px;background:radial-gradient(circle at 60% 50%,rgba(255,240,200,1) 0%,rgba(255,170,90,.5) 22%,rgba(255,120,60,0) 50%)}
+.burn{position:absolute;left:200px;top:-400px;width:2600px;height:2800px;background:radial-gradient(circle at 30% 50%,rgba(255,200,90,1) 0%,rgba(230,90,20,.85) 30%,rgba(120,20,0,0) 60%);opacity:0}
+.burn.b2{top:200px;background:radial-gradient(circle at 35% 45%,rgba(255,240,180,1) 0%,rgba(255,120,30,.7) 25%,rgba(160,30,0,0) 55%)}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+.lb{position:absolute;left:0;right:0;top:0;height:960px;background:#000}
+.lb.bot{top:960px}
