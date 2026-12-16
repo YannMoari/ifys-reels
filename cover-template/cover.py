@@ -1,52 +1,66 @@
 #!/usr/bin/env python3
-"""IFYS Reel cover: photo on top, navy band with the place, so the Instagram grid reads like a catalogue.
-   python3 cover-template/cover.py spec.json   (spec: see README.md)"""
+"""IFYS Reel cover « le rêve » – sell a piece of France while teaching French.
+Photo fades into night blue; one French dream phrase, its pronunciation for English speakers, English · Greek.
+Top: location pill + mini France with the pin. Numbered set 1/3 · 2/3 · 3/3 so a grid row = one place.
+   python3 cover-template/cover.py spec.json   (one object or a list; see README.md)"""
 import json, sys, os, math
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'map-template'))
 import mapcard as M
 import cairocffi as cairo
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw, ImageOps, ImageFilter
 
-SLOTS = {'lieux': ('LIEUX', (0.965, 0.937, 0.890), M.NAVY), 'activites': ('ACTIVITÉS', M.TEAL, (1, 1, 1)),
-         'saveurs': ('SAVEURS', M.RED, (1, 1, 1)), 'marche': ('LE MARCHÉ', (0.788, 0.604, 0.18), M.NAVY),
-         'famille': ('EN FAMILLE', (0.11, 0.55, 0.45), (1, 1, 1)), 'insolite': ('INSOLITE', (0.5, 0.3, 0.7), (1, 1, 1))}
-W, H, BAND = 1080, 1920, 1150
+NIGHT = (0.07, 0.13, 0.23)
+SLOTS = {'lieux': 'LIEUX', 'activites': 'ACTIVITÉS', 'saveurs': 'SAVEURS', 'marche': 'LE MARCHÉ',
+         'famille': 'EN FAMILLE', 'insolite': 'INSOLITE'}
+W, H, PH = 1080, 1920, 1300
+CREAM = (246, 239, 227, 255)
 
-def cover(spec):
-    photo = Image.open(spec['photo']).convert('RGB')
-    if spec.get('crop'): photo = photo.crop(tuple(spec['crop']))
-    photo = ImageOps.fit(photo, (W, BAND), centering=(0.5, spec.get('focus_y', 0.5)))
-    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); ctx = cairo.Context(surf)
-    ctx.set_source_rgb(*M.NAVY); ctx.paint()
-    # mini France with the pin (right of the first band row)
-    P = M.Proj(-5.2, 9.6, 41.3, 51.1, (800, BAND + 40, 1030, BAND + 250))
-    ctx.new_path()
+def fit_font(d, text, name, weight, size, maxw, minsize=40):
+    while size > minsize and d.textlength(text, font=M.font(name, size, weight)) > maxw: size -= 3
+    return M.font(name, size, weight)
+
+def cover(s):
+    photo = Image.open(s['photo']).convert('RGB')
+    if s.get('crop'): photo = photo.crop(tuple(s['crop']))
+    photo = ImageOps.fit(photo, (W, PH), centering=(0.5, s.get('focus_y', 0.5)))
+    img = Image.new('RGB', (W, H), tuple(int(v * 255) for v in NIGHT)); img.paste(photo, (0, 0))
+    # soft fade photo -> night (bottom 420 px of the photo)
+    fade = Image.new('L', (1, 420)); [fade.putpixel((0, i), int(255 * (i / 419) ** 1.6)) for i in range(420)]
+    night = Image.new('RGB', (W, 420), tuple(int(v * 255) for v in NIGHT))
+    img.paste(night, (0, PH - 420), fade.resize((W, 420)))
+    # top shade for the pill/map legibility
+    top = Image.new('L', (1, 520)); [top.putpixel((0, i), int(150 * (1 - i / 519) ** 2)) for i in range(520)]
+    img.paste(Image.new('RGB', (W, 520), (8, 14, 26)), (0, 0), top.resize((W, 520)))
+    # mini France with the pin (cairo, top right inside the 3:4 grid crop)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, 260, 260); ctx = cairo.Context(surf)
+    P = M.Proj(-5.2, 9.6, 41.3, 51.1, (20, 20, 240, 240))
     for f in M.load('metropole.geojson')['features']: M.poly_path(ctx, P, M.rings(f['geometry']))
-    ctx.set_source_rgba(1, 1, 1, 0.14); ctx.fill_preserve(); ctx.set_source_rgba(1, 1, 1, 0.9); ctx.set_line_width(2.5); ctx.stroke()
-    x, y = P(spec['lon'], spec['lat'])
-    ctx.arc(x, y, 22, 0, 2 * math.pi); ctx.set_source_rgba(*M.RED, 0.35); ctx.fill()
-    ctx.arc(x, y, 11, 0, 2 * math.pi); ctx.set_source_rgb(*M.RED); ctx.fill()
-    ctx.arc(x, y, 11, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(3); ctx.stroke()
-    img = M.surface_to_pil(surf).convert('RGB'); img.paste(photo, (0, 0))
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, BAND - 8, W, BAND], fill=M.rgb(M.RED))
-    label, bg, fg = SLOTS[spec['slot']]
-    if spec.get('part'): label = f"{label} · {spec['part']}"
-    M.tag(d, 70, BAND + 115, label, M.font('Montserrat.ttf', 44, 'Black'), M.rgb(bg), M.rgb(fg), pad=(30, 16), anchor='left')
-    if spec.get('date_label'):
-        d.text((72, BAND + 200), spec['date_label'], font=M.font('Montserrat.ttf', 34, 'SemiBold'), fill=(255, 255, 255, 190), anchor='lm')
-    name = spec['place']; size = 120
-    while size > 60 and d.textlength(name, font=M.font('Playfair.ttf', size, 'Black')) > W - 120: size -= 4
-    M.text_c(d, (W / 2, BAND + 345), name, M.font('Playfair.ttf', size, 'Black'), (255, 255, 255, 255))
-    sub = spec.get('sub', '')
-    f = M.font('Montserrat.ttf', 38, 'Bold'); tw = d.textlength(sub, font=f); x0 = W / 2 - (tw + 46) / 2
-    d.ellipse([x0, BAND + 432, x0 + 26, BAND + 458], fill=M.rgb(M.RED))
-    d.text((x0 + 46, BAND + 445), sub, font=f, fill=M.rgb((0.965, 0.937, 0.890)), anchor='lm')
-    d.text((W / 2, BAND + 690), 'IFYS · @ifys_nicosia', font=M.font('Montserrat.ttf', 28, 'Bold'), fill=(255, 255, 255, 150), anchor='mm')
-    img.save(spec['out'], quality=92)
-    return spec['out']
+    ctx.set_source_rgba(1, 1, 1, 0.18); ctx.fill_preserve(); ctx.set_source_rgba(1, 1, 1, 0.95); ctx.set_line_width(3); ctx.stroke()
+    x, y = P(s['lon'], s['lat'])
+    ctx.arc(x, y, 20, 0, 2 * math.pi); ctx.set_source_rgba(*M.RED, 0.4); ctx.fill()
+    ctx.arc(x, y, 10, 0, 2 * math.pi); ctx.set_source_rgb(*M.RED); ctx.fill()
+    ctx.arc(x, y, 10, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(3); ctx.stroke()
+    mp = M.surface_to_pil(surf); img.paste(mp, (790, 250), mp)
+    d = ImageDraw.Draw(img, 'RGBA')
+    # location pill (top left)
+    fl = M.font('Montserrat.ttf', 34, 'Bold'); loc = s['loc']
+    tw = d.textlength(loc, font=fl); d.rounded_rectangle([60, 280, 60 + tw + 92, 352], radius=36, fill=(255, 255, 255, 235))
+    d.ellipse([84, 302, 112, 330], fill=M.rgb(M.RED)); d.text((126, 316), loc, font=fl, fill=M.rgb(M.NAVY), anchor='lm')
+    # bottom block (inside the grid crop: y < 1680)
+    lab = f"{s.get('part', '')}  ·  {SLOTS[s['slot']]}".strip(' ·')
+    M.text_c(d, (W / 2, 1150), lab, M.font('Montserrat.ttf', 34, 'ExtraBold'), (255, 255, 255, 210))
+    d.line([W / 2 - 40, 1185, W / 2 + 40, 1185], fill=M.rgb(M.RED), width=4)
+    tf = fit_font(d, s['fr'], 'Playfair.ttf', 'Black', 112, W - 110)
+    M.text_c(d, (W / 2, 1290), s['fr'], tf, CREAM)
+    if s.get('say'):
+        M.text_c(d, (W / 2, 1395), '/ ' + s['say'] + ' /', fit_font(d, '/ ' + s['say'] + ' /', 'Montserrat.ttf', 'Medium', 38, W - 140, 28), (255, 205, 196, 255))
+    M.text_c(d, (W / 2, 1480), s['en'], fit_font(d, s['en'], 'NotoSans.ttf', 'SemiBold', 40, W - 140, 28), (255, 255, 255, 235))
+    M.text_c(d, (W / 2, 1540), s['gr'], fit_font(d, s['gr'], 'NotoSans.ttf', 'Medium', 36, W - 140, 26), (255, 255, 255, 185))
+    M.text_c(d, (W / 2, 1625), 'IFYS · @ifys_nicosia', M.font('Montserrat.ttf', 26, 'Bold'), (255, 255, 255, 130))
+    img.save(s['out'], quality=92)
+    return s['out']
 
 if __name__ == '__main__':
-    specs = json.load(open(sys.argv[1]))
-    for s in (specs if isinstance(specs, list) else [specs]): print(cover(s))
+    sp = json.load(open(sys.argv[1]))
+    for s in (sp if isinstance(sp, list) else [sp]): print(cover(s))

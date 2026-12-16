@@ -1,6 +1,6 @@
 # IFYS Reel cover – the grid as a catalogue
 
-Every Reel gets a custom cover (Instagram `instagram_create_video_post` → `cover_url`, a public JPEG):
+Every Reel gets a custom « rêve » cover (Instagram instagram_create_video_post → cover_url, a public JPEG): the photo fades into night blue; top: location pill + mini France with the pin; bottom: « 1/3 · LIEUX », ONE French dream phrase that sells the place AND teaches (« Un café au Flore », « Un macaron, s’il vous plaît »), its pronunciation for English speakers / uhn ka-FAY oh FLOR /, then English and natural Greek. Fields: fr, say, en, gr, loc, part, slot, lat, lon, photo.
 photo on top, navy band with the slot label (LIEUX / ACTIVITÉS / SAVEURS / LE MARCHÉ / EN FAMILLE / INSOLITE),
 the series line, the place name, « ● département · anchor », and a mini France with the red pin.
 The band sits inside the grid's 3:4 crop, so on the profile grid each day = one row of 3 tiles of the same place.
