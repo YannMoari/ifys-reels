@@ -1,7 +1,7 @@
 {
  "location": "Saint-Germain-des-Prés",
  "series": "PARIS · QUARTIER PAR QUARTIER",
- "music": "/tmp/aud/m1800.mp3",
+ "music": "",
  "hook": {
   "img": "https://images.unsplash.com/photo-1763297014734-e2ac58a6f3c0?fm=jpg&q=88&w=2000",
   "l1": "Devine",
@@ -21,7 +21,7 @@
  },
  "cards": [
   {
-   "img": "/tmp/maps/answer.jpg",
+   "img": "../stories/2026-12-17/08h58-map.jpg",
    "after": "answer",
    "dur": 2.8
   }
