@@ -1,0 +1,15 @@
+# IFYS Reel template v2 – OpenMontage / HyperFrames (validated by Stephanie, 16/12/2026)
+From 18/12/2026, EVERY Reel (06:00 lieux, 14:00 activités, 18:00 saveurs) is built with this template,
+in "extreme quality": HyperFrames (the render engine of OpenMontage) – kinetic letter-by-letter titles,
+crossfades with varied entrances (zoom, slide, rise), slow Ken Burns on every photo, Story-style progress bar,
+film grain + vignette, quiz cards that slide in, « RÉPONSE X ✓ » stamp, « On y va ? » end card.
+Structure (same game as before): hook « Devine… » → quiz A/B/C → N°1 = the answer → N°2…N°7 → « On y va ? ».
+One French word per screen + EN + ΕΛ, each screen ≥ 3.3 s. Total ≈ 30–37 s.
+
+Build:  python3 reel.py spec.json "OUT/IFYS dd-mm hhhmm Reel xxx.mp4"   (≈ 4 min; Node ≥ 22, ffmpeg, Pillow)
+Spec:   see example-2026-12-17-1400.json (Saint-Germain, activités). 5–7 items.
+Photos: only sharp, high-resolution (≥ 1600 px) free photos – Unsplash (images.unsplash.com/photo-…?fm=jpg&q=88&w=2000),
+        Pexels, Wikimedia Commons – whose description names the exact place/subject. LOOK at each photo first.
+Music:  local audio file (royalty-free, matching the region; credit it in the caption). Optional.
+Check:  the script prints the contact sheet path – LOOK at it (text readable, nothing cut off, subject visible)
+        before using the Reel; fix the spec and rebuild if needed.

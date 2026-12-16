@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""IFYS Reel template v2 – OpenMontage / HyperFrames render path (validated by Stephanie 16/12/2026).
+
+Usage:  python3 reel.py spec.json OUT.mp4
+Needs:  Node >= 22 (npx), ffmpeg, Pillow, curl. HyperFrames is fetched by `npx -y hyperframes`
+        (the engine of OpenMontage, https://github.com/calesthio/OpenMontage).
+Spec (see example-2026-12-17-1400.json):
+  location, series, music (local file, optional), hook{img,l1,l2,sub}, quiz{img,q,sub,options[3],answer},
+  items[{img,fr,en,gr,fact}] (3–8; the FIRST item is the quiz answer), end{img,title,sub,chip,small}
+  img = local path or https URL (Unsplash/Pexels/Wikimedia, free licence). Portrait or landscape both work.
+Steps: builds a HyperFrames project, lints, takes a contact sheet (look at it!), renders 1080x1920 30 fps,
+       mixes the music (fade in/out), compresses under 7.5 MB.
+"""
+import json, os, sys, shutil, subprocess, html, hashlib
+from PIL import Image
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+spec = json.load(open(sys.argv[1])); OUT = os.path.abspath(sys.argv[2])
+W = os.path.join(os.path.dirname(OUT) or ".", "hf_" + os.path.splitext(os.path.basename(OUT))[0].replace(" ", "_"))
+shutil.rmtree(W, ignore_errors=True); os.makedirs(W + "/assets"); shutil.copytree(HERE + "/fonts", W + "/fonts")
+for f in ("gsap.min.js", "grain.png"): shutil.copy(f"{HERE}/{f}", W)
+e = html.escape
+
+def img(src, name):
+    p = f"{W}/assets/{name}.jpg"
+    if src.startswith("http"):
+        raw = p + ".raw"
+        subprocess.run(["curl", "-sL", "-m", "60", "-A", "IFYSReels/2.0 (ifysnicosia@gmail.com)", "-o", raw, src], check=True)
+    else:
+        raw = src
+    im = Image.open(raw).convert("RGB"); s = 2200 / max(im.size)
+    if s < 1: im = im.resize((int(im.width * s), int(im.height * s)))
+    im.save(p, quality=88)
+    return f"assets/{name}.jpg"
+
+S = []; t = 0.0
+def add(kind, dur, **d):
+    global t; S.append(dict(kind=kind, start=round(t, 2), dur=dur, **d)); t += dur
+add("hook", 4.5, **spec["hook"]); add("quiz", 4.2, **spec["quiz"])
+for i, it in enumerate(spec["items"]): add("item", 3.6 if i == 0 else 3.3, n=i + 1, reveal=(i == 0), **it)
+add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.45
+ENTR = [("opacity:0,scale:1.25", "opacity:1,scale:1"), ("opacity:0,x:140", "opacity:1,x:0"),
+        ("opacity:0,y:160", "opacity:1,y:0"), ("opacity:0,scale:.86", "opacity:1,scale:1")]
+
+def letters(txt, cls, idp):
+    return "".join(f'<span class="ch {cls}" id="{idp}-{k}">{e(c) if c != " " else "&nbsp;"}</span>' for k, c in enumerate(txt))
+
+H = []; J = []
+for i, s in enumerate(S):
+    sid = f"sc{i}"; st = max(0, s["start"] - (OV if i else 0)); du = s["dur"] + (OV if i else 0)
+    src = img(s["img"], sid)
+    inner = f'<div class="bg" id="{sid}-bg" style="background-image:url({src})"></div><div class="shade"></div>'
+    b = st + (OV if i else 0) + 0.05
+    if s["kind"] in ("hook", "end"): inner += '<div class="dim"></div>'
+    if s["kind"] == "hook":
+        inner += f'''<div class="txt top-txt"><div class="chip" id="{sid}-chip">{e(spec["series"])}</div>
+<div class="line" id="{sid}-l1">{letters(s["l1"], "big", sid + "a")}</div><div class="line" id="{sid}-l2">{letters(s["l2"], "big", sid + "b")}</div>
+<div class="sub" id="{sid}-sub">{e(s["sub"])}</div></div>'''
+        J += [f'tl.from("#{sid}-chip",{{y:30,opacity:0,duration:.5,ease:"power3.out"}},{b+.1});',
+              f'tl.from("#{sid}-l1 .ch",{{yPercent:120,opacity:0,rotation:8,duration:.5,stagger:.035,ease:"back.out(1.8)"}},{b+.3});',
+              f'tl.from("#{sid}-l2 .ch",{{yPercent:120,opacity:0,rotation:8,duration:.5,stagger:.035,ease:"back.out(1.8)"}},{b+.6});',
+              f'tl.from("#{sid}-sub",{{opacity:0,y:20,duration:.5}},{b+1.2});',
+              f'tl.to("#{sid}-l2",{{scale:1.06,duration:.25,yoyo:true,repeat:1,ease:"power1.inOut"}},{b+2.6});']
+    elif s["kind"] == "quiz":
+        inner = inner.replace('class="bg"', 'class="bg blur"')
+        opts = "".join(f'<div class="opt" id="{sid}-o{k}"><b>{L}</b>{e(o)}</div>' for k, (L, o) in enumerate(zip("ABC", s["options"])))
+        inner += f'''<div class="txt mid-txt"><div class="mask"><div class="q" id="{sid}-q">{e(s["q"])}</div></div>
+<div class="sub" id="{sid}-sub">{e(s["sub"])}</div><div class="opts">{opts}</div>
+<div class="sub strong" id="{sid}-cta">Réponds en commentaire : A, B ou C ?</div></div>'''
+        J += [f'tl.from("#{sid}-q",{{yPercent:110,duration:.6,ease:"power4.out"}},{b});', f'tl.from("#{sid}-sub",{{opacity:0,duration:.4}},{b+.4});']
+        J += [f'tl.from("#{sid}-o{k}",{{x:-90,opacity:0,duration:.45,ease:"back.out(1.6)"}},{b+.7+k*.18});' for k in range(3)]
+        J += [f'tl.from("#{sid}-cta",{{opacity:0,y:20,duration:.4}},{b+1.5});']
+    elif s["kind"] == "item":
+        rv = f'<div class="stamp" id="{sid}-stamp">RÉPONSE {e(spec["quiz"]["answer"])} ✓</div>' if s["reveal"] else ""
+        inner += f'''<div class="txt low-txt">{rv}<div class="num" id="{sid}-num">N°{s["n"]}</div>
+<div class="line" id="{sid}-w">{letters(s["fr"], "word", sid + "w")}</div>
+<div class="trans" id="{sid}-tr"><span>EN · {e(s["en"])}</span><span>ΕΛ · {e(s["gr"])}</span></div>
+<div class="fact" id="{sid}-fact">{e(s.get("fact", ""))}</div></div>'''
+        if s["reveal"]:
+            J.append(f'tl.from("#{sid}-stamp",{{scale:2.2,opacity:0,rotation:-12,duration:.45,ease:"back.out(2)"}},{b});'); b += .3
+        J += [f'tl.from("#{sid}-num",{{scale:0,duration:.45,ease:"back.out(2.2)"}},{b});',
+              f'tl.from("#{sid}-w .ch",{{yPercent:110,opacity:0,duration:.45,stagger:.03,ease:"power4.out"}},{b+.15});',
+              f'tl.from("#{sid}-tr",{{opacity:0,y:24,duration:.45}},{b+.6});',
+              f'tl.from("#{sid}-fact",{{opacity:0,x:-30,duration:.45}},{b+.85});']
+    else:
+        inner += f'''<div class="txt mid-txt"><div class="line" id="{sid}-w">{letters(s["title"], "big gold", sid + "e")}</div>
+<div class="sub" id="{sid}-sub">{e(s["sub"])}</div><div class="chip" id="{sid}-chip">{e(s["chip"])}</div>
+<div class="sub small" id="{sid}-ifys">{e(s["small"])}</div></div>'''
+        J += [f'tl.from("#{sid}-w .ch",{{yPercent:120,opacity:0,rotation:-8,duration:.55,stagger:.04,ease:"back.out(1.8)"}},{b+.1});',
+              f'tl.from("#{sid}-sub",{{opacity:0,duration:.4}},{b+.7});',
+              f'tl.from("#{sid}-chip",{{scale:.6,opacity:0,duration:.45,ease:"back.out(2)"}},{b+1.0});',
+              f'tl.from("#{sid}-ifys",{{opacity:0,duration:.4}},{b+1.3});']
+    H.append(f'<section id="{sid}" class="clip scene" data-start="{st}" data-duration="{du}" data-track-index="{1 + i % 2}">{inner}</section>')
+    a, z = ENTR[i % 4] if i else ("opacity:0", "opacity:1")
+    J.insert(0, f'tl.fromTo("#{sid}",{{{a}}},{{{z},duration:{OV if i else .01},ease:"power2.out"}},{st});')
+    J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1.04,x:{-24 if i%2 else 24}}},{{scale:1.17,x:{24 if i%2 else -24},duration:{du},ease:"none"}},{st});')
+items = [s for s in S if s["kind"] == "item"]
+segs = "".join(f'<div class="seg"><div class="fill" id="seg{s["n"]}"></div></div>' for s in items)
+J += [f'tl.fromTo("#seg{s["n"]}",{{scaleX:0}},{{scaleX:1,duration:{s["dur"]},ease:"none"}},{s["start"]});' for s in items]
+steps = int(T * 12)
+J += [f'tl.from("#hud",{{opacity:0,duration:.4}},0.2);',
+      f'tl.to("#grain",{{x:-40,y:-60,duration:{1/12:.4f},ease:"steps(1)",yoyo:true,repeat:{steps - 1}}},0);']
+CSS = open(HERE + "/style.css").read()
+page = f'''<!doctype html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920"><title>IFYS Reel</title>
+<script src="gsap.min.js"></script><style>{CSS}</style></head><body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="{T}" data-fps="30">
+{"".join(H)}
+<div id="hud" class="clip" data-start="0" data-duration="{T}" data-track-index="5"><div class="vig"></div><div class="grainbox"><div id="grain"></div></div><div class="logo">IFY<i>S</i></div><div class="pin">📍 {e(spec["location"])}</div><div class="bar">{segs}</div></div>
+</div>
+<script>window.__timelines=window.__timelines||{{}};const tl=gsap.timeline({{paused:true}});
+{chr(10).join(J)}
+window.__timelines["main"]=tl;</script></body></html>'''
+open(W + "/index.html", "w").write(page)
+run = lambda *a: subprocess.run(["npx", "-y", "hyperframes", *a], cwd=W, check=True)
+run("lint")
+mids = ",".join(str(round(s["start"] + s["dur"] * 0.6, 2)) for s in S)
+run("snapshot", "--at", mids, "--no-end", "-o", W + "/snap")
+print("CONTACT SHEET (look at it):", W + "/snap/contact-sheet.jpg")
+run("render", "-o", W + "/raw.mp4", "-w", "2")
+music = spec.get("music")
+for crf in (22, 24, 26, 28, 30):
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", W + "/raw.mp4"]
+    if music and os.path.exists(music):
+        cmd += ["-stream_loop", "-1", "-i", music, "-filter_complex",
+                f"[1:a]atrim=2:{T+2},asetpts=PTS-STARTPTS,afade=t=in:d=1,afade=t=out:st={T-1.5}:d=1.5[a]", "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
+    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-t", str(T), OUT]
+    subprocess.run(cmd, check=True)
+    if os.path.getsize(OUT) < 7.5e6: break
+print("REEL:", OUT, round(os.path.getsize(OUT) / 1e6, 1), "MB", T, "s")

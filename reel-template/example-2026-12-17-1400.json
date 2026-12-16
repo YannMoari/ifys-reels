@@ -1,0 +1,11 @@
+{"location":"Saint-Germain-des-Prés","series":"PARIS · QUARTIER PAR QUARTIER","music":"",
+"hook":{"img":"https://images.unsplash.com/photo-1748522124582-1ff74e735f47?fm=jpg&q=88&w=2000","l1":"Devine","l2":"l'activité !","sub":"Guess the activity · Μάντεψε τη δραστηριότητα"},
+"quiz":{"img":"https://images.unsplash.com/photo-1783691936680-da9ea5a11b73?fm=jpg&q=88&w=2000","q":"Sur le bassin, les enfants poussent…","sub":"On the pond, kids push… · Στη λίμνη, τα παιδιά σπρώχνουν…","options":["des vélos","des voiliers","des trains"],"answer":"B"},
+"items":[
+{"img":"https://images.unsplash.com/photo-1783691936680-da9ea5a11b73?fm=jpg&q=88&w=2000","fr":"les voiliers","en":"toy sailboats","gr":"ιστιοφόρα","fact":"Depuis 1927 au grand bassin"},
+{"img":"https://images.unsplash.com/photo-1785774019535-2cdfe6cf726d?fm=jpg&q=88&w=2000","fr":"la chaise","en":"chair","gr":"καρέκλα","fact":"Les célèbres chaises vertes"},
+{"img":"https://images.unsplash.com/photo-1779285262920-8c096f0878b2?fm=jpg&q=88&w=2000","fr":"le jardin","en":"garden","gr":"κήπος","fact":"Le Luxembourg, entrée gratuite"},
+{"img":"https://images.unsplash.com/photo-1791802026109-e7cb42f36d1c?fm=jpg&q=88&w=2000","fr":"le livre","en":"book","gr":"βιβλίο","fact":"Les bouquinistes de la Seine"},
+{"img":"https://images.unsplash.com/photo-1686317508857-3b91999d6ec8?fm=jpg&q=88&w=2000","fr":"la terrasse","en":"terrace","gr":"βεράντα","fact":"Le vrai sport du quartier"},
+{"img":"https://images.unsplash.com/photo-1639149732680-90a59b93e7d8?fm=jpg&q=88&w=2000","fr":"le pont","en":"bridge","gr":"γέφυρα","fact":"Le pont des Arts au coucher du soleil"}],
+"end":{"img":"https://images.unsplash.com/photo-1577056922428-a511301a562d?fm=jpg&q=88&w=2000","title":"On y va ?","sub":"Shall we go? · Πάμε;","chip":"Jeudi prochain : épisode 2","small":"Learn French in Nicosia · IFYS"}}
