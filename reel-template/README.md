@@ -13,3 +13,13 @@ Photos: only sharp, high-resolution (≥ 1600 px) free photos – Unsplash (imag
 Music:  local audio file (royalty-free, matching the region; credit it in the caption). Optional.
 Check:  the script prints the contact sheet path – LOOK at it (text readable, nothing cut off, subject visible)
         before using the Reel; fix the spec and rebuild if needed.
+
+## Vocabulary screens « image first » (Stephanie, 16/12 22:35 – replaces the old N° screen)
+Goal: someone who does not care about French must want to travel. The PHOTO dominates.
+- Each item: 1 s of almost bare photo, then a small signature: « N°n » + « 📍 exact place on the photo », the French word with
+  its article colour-coded by gender (le/un = blue ♂, la/une = red ♀, les/des = gold), one line « / pronunciation for English speakers / »,
+  one line « English · Greek ». Then the text folds away (meta disappears, block shrinks) so the photo ends bare.
+- The text goes automatically into the calmest band of the photo (sky/water → top, busy top → bottom) – override with "zone":"top"|"low".
+- Item fields: fr (with article), say (« luh POHN »), en, gr (with article), place (short!), fact, phrase/phrase_en/phrase_gr
+  (fact and phrase are NOT shown on screen – put them in the caption: « 💬 On se retrouve sur le pont ? = Meet me on the bridge? »).
+- Items last 4.4 s (first 4.8 s). Example: example-2026-12-17-1400.json.

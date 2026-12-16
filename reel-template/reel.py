@@ -33,11 +33,21 @@ def img(src, name):
     im.save(p, quality=88)
     return f"assets/{name}.jpg"
 
+from PIL import ImageFilter, ImageStat
+def calm_zone(path):
+    """'top' or 'low': which text band of the 9:16 frame has the least detail (sky, water, ground)."""
+    im = Image.open(path).convert("L"); k = max(1200 / im.width, 2040 / im.height)
+    im = im.resize((int(im.width * k), int(im.height * k)))
+    l, t0 = (im.width - 1200) // 2 + 60, (im.height - 2040) // 2 + 60
+    im = im.crop((l, t0, l + 1080, t0 + 1920)).resize((270, 480)).filter(ImageFilter.FIND_EDGES)
+    top = ImageStat.Stat(im.crop((0, 78, 270, 200))).mean[0]; low = ImageStat.Stat(im.crop((0, 285, 270, 390))).mean[0]
+    return "top" if top < low * 0.8 else "low"
+
 S = []; t = 0.0
 def add(kind, dur, **d):
     global t; S.append(dict(kind=kind, start=round(t, 2), dur=dur, **d)); t += dur
 add("hook", 4.5, **spec["hook"]); add("quiz", 4.2, **spec["quiz"])
-for i, it in enumerate(spec["items"]): add("item", 3.6 if i == 0 else 3.3, n=i + 1, reveal=(i == 0), **it)
+for i, it in enumerate(spec["items"]): add("item", 4.8 if i == 0 else 4.4, n=i + 1, reveal=(i == 0), **it)
 add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.6
 ENTR = [("opacity:0,scale:1.25", "opacity:1,scale:1"), ("opacity:0,x:140", "opacity:1,x:0"),
         ("opacity:0,y:160", "opacity:1,y:0"), ("opacity:0,scale:.86", "opacity:1,scale:1")]
@@ -74,6 +84,15 @@ def transition(i, old, new, T):
             f'tl.fromTo("{new}",{{opacity:0}},{{opacity:1,duration:{D*.3}}},{T+D*.5});',
             f'tl.to(["#burn-a","#burn-b"],{{opacity:0,duration:.45,ease:"power2.out"}},{T+D*.7});']
 
+GL = {"m": "masculin · ♂", "f": "féminin · ♀", "p": "pluriel", "n": ""}
+def split_art(fr, g=None):
+    import re
+    m = re.match(r"^(les|des|une|un|le|la)\s+(.*)$|^(l['’])(.*)$", fr, re.I)
+    if not m: return "", fr, (g or "n")
+    a = m.group(1) or m.group(3); rest = m.group(2) if m.group(1) else m.group(4); k = a.lower().replace("’", "'")
+    gg = g or {"le": "m", "un": "m", "la": "f", "une": "f", "les": "p", "des": "p"}.get(k, "n")
+    return a, rest, gg
+
 def letters(txt, cls, idp):
     return "".join(f'<span class="ch {cls}" id="{idp}-{k}">{e(c) if c != " " else "&nbsp;"}</span>' for k, c in enumerate(txt))
 
@@ -104,17 +123,28 @@ for i, s in enumerate(S):
         J += [f'tl.from("#{sid}-cta",{{opacity:0,y:20,duration:.4}},{b+1.5});']
     elif s["kind"] == "item":
         rv = f'<div class="stamp" id="{sid}-stamp">RÉPONSE {e(spec["quiz"]["answer"])} ✓</div>' if s["reveal"] else ""
-        inner += f'''<div class="txt low-txt">{rv}<div class="num" id="{sid}-num">N°{s["n"]}</div>
-<div class="line" id="{sid}-w">{letters(s["fr"], "word", sid + "w")}</div>
-<div class="trans" id="{sid}-tr"><span>EN · {e(s["en"])}</span><span>ΕΛ · {e(s["gr"])}</span></div>
-<div class="fact" id="{sid}-fact">{e(s.get("fact", ""))}</div></div>'''
+        art, noun, g = split_art(s["fr"], s.get("g"))
+        zone = s.get("zone") or calm_zone(f"{W}/{src}")
+        inner = inner.replace('<div class="shade"></div>', f'<div class="shade {zone}" id="{sid}-sh"></div>')
+        place = s.get("place") or ""
+        meta = (f'<span class="say2">/ {e(s["say"])} /</span>' if s.get("say") else "") + f'<span>{e(s["en"])}  ·  {e(s["gr"])}</span>'
+        inner += f'''<div class="txt {zone}-txt" id="{sid}-box">{rv}<div class="head"><div class="num" id="{sid}-num">N°{s["n"]}</div>{f'<div class="where" id="{sid}-pl">📍 {e(place)}</div>' if place else ""}</div>
+<div class="line wordline" id="{sid}-w">{f'<span class="art {g}{" ap" if art.endswith(("'", "’")) else ""}" id="{sid}-art">{e(art)}</span>' if art else ""}{letters(noun, "word", sid + "w")}</div>
+<div class="meta" id="{sid}-meta">{meta}</div></div>'''
         if s["reveal"]:
             J.append(f'tl.from("#{sid}-stamp",{{scale:2.2,opacity:0,rotation:-12,duration:.45,ease:"back.out(2)"}},{b});')
             J.append(f'tl.fromTo("#{sid}-bg",{{y:0}},{{y:14,duration:.05,yoyo:true,repeat:5,ease:"none"}},{b+.35});'); b += .3
-        J += [f'tl.from("#{sid}-num",{{scale:0,duration:.45,ease:"back.out(2.2)"}},{b});',
-              f'tl.from("#{sid}-w",{{x:-260,opacity:0,filter:"blur(18px)",skewX:-12,duration:.55,ease:"expo.out"}},{b+.15});',
-              f'tl.from("#{sid}-tr",{{opacity:0,y:24,duration:.45}},{b+.6});',
-              f'tl.from("#{sid}-fact",{{opacity:0,x:-30,duration:.45}},{b+.85});']
+        else:
+            b += 1.0   # let the photo breathe first
+        J += [f'tl.from("#{sid}-num",{{scale:0,duration:.4,ease:"back.out(2.2)"}},{b});']
+        if place: J += [f'tl.from("#{sid}-pl",{{x:-40,opacity:0,duration:.45,ease:"power3.out"}},{b+.1});']
+        if art: J += [f'tl.from("#{sid}-art",{{y:-50,opacity:0,duration:.4,ease:"back.out(2)"}},{b+.25});']
+        J += [f'tl.from("#{sid}-w .ch",{{yPercent:110,opacity:0,duration:.4,stagger:.03,ease:"back.out(1.7)"}},{b+.35});',
+              f'tl.from("#{sid}-meta",{{opacity:0,y:16,duration:.45}},{b+.85});',
+              # after reading time, fold the text away so the photo shows almost bare
+              f'tl.to("#{sid}-meta",{{opacity:0,height:0,duration:.5,ease:"power2.inOut"}},{st + du - 1.25});',
+              f'tl.to("#{sid}-box",{{scale:.72,transformOrigin:"{"left top" if zone == "top" else "left bottom"}",opacity:.92,duration:.5,ease:"power2.inOut"}},{st + du - 1.25});',
+              f'tl.to("#{sid}-sh",{{opacity:.35,duration:.5}},{st + du - 1.25});']
     else:
         inner += f'''<div class="txt mid-txt"><div class="line" id="{sid}-w">{letters(s["title"], "big gold", sid + "e")}</div>
 <div class="sub" id="{sid}-sub">{e(s["sub"])}</div><div class="chip" id="{sid}-chip">{e(s["chip"])}</div>
