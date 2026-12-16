@@ -1,0 +1,9 @@
+{"date":"2026-12-17","artist":"Vianney","song":"Je m'en vais",
+"reel":{"hook_fr":"Cette chanson française a","counter_value":100,"counter_unit":"millions","hook_unit_fr":"de vues",
+ "hook_en":"This French song has 100 million views","hook_gr":"Αυτό το γαλλικό τραγούδι έχει 100 εκ. προβολές",
+ "meta_line":"2016  ·  Tôt ou Tard","award_line":"Victoire de la musique 2017","award_sub":"chanson originale de l'année",
+ "words":[["je m'en vais","I'm leaving","φεύγω"],["l'envol","taking flight","το πέταγμα"],["la rupture","the breakup","ο χωρισμός"]]},
+"cards":{"clip":{"big":"100 M","title_html":"de vues<br>sur YouTube.","text_html":"Sortie en 2016. Élue <b class=\"g\">chanson originale de l'année</b> aux Victoires de la musique 2017.","en":"100 million views on YouTube. Song of the year at France's music awards in 2017.","gr":"100 εκατομμύρια προβολές στο YouTube. Τραγούδι της χρονιάς το 2017."},
+ "quiz":{"title_html":"« Je m'en vais »<br>veut dire…","options":["I'm coming","I'm leaving","I'm singing"],"answer":"B","en":"Tap the right answer. Easy… or not?","gr":"Πάτα τη σωστή απάντηση. Εύκολο… ή όχι;"},
+ "word":{"fr":"l'envol","en":"taking flight","gr":"το πέταγμα","foot_en":"Rate it from 1 to 10. The song is about taking flight and moving on.","foot_gr":"Βαθμολόγησέ το από 1 έως 10. Μιλά για το πέταγμα, για να προχωράς."},
+ "next":{"title_html":"Sa nouvelle<br>chanson :","song":"D'or et d'étain","text_html":"Écrite dans une <b class=\"g\">cabane</b> qu'il a construite dans la forêt. Enregistrée sans ordinateur.","extra":"En tournée dès le 24 mars 2027 · Reims → Narbonne","en":"His new song was written in a cabin he built in the forest.","gr":"Το νέο του τραγούδι γράφτηκε σε μια καλύβα που έχτισε στο δάσος."}}}
