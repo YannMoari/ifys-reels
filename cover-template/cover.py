@@ -32,6 +32,7 @@ def cover(spec):
     d = ImageDraw.Draw(img)
     d.rectangle([0, BAND - 8, W, BAND], fill=M.rgb(M.RED))
     label, bg, fg = SLOTS[spec['slot']]
+    if spec.get('part'): label = f"{label} · {spec['part']}"
     M.tag(d, 70, BAND + 115, label, M.font('Montserrat.ttf', 44, 'Black'), M.rgb(bg), M.rgb(fg), pad=(30, 16), anchor='left')
     if spec.get('date_label'):
         d.text((72, BAND + 200), spec['date_label'], font=M.font('Montserrat.ttf', 34, 'SemiBold'), fill=(255, 255, 255, 190), anchor='lm')

@@ -8,6 +8,7 @@ Validated by Stephanie on 16/12/2026 (« la grille doit être un jeu d'enfant »
 
     python3 cover-template/cover.py spec.json     # spec = one object or a list, see example-2026-12-17.json
 - photo: the Reel's best photo WITHOUT text (the original photo, not a frame with captions); "crop" optional; "focus_y" 0–1.
+- part: « 1/3 » (06:00), « 2/3 » (14:00), « 3/3 » (18:00) – the 3 Reels of a day are one numbered set; caption first line « 📍 {place} · {département} — {SLOT} {part} ».
 - slot: lieux | activites | saveurs | marche | famille | insolite
 - place (short official name), sub (« Hautes-Pyrénées · 65 » or « Paris 6e · Rive gauche »), lat/lon, date_label = series line
   (« Départements · Hautes-Pyrénées », « Paris, quartier par quartier · 2 », « Samedi au marché · 1 »…).

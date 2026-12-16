@@ -1,3 +1,53 @@
-[{"photo":"/tmp/fr/full-0600.jpg","crop":[0,240,1080,1130],"slot":"lieux","place":"Saint-Germain-des-Prés","sub":"Paris 6e · Rive gauche","lat":48.853,"lon":2.334,"date_label":"Paris, quartier par quartier · 1","out":"covers/2026-12-17-0600.jpg"},
- {"photo":"/tmp/fr/full-1400.jpg","crop":[0,240,1080,1130],"slot":"activites","place":"Saint-Germain-des-Prés","sub":"Paris 6e · Rive gauche","lat":48.853,"lon":2.334,"date_label":"Paris, quartier par quartier · 1","out":"covers/2026-12-17-1400.jpg"},
- {"photo":"/tmp/fr/full-1800.jpg","crop":[0,240,1080,1130],"slot":"saveurs","place":"Saint-Germain-des-Prés","sub":"Paris 6e · Rive gauche","lat":48.853,"lon":2.334,"date_label":"Paris, quartier par quartier · 1","out":"covers/2026-12-17-1800.jpg"}]
+[
+ {
+  "photo": "/tmp/fr/full-0600.jpg",
+  "crop": [
+   0,
+   240,
+   1080,
+   1130
+  ],
+  "slot": "lieux",
+  "place": "Saint-Germain-des-Prés",
+  "sub": "Paris 6e · Rive gauche",
+  "lat": 48.853,
+  "lon": 2.334,
+  "date_label": "Paris, quartier par quartier · 1",
+  "out": "covers/2026-12-17-0600.jpg",
+  "part": "1/3"
+ },
+ {
+  "photo": "/tmp/fr/full-1400.jpg",
+  "crop": [
+   0,
+   240,
+   1080,
+   1130
+  ],
+  "slot": "activites",
+  "place": "Saint-Germain-des-Prés",
+  "sub": "Paris 6e · Rive gauche",
+  "lat": 48.853,
+  "lon": 2.334,
+  "date_label": "Paris, quartier par quartier · 1",
+  "out": "covers/2026-12-17-1400.jpg",
+  "part": "2/3"
+ },
+ {
+  "photo": "/tmp/fr/full-1800.jpg",
+  "crop": [
+   0,
+   240,
+   1080,
+   1130
+  ],
+  "slot": "saveurs",
+  "place": "Saint-Germain-des-Prés",
+  "sub": "Paris 6e · Rive gauche",
+  "lat": 48.853,
+  "lon": 2.334,
+  "date_label": "Paris, quartier par quartier · 1",
+  "out": "covers/2026-12-17-1800.jpg",
+  "part": "3/3"
+ }
+]
