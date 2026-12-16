@@ -32,9 +32,18 @@ img,d=france(1080,1350,(90,300,990,1110))
 M.text_c(d,(540,110),'La carte IFYS',M.font('Playfair.ttf',104,'Black'),M.rgb(M.NAVY))
 M.text_c(d,(540,200),'La France, pin après pin',M.font('Montserrat.ttf',38,'Bold'),M.rgb(M.RED))
 M.text_c(d,(540,250),'France, pin by pin  ·  Η Γαλλία, πινέζα-πινέζα',M.font('NotoSans.ttf',30),M.rgb(M.GREY))
-M.tag(d,540,1190,'Touche un pin, revois le Reel  ·  Tap a pin, replay the Reel',M.font('Montserrat.ttf',28,'Bold'),M.rgb(M.NAVY),(255,255,255,255),pad=(26,14))
-M.text_c(d,(540,1275),'Un nouveau pin chaque jour  ·  link in bio',M.font('Montserrat.ttf',28,'SemiBold'),M.rgb(M.NAVY,200))
-img.convert('RGB').save('carte-post.jpg',quality=93)
+M.tag(d,540,1178,'🗺️ La carte interactive → lien dans la bio'.replace('🗺️ ',''),M.font('Montserrat.ttf',36,'ExtraBold'),M.rgb(M.NAVY),(255,255,255,255),pad=(26,14))
+M.text_c(d,(540,1262),'Interactive map: link in bio  ·  Διαδραστικός χάρτης: link in bio',M.font('NotoSans.ttf',30,'Medium'),M.rgb(M.NAVY,200))
+img.convert('RGB').save('carte-post-ig.jpg',quality=93)
+
+# feed post 1080x1350
+img,d=france(1080,1350,(90,300,990,1110))
+M.text_c(d,(540,110),'La carte IFYS',M.font('Playfair.ttf',104,'Black'),M.rgb(M.NAVY))
+M.text_c(d,(540,200),'La France, pin après pin',M.font('Montserrat.ttf',38,'Bold'),M.rgb(M.RED))
+M.text_c(d,(540,250),'France, pin by pin  ·  Η Γαλλία, πινέζα-πινέζα',M.font('NotoSans.ttf',30),M.rgb(M.GREY))
+M.tag(d,540,1178,'🗺️ La carte interactive → clique sur le lien'.replace('🗺️ ',''),M.font('Montserrat.ttf',36,'ExtraBold'),M.rgb(M.NAVY),(255,255,255,255),pad=(26,14))
+M.text_c(d,(540,1262),'Interactive map: click the link  ·  Πάτησε τον σύνδεσμο',M.font('NotoSans.ttf',30,'Medium'),M.rgb(M.NAVY,200))
+img.convert('RGB').save('carte-post-fb.jpg',quality=93)
 
 # story 1080x1920 with room for the link sticker
 img,d=france(1080,1920,(60,330,1020,1300))
