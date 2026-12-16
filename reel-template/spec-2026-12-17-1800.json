@@ -1,0 +1,95 @@
+{
+ "location": "Saint-Germain-des-Prés",
+ "series": "PARIS · QUARTIER PAR QUARTIER",
+ "music": "/tmp/aud/m1800.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1763297014734-e2ac58a6f3c0?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "le festin !",
+  "sub": "Guess the feast · Μάντεψε τη γιορτή γεύσεων"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?fm=jpg&q=88&w=2000",
+  "q": "Chez Poilâne, on achète…",
+  "sub": "At Poilâne, you buy… · Στο Poilâne αγοράζεις…",
+  "options": [
+   "une baguette",
+   "un pain au levain",
+   "un croissant"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "/tmp/maps/answer.jpg",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1771160962771-00186d83364e?fm=jpg&q=88&w=2000",
+   "fr": "le pain",
+   "say": "luh PAN",
+   "en": "the bread",
+   "gr": "το ψωμί",
+   "place": "Poilâne · rue du Cherche-Midi"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1765332773114-fb997941dfbe?fm=jpg&q=88&w=2000",
+   "fr": "les huîtres",
+   "say": "lay ZWEE-truh",
+   "en": "the oysters",
+   "gr": "τα στρείδια",
+   "place": "Une terrasse de Saint-Germain"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1667396702543-a239efa7a7f2?fm=jpg&q=88&w=2000",
+   "fr": "le coq au vin",
+   "say": "luh kok oh VAN",
+   "en": "chicken in wine",
+   "gr": "κόκορας κρασάτος",
+   "place": "Le Procope · depuis 1686"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1569864358642-9d1684040f43?fm=jpg&q=88&w=2000",
+   "fr": "les macarons",
+   "say": "lay ma-ka-ROHN",
+   "en": "the macarons",
+   "gr": "τα μακαρόν",
+   "place": "Pierre Hermé · rue Bonaparte"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?fm=jpg&q=88&w=2000",
+   "fr": "le chocolat chaud",
+   "say": "luh sho-ko-LAH SHOH",
+   "en": "hot chocolate",
+   "gr": "η ζεστή σοκολάτα",
+   "place": "Café de Flore"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1638118845841-79fb03113221?fm=jpg&q=88&w=2000",
+   "fr": "la terrasse",
+   "say": "lah teh-RASS",
+   "en": "the terrace",
+   "gr": "η βεράντα",
+   "place": "Café de Flore"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1663530761401-15eefb544889?fm=jpg&q=88&w=2000",
+   "fr": "l'étoile",
+   "say": "lay-TWAHL",
+   "en": "the (Michelin) star",
+   "gr": "το αστέρι",
+   "place": "Guy Savoy · Monnaie de Paris",
+   "g": "f"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1731941465921-eb4285693713?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Jeudi prochain : épisode 2",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

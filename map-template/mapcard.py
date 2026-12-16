@@ -237,7 +237,7 @@ def france_card(cfg, L, pin_t=1.0, text_t=1.0, base=None):
         if mystery:
             text_c(d, (W / 2, y + 40), 'Devine où on est ?', font('Playfair.ttf', 92, 'Black'), rgb(NAVY, a))
             text_c(d, (W / 2, y + 125), 'Guess where we are  ·  Μάντεψε πού είμαστε', font('NotoSans.ttf', 32), rgb(GREY, a))
-            facts = [f'{round(dist, -1):.0f} km from Paris'] + cfg.get('clues', [])
+            facts = (['Right in the heart of Paris'] if dist < 15 else [f'{round(dist, -1):.0f} km from Paris']) + cfg.get('clues', [])
         else:
             name_f = font('Playfair.ttf', 112 if len(cfg['place']) < 13 else 84, 'Black')
             text_c(d, (W / 2, y + 40), cfg['place'], name_f, rgb(NAVY, a))

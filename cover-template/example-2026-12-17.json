@@ -1,6 +1,44 @@
-[{"photo":"/tmp/fr/full-0600.jpg","crop":[0,330,1080,1130],"slot":"lieux","part":"1/3","loc":"Saint-Germain · Paris 6e","lat":48.853,"lon":2.334,
-  "fr":"Un café au Flore","say":"uhn ka-FAY oh FLOR","en":"A coffee at the Café de Flore","gr":"Ένας καφές στο Café de Flore","out":"covers/2026-12-17-0600.jpg"},
- {"photo":"/tmp/fr/full-1400.jpg","crop":[0,330,1080,1130],"slot":"activites","part":"2/3","loc":"Saint-Germain · Paris 6e","lat":48.853,"lon":2.334,
-  "fr":"Une balade au Luxembourg","say":"ewn ba-LAHD oh look-sahm-BOOR","en":"A stroll in the Luxembourg Gardens","gr":"Μια βόλτα στον Κήπο του Λουξεμβούργου","out":"covers/2026-12-17-1400.jpg"},
- {"photo":"/tmp/fr/full-1800.jpg","crop":[0,330,1080,1130],"slot":"saveurs","part":"3/3","loc":"Saint-Germain · Paris 6e","lat":48.853,"lon":2.334,
-  "fr":"Un macaron, s'il vous plaît","say":"uhn ma-ka-ROHN, seel voo PLEH","en":"A macaron, please","gr":"Ένα μακαρόν, παρακαλώ","out":"covers/2026-12-17-1800.jpg"}]
+[
+ {
+  "photo": "/tmp/cand/full-1784127496579-934757c54e68.jpg",
+  "slot": "lieux",
+  "part": "1/3",
+  "loc": "Saint-Germain · Paris 6e",
+  "lat": 48.853,
+  "lon": 2.334,
+  "fr": "Un café au Flore",
+  "say": "uhn ka-FAY oh FLOR",
+  "en": "A coffee at the Café de Flore",
+  "gr": "Ένας καφές στο Café de Flore",
+  "out": "covers/2026-12-17-0600.jpg",
+  "focus_y": 0.45
+ },
+ {
+  "photo": "/tmp/cand/full-1783691936680-da9ea5a11b73.jpg",
+  "slot": "activites",
+  "part": "2/3",
+  "loc": "Saint-Germain · Paris 6e",
+  "lat": 48.853,
+  "lon": 2.334,
+  "fr": "Un voilier au Luxembourg",
+  "say": "uhn vwah-LYAY oh look-sahm-BOOR",
+  "en": "A toy sailboat in the Luxembourg Gardens",
+  "gr": "Ένα καραβάκι στον Κήπο του Λουξεμβούργου",
+  "out": "covers/2026-12-17-1400.jpg",
+  "focus_y": 0.45
+ },
+ {
+  "photo": "/tmp/cand/full-1569864358642-9d1684040f43.jpg",
+  "slot": "saveurs",
+  "part": "3/3",
+  "loc": "Saint-Germain · Paris 6e",
+  "lat": 48.853,
+  "lon": 2.334,
+  "fr": "Un macaron, s'il vous plaît",
+  "say": "uhn ma-ka-ROHN, seel voo PLEH",
+  "en": "A macaron, please",
+  "gr": "Ένα μακαρόν, παρακαλώ",
+  "out": "covers/2026-12-17-1800.jpg",
+  "focus_y": 0.45
+ }
+]

@@ -46,8 +46,16 @@ def calm_zone(path):
 S = []; t = 0.0
 def add(kind, dur, **d):
     global t; S.append(dict(kind=kind, start=round(t, 2), dur=dur, **d)); t += dur
-add("hook", 4.5, **spec["hook"]); add("quiz", 4.2, **spec["quiz"])
-for i, it in enumerate(spec["items"]): add("item", 4.8 if i == 0 else 4.4, n=i + 1, reveal=(i == 0), **it)
+CARDS = spec.get("cards", [])   # map cards: [{"img": png, "after": "hook"|"answer", "dur": 2.8}]
+add("hook", 4.5, **spec["hook"])
+for c in CARDS:
+    if c.get("after") == "hook": add("card", c.get("dur", 2.8), img=c["img"])
+add("quiz", 4.2, **spec["quiz"])
+for i, it in enumerate(spec["items"]):
+    add("item", 4.8 if i == 0 else 4.4, n=i + 1, reveal=(i == 0), **it)
+    if i == 0:
+        for c in CARDS:
+            if c.get("after") == "answer": add("card", c.get("dur", 2.8), img=c["img"])
 add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.6
 ENTR = [("opacity:0,scale:1.25", "opacity:1,scale:1"), ("opacity:0,x:140", "opacity:1,x:0"),
         ("opacity:0,y:160", "opacity:1,y:0"), ("opacity:0,scale:.86", "opacity:1,scale:1")]
@@ -100,10 +108,13 @@ H = []; J = []
 for i, s in enumerate(S):
     sid = f"sc{i}"; st = max(0, s["start"] - (OV if i else 0)); du = s["dur"] + (OV if i else 0)
     src = img(s["img"], sid)
-    inner = f'<div class="bg" id="{sid}-bg" style="background-image:url({src})"></div><div class="shade"></div>'
+    inner = f'<div class="bg{" card" if s["kind"] == "card" else ""}" id="{sid}-bg" style="background-image:url({src})"></div>' + ("" if s["kind"] == "card" else '<div class="shade"></div>')
     b = st + (OV if i else 0) + 0.05
-    if s["kind"] in ("hook", "end"): inner += '<div class="dim"></div>'
-    if s["kind"] == "hook":
+    if s["kind"] == "card": pass
+    elif s["kind"] in ("hook", "end"): inner += '<div class="dim"></div>'
+    if s["kind"] == "card":
+        pass
+    elif s["kind"] == "hook":
         inner += f'''<div class="txt top-txt"><div class="chip" id="{sid}-chip">{e(spec["series"])}</div>
 <div class="line" id="{sid}-l1">{letters(s["l1"], "big", sid + "a")}</div><div class="line" id="{sid}-l2">{letters(s["l2"], "big", sid + "b")}</div>
 <div class="sub" id="{sid}-sub">{e(s["sub"])}</div></div>'''
@@ -155,7 +166,11 @@ for i, s in enumerate(S):
               f'tl.from("#{sid}-ifys",{{opacity:0,duration:.4}},{b+1.3});']
     H.append(f'<section id="{sid}" class="clip scene" data-start="{st}" data-duration="{du}" data-track-index="{1 + i % 2}">{inner}</section>')
     if i: J += transition(i, f"#sc{i-1}", f"#{sid}", st)
-    J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1.04,x:{-24 if i%2 else 24}}},{{scale:1.17,x:{24 if i%2 else -24},duration:{du},ease:"none"}},{st});')
+    if s["kind"] == "card":
+        J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1}},{{scale:1.035,duration:{du},ease:"none"}},{st});')
+        J += [f'tl.to(".logo,.pin,.bar",{{opacity:0,duration:.3}},{st + .1});', f'tl.to(".logo,.pin,.bar",{{opacity:1,duration:.3}},{st + du - .1});']
+    else:
+        J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1.04,x:{-24 if i%2 else 24}}},{{scale:1.17,x:{24 if i%2 else -24},duration:{du},ease:"none"}},{st});')
 items = [s for s in S if s["kind"] == "item"]
 segs = "".join(f'<div class="seg"><div class="fill" id="seg{s["n"]}"></div></div>' for s in items)
 J += [f'tl.fromTo("#seg{s["n"]}",{{scaleX:0}},{{scaleX:1,duration:{s["dur"]},ease:"none"}},{s["start"]});' for s in items]

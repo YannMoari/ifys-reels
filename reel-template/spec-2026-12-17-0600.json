@@ -1,0 +1,100 @@
+{
+ "location": "Saint-Germain-des-Prés",
+ "series": "PARIS · QUARTIER PAR QUARTIER",
+ "music": "/tmp/aud/m0600.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1656569461013-4f3d74de76d7?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "où on est !",
+  "sub": "Guess where we are · Μάντεψε πού είμαστε"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1788101841102-7476321f050d?fm=jpg&q=88&w=2000",
+  "q": "Quel quartier de Paris ?",
+  "sub": "Which Paris district? · Ποια συνοικία του Παρισιού;",
+  "options": [
+   "Montmartre",
+   "Saint-Germain-des-Prés",
+   "Le Marais"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "/tmp/maps/myst-story.png",
+   "after": "hook",
+   "dur": 2.8
+  },
+  {
+   "img": "/tmp/maps/answer.jpg",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1735633601002-13e3c8bb25d0?fm=jpg&q=88&w=2000",
+   "fr": "le quartier",
+   "say": "luh kar-TYAY",
+   "en": "the neighbourhood",
+   "gr": "η γειτονιά",
+   "place": "Saint-Germain-des-Prés"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1788101841102-7476321f050d?fm=jpg&q=88&w=2000",
+   "fr": "l'église",
+   "say": "lay-GLEEZ",
+   "en": "the church",
+   "gr": "η εκκλησία",
+   "place": "Saint-Sulpice",
+   "g": "f"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1651841687336-723ce8c88477?fm=jpg&q=88&w=2000",
+   "fr": "la fontaine",
+   "say": "lah fohn-TEN",
+   "en": "the fountain",
+   "gr": "η κρήνη",
+   "place": "Fontaine Saint-Michel"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1656569461013-4f3d74de76d7?fm=jpg&q=88&w=2000",
+   "fr": "le dragon",
+   "say": "luh dra-GOHN",
+   "en": "the dragon",
+   "gr": "ο δράκος",
+   "place": "Fontaine Saint-Michel"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1784127496579-934757c54e68?fm=jpg&q=88&w=2000",
+   "fr": "le café",
+   "say": "luh ka-FAY",
+   "en": "the café",
+   "gr": "το καφέ",
+   "place": "Café de Flore"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1744896729707-ea939dd34bab?fm=jpg&q=88&w=2000",
+   "fr": "la rue",
+   "say": "lah RÜ",
+   "en": "the street",
+   "gr": "ο δρόμος",
+   "place": "Boulevard Saint-Germain"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1785774019535-2cdfe6cf726d?fm=jpg&q=88&w=2000",
+   "fr": "le jardin",
+   "say": "luh zhar-DAN",
+   "en": "the garden",
+   "gr": "ο κήπος",
+   "place": "Jardin du Luxembourg"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1735633601002-13e3c8bb25d0?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Jeudi prochain : épisode 2",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

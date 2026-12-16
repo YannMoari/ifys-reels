@@ -1,7 +1,7 @@
 {
  "location": "Saint-Germain-des-Prés",
  "series": "PARIS · QUARTIER PAR QUARTIER",
- "music": "",
+ "music": "/tmp/aud/m1400.mp3",
  "hook": {
   "img": "https://images.unsplash.com/photo-1748522124582-1ff74e735f47?fm=jpg&q=88&w=2000",
   "l1": "Devine",
@@ -99,5 +99,12 @@
   "sub": "Shall we go? · Πάμε;",
   "chip": "Jeudi prochain : épisode 2",
   "small": "Learn French in Nicosia · IFYS"
- }
+ },
+ "cards": [
+  {
+   "img": "/tmp/maps/answer.jpg",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ]
 }
