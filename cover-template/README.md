@@ -1,0 +1,15 @@
+# IFYS Reel cover – the grid as a catalogue
+
+Every Reel gets a custom cover (Instagram `instagram_create_video_post` → `cover_url`, a public JPEG):
+photo on top, navy band with the slot label (LIEUX / ACTIVITÉS / SAVEURS / LE MARCHÉ / EN FAMILLE / INSOLITE),
+the series line, the place name, « ● département · anchor », and a mini France with the red pin.
+The band sits inside the grid's 3:4 crop, so on the profile grid each day = one row of 3 tiles of the same place.
+Validated by Stephanie on 16/12/2026 (« la grille doit être un jeu d'enfant »).
+
+    python3 cover-template/cover.py spec.json     # spec = one object or a list, see example-2026-12-17.json
+- photo: the Reel's best photo WITHOUT text (the original photo, not a frame with captions); "crop" optional; "focus_y" 0–1.
+- slot: lieux | activites | saveurs | marche | famille | insolite
+- place (short official name), sub (« Hautes-Pyrénées · 65 » or « Paris 6e · Rive gauche »), lat/lon, date_label = series line
+  (« Départements · Hautes-Pyrénées », « Paris, quartier par quartier · 2 », « Samedi au marché · 1 »…).
+Save to covers/{date}-{HHMM}.jpg, commit, use the commit-pinned jsDelivr URL as cover_url. LOOK at the cover before use.
+Music Reels: no IFYS cover (Stephanie posts them in the app).
