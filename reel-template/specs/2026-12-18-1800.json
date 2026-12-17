@@ -1,0 +1,91 @@
+{
+ "location": "La France insolite",
+ "series": "LA FRANCE INSOLITE · ÉPISODE 1",
+ "music": "/home/claude/rv2/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1549413468-24b18ebf5d9c?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "le plat !",
+  "sub": "Guess the dish · Μάντεψε το πιάτο"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1729872281467-0cadd9992bde?fm=jpg&q=88&w=2000",
+  "q": "En France, on mange des…",
+  "sub": "In France, people eat… · Στη Γαλλία τρώνε…",
+  "options": [
+   "sauterelles",
+   "escargots",
+   "méduses"
+  ],
+  "answer": "B"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1585684278140-f6b0e42a9bc0?fm=jpg&q=88&w=2000",
+   "fr": "l'escargot",
+   "say": "less-kar-GOH",
+   "en": "the snail",
+   "gr": "το σαλιγκάρι",
+   "place": "Bourgogne",
+   "fact": "Au beurre, à l'ail et au persil",
+   "phrase": "Des escargots, vraiment ?",
+   "phrase_en": "Snails, really?",
+   "phrase_gr": "Σαλιγκάρια, αλήθεια;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1606419093310-d5ef610cc381?fm=jpg&q=88&w=2000",
+   "fr": "la truffe",
+   "say": "lah TROOF",
+   "en": "the truffle",
+   "gr": "η τρούφα",
+   "place": "Périgord · Dordogne",
+   "fact": "Le « diamant noir » de l'hiver",
+   "phrase": "Ça sent tellement bon !",
+   "phrase_en": "It smells so good!",
+   "phrase_gr": "Μυρίζει τόσο ωραία!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1753530539324-f70905433413?fm=jpg&q=88&w=2000",
+   "fr": "le roquefort",
+   "say": "luh rok-FOR",
+   "en": "Roquefort cheese",
+   "gr": "το ροκφόρ",
+   "place": "Roquefort · Aveyron",
+   "fact": "Affiné dans des grottes",
+   "phrase": "Il est fort, ce fromage !",
+   "phrase_en": "This cheese is strong!",
+   "phrase_gr": "Είναι δυνατό αυτό το τυρί!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1764025268373-7c7a00ec516c?fm=jpg&q=88&w=2000",
+   "fr": "le fromage",
+   "say": "luh froh-MAHZH",
+   "en": "the cheese",
+   "gr": "το τυρί",
+   "place": "Plateau de fromages",
+   "fact": "Plus de 1 000 fromages en France",
+   "phrase": "Encore un petit morceau ?",
+   "phrase_en": "One more little piece?",
+   "phrase_gr": "Άλλο ένα κομματάκι;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1769812343657-e0cce0999ea2?fm=jpg&q=88&w=2000",
+   "fr": "le canelé",
+   "say": "luh kan-LAY",
+   "en": "the canelé",
+   "gr": "το κανελέ",
+   "place": "Bordeaux · Gironde",
+   "fact": "Croustillant dehors, moelleux dedans",
+   "phrase": "J'en prends deux !",
+   "phrase_en": "I'll take two!",
+   "phrase_gr": "Θα πάρω δύο!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1769812343657-e0cce0999ea2?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Ce soir 19h30 : le grand quiz !",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

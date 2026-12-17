@@ -1,0 +1,127 @@
+{
+ "location": "La France insolite",
+ "series": "LA FRANCE INSOLITE · ÉPISODE 1",
+ "music": "/home/claude/rv2/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1731262039555-2a1d89d4e3a6?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "où on est !",
+  "sub": "Guess where we are · Μάντεψε πού είμαστε"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1749040457273-807a75fee9cc?fm=jpg&q=88&w=2000",
+  "q": "La plus haute dune d'Europe est…",
+  "sub": "Europe's highest dune is… · Η ψηλότερη αμμοθίνη της Ευρώπης είναι…",
+  "options": [
+   "en Espagne",
+   "en France",
+   "au Portugal"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-18-mystery.png",
+   "after": "hook",
+   "dur": 2.8
+  },
+  {
+   "img": "maps/2026-12-18-pilat.png",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1715297923840-44ed5c4c2cc6?fm=jpg&q=88&w=2000",
+   "fr": "la dune",
+   "say": "lah DEWN",
+   "en": "the dune",
+   "gr": "η αμμοθίνη",
+   "place": "Dune du Pilat · Gironde",
+   "fact": "Plus de 100 m · la plus haute d'Europe",
+   "phrase": "On monte sur la dune ?",
+   "phrase_en": "Shall we climb the dune?",
+   "phrase_gr": "Ανεβαίνουμε στην αμμοθίνη;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1641218356075-7a7b9e7e6d2d?fm=jpg&q=88&w=2000",
+   "fr": "la chapelle",
+   "say": "lah sha-PEL",
+   "en": "the chapel",
+   "gr": "το παρεκκλήσι",
+   "place": "Saint-Michel d'Aiguilhe · Le Puy",
+   "fact": "268 marches sur un rocher volcanique",
+   "phrase": "C'est tout en haut !",
+   "phrase_en": "It's right at the top!",
+   "phrase_gr": "Είναι εκεί ψηλά!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1706820864836-4a233c74531f?fm=jpg&q=88&w=2000",
+   "fr": "les ossements",
+   "say": "layz oss-MAHN",
+   "en": "the bones",
+   "gr": "τα οστά",
+   "place": "Catacombes · Paris",
+   "fact": "Environ 6 millions de Parisiens sous terre",
+   "phrase": "J'ai un peu peur…",
+   "phrase_en": "I'm a bit scared…",
+   "phrase_gr": "Φοβάμαι λίγο…"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1622128319986-52d8c0a14db8?fm=jpg&q=88&w=2000",
+   "fr": "l'arche",
+   "say": "LARSH",
+   "en": "the arch",
+   "gr": "η αψίδα",
+   "place": "Pont d'Arc · Ardèche",
+   "fact": "Une arche naturelle au-dessus de la rivière",
+   "phrase": "Quelle merveille !",
+   "phrase_en": "What a wonder!",
+   "phrase_gr": "Τι θαύμα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1782202394662-7dc4d7d1c3bc?fm=jpg&q=88&w=2000",
+   "fr": "l'ocre",
+   "say": "LOH-kruh",
+   "en": "ochre",
+   "gr": "η ώχρα",
+   "place": "Roussillon · Vaucluse",
+   "fact": "Des falaises orange en Provence",
+   "phrase": "Tout est orange ici !",
+   "phrase_en": "Everything is orange here!",
+   "phrase_gr": "Όλα είναι πορτοκαλί εδώ!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1684356091148-735004362cb4?fm=jpg&q=88&w=2000",
+   "fr": "l'aqueduc",
+   "say": "lah-kuh-DOOK",
+   "en": "the aqueduct",
+   "gr": "το υδραγωγείο",
+   "place": "Pont du Gard · Gard",
+   "fact": "Romain, environ 2 000 ans · 48 m de haut",
+   "phrase": "Les Romains l'ont construit !",
+   "phrase_en": "The Romans built it!",
+   "phrase_gr": "Το έχτισαν οι Ρωμαίοι!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1699177590945-9ee6c7aa17ee?fm=jpg&q=88&w=2000",
+   "fr": "la statue",
+   "say": "lah stah-TEW",
+   "en": "the statue",
+   "gr": "το άγαλμα",
+   "place": "Notre-Dame de France · Le Puy",
+   "fact": "Fondue avec 213 canons",
+   "phrase": "Elle est immense !",
+   "phrase_en": "She's huge!",
+   "phrase_gr": "Είναι τεράστιο!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1782202394611-de10600e3830?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Ce soir 19h30 : le grand quiz !",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

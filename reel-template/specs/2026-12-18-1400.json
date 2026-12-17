@@ -1,0 +1,135 @@
+{
+ "location": "La France insolite",
+ "series": "LA FRANCE INSOLITE · ÉPISODE 1",
+ "music": "/home/claude/rv2/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1742372116943-89af4cd4d45b?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "l'activité !",
+  "sub": "Guess the activity · Μάντεψε τη δραστηριότητα"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1665488474704-b0f3c26865e6?fm=jpg&q=88&w=2000",
+  "q": "À 3 842 m, on marche…",
+  "sub": "At 3,842 m, you walk… · Στα 3.842 μ. περπατάς…",
+  "options": [
+   "sur une corde",
+   "sur du verre",
+   "sur la neige"
+  ],
+  "answer": "B"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1665488474704-b0f3c26865e6?fm=jpg&q=88&w=2000",
+   "fr": "le vide",
+   "say": "luh VEED",
+   "en": "the void",
+   "gr": "το κενό",
+   "place": "Aiguille du Midi · 3 842 m",
+   "fact": "Le « Pas dans le Vide » : une boîte en verre",
+   "phrase": "J'ai le vertige !",
+   "phrase_en": "I feel dizzy!",
+   "phrase_gr": "Ζαλίζομαι!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1748875343586-62058592a2ca?fm=jpg&q=88&w=2000",
+   "fr": "le sable",
+   "say": "luh SAH-bluh",
+   "en": "the sand",
+   "gr": "η άμμος",
+   "place": "Dune du Pilat · Gironde",
+   "fact": "On grimpe, puis on descend en courant",
+   "phrase": "On descend en courant !",
+   "phrase_en": "Let's run down!",
+   "phrase_gr": "Κατεβαίνουμε τρέχοντας!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1675870368254-7aa2e5d72f46?fm=jpg&q=88&w=2000",
+   "fr": "la passerelle",
+   "say": "lah pass-REL",
+   "en": "the footbridge",
+   "gr": "η πεζογέφυρα",
+   "place": "Aiguille du Midi · Chamonix",
+   "fact": "Une passerelle entre deux pics",
+   "phrase": "Ne regarde pas en bas !",
+   "phrase_en": "Don't look down!",
+   "phrase_gr": "Μην κοιτάς κάτω!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1785603105760-6429d7e5caf7?fm=jpg&q=88&w=2000",
+   "fr": "la baignade",
+   "say": "lah bay-NYAD",
+   "en": "swimming",
+   "gr": "το κολύμπι",
+   "place": "Pont du Gard · Gard",
+   "fact": "On nage sous un pont romain",
+   "phrase": "L'eau est fraîche !",
+   "phrase_en": "The water's cool!",
+   "phrase_gr": "Το νερό είναι δροσερό!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1708621384947-b421975fee4c?fm=jpg&q=88&w=2000",
+   "fr": "les marches",
+   "say": "lay MARSH",
+   "en": "the steps",
+   "gr": "τα σκαλιά",
+   "place": "Rocher Saint-Michel · Le Puy",
+   "fact": "268 marches jusqu'à la chapelle",
+   "phrase": "Encore cent marches !",
+   "phrase_en": "A hundred more steps!",
+   "phrase_gr": "Άλλα εκατό σκαλιά!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1722966027849-e7d0efb15589?fm=jpg&q=88&w=2000",
+   "fr": "le sentier",
+   "say": "luh sahn-TYAY",
+   "en": "the trail",
+   "gr": "το μονοπάτι",
+   "place": "Sentier des Ocres · Roussillon",
+   "fact": "Une balade dans le sable orange",
+   "phrase": "On suit le sentier ?",
+   "phrase_en": "Shall we follow the trail?",
+   "phrase_gr": "Ακολουθούμε το μονοπάτι;",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1789379153883-583ca28eedd3?fm=jpg&q=88&w=2000",
+   "fr": "la grotte",
+   "say": "lah GROT",
+   "en": "the cave",
+   "gr": "η σπηλιά",
+   "place": "Gouffre de Padirac · Lot",
+   "fact": "En barque sur une rivière sous terre",
+   "phrase": "Il fait noir ici !",
+   "phrase_en": "It's dark in here!",
+   "phrase_gr": "Είναι σκοτεινά εδώ!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1622128319986-52d8c0a14db8?fm=jpg&q=88&w=2000",
+   "fr": "le canoë",
+   "say": "luh ka-no-AY",
+   "en": "the canoe",
+   "gr": "το κανό",
+   "place": "Pont d'Arc · Ardèche",
+   "fact": "On passe en canoë sous l'arche",
+   "phrase": "On pagaie ensemble !",
+   "phrase_en": "Let's paddle together!",
+   "phrase_gr": "Κάνουμε κουπί μαζί!",
+   "who": "enfants"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Ce soir 19h30 : le grand quiz !",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}
