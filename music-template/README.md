@@ -1,5 +1,5 @@
 # IFYS – « Le Rendez-vous musical » (validated by Stephanie, 16/12/2026)
-Music days: Tuesday, Thursday, Saturday. Build the day BEFORE, email before 17:00.
+Music days: Monday, Wednesday, Saturday (changed 17/12). Build the day BEFORE, email before 17:00.
 - 12:00 Reel (27 s, silent): Stephanie adds the song in the Instagram app and schedules it there (Programmer).
 - 12:05 Story, 5 cards, published automatically on Instagram + Facebook Page (instagram_create_story / facebook_organic_create_photo_story).
 - Song = the artist's MOST SUCCESSFUL song (most YouTube views, verified). Card 5 = his/her newest song or tour news (verified).

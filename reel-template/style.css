@@ -75,3 +75,7 @@ body{margin:0;background:#000}
 
 .who{align-self:flex-start;font-family:IDB;font-size:30px;letter-spacing:.08em;padding:8px 20px;border-radius:12px;margin-bottom:0}.who.k{background:#D2453B;color:#fff}.who.a{background:#F6EFE3;color:#1F3A5F}
 .wordline.long .word{font-size:112px;letter-spacing:-2px}.low-txt .wordline.long .word{font-size:104px}
+.carnet{display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.95);color:#15192B;border-radius:28px;padding:28px 34px;width:828px;box-sizing:border-box;margin-top:10px}
+.carnet .c1{font-family:IDB;font-size:50px;line-height:1.08}
+.carnet .c2{font-family:IS;font-size:30px;color:#3F4560}
+.carnet .c3{font-family:IDX;font-size:34px;color:#E0463A}

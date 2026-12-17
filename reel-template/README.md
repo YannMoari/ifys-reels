@@ -29,3 +29,9 @@ Goal: someone who does not care about French must want to travel. The PHOTO domi
 - Words of 10+ letters get a smaller size automatically (no broken word like « balançoir/e »).
 - Avoid promoting one single café or brand twice in a day (17/12: no Café de Flore after the morning Reel).
 - Map cards: never show a café/brand as a spot; use landmarks, gardens, museums (map-template/configs/2026-12-17-paris-6e-v2.json).
+
+## End card → Carnet (Stephanie's rules of 17/12, see /RULES-IFYS.md)
+- The end card (6 s) now adds « Pour aller plus loin… découvrez notre Carnet ! » + EN/ΕΛ + « 📖 {end.carnet} · @ifys_nicosia ».
+  Spec field end.carnet = « Carnet Lieux à 09:00 » / « Carnet Activités à 16:00 » / « Carnet Saveurs à 19:30 ».
+- end.small = « Découvre la France chaque jour · IFYS » (international audience, no « Learn French in Nicosia »).
+- Reels last about 40–60 s (8 items + map card ≈ 50 s). Never promise a clickable link in a Reel.

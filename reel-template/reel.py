@@ -56,7 +56,7 @@ for i, it in enumerate(spec["items"]):
     if i == 0:
         for c in CARDS:
             if c.get("after") == "answer": add("card", c.get("dur", 2.8), img=c["img"])
-add("end", 4.0, **spec["end"]); T = round(t, 2); OV = 0.6
+add("end", 6.0, **spec["end"]); T = round(t, 2); OV = 0.6
 ENTR = [("opacity:0,scale:1.25", "opacity:1,scale:1"), ("opacity:0,x:140", "opacity:1,x:0"),
         ("opacity:0,y:160", "opacity:1,y:0"), ("opacity:0,scale:.86", "opacity:1,scale:1")]
 
@@ -162,11 +162,14 @@ for i, s in enumerate(S):
     else:
         inner += f'''<div class="txt mid-txt"><div class="line" id="{sid}-w">{letters(s["title"], "big gold", sid + "e")}</div>
 <div class="sub" id="{sid}-sub">{e(s["sub"])}</div><div class="chip" id="{sid}-chip">{e(s["chip"])}</div>
+<div class="carnet" id="{sid}-carnet"><div class="c1">Pour aller plus loin… découvrez notre Carnet !</div><div class="c2">Want more? Discover our Carnet! · Θέλεις κι άλλο; Δες το Carnet μας!</div><div class="c3">📖 {e(s.get("carnet", "Carnet dans notre fil"))} · @ifys_nicosia</div></div>
 <div class="sub small" id="{sid}-ifys">{e(s["small"])}</div></div>'''
         J += [f'tl.from("#{sid}-w .ch",{{yPercent:120,opacity:0,rotation:-8,duration:.55,stagger:.04,ease:"back.out(1.8)"}},{b+.1});',
               f'tl.from("#{sid}-sub",{{opacity:0,duration:.4}},{b+.7});',
               f'tl.from("#{sid}-chip",{{scale:.6,opacity:0,duration:.45,ease:"back.out(2)"}},{b+1.0});',
-              f'tl.from("#{sid}-ifys",{{opacity:0,duration:.4}},{b+1.3});']
+              f'tl.from("#{sid}-carnet",{{y:60,opacity:0,duration:.6,ease:"back.out(1.6)"}},{b+1.4});',
+              f'tl.to("#{sid}-carnet",{{scale:1.04,duration:.3,yoyo:true,repeat:3,ease:"sine.inOut"}},{b+2.3});',
+              f'tl.from("#{sid}-ifys",{{opacity:0,duration:.4}},{b+2.0});']
     H.append(f'<section id="{sid}" class="clip scene" data-start="{st}" data-duration="{du}" data-track-index="{1 + i % 2}">{inner}</section>')
     if i: J += transition(i, f"#sc{i-1}", f"#{sid}", st)
     if s["kind"] == "card":
@@ -180,8 +183,8 @@ J += [f'tl.fromTo("#seg{s["n"]}",{{scaleX:0}},{{scaleX:1,duration:{s["dur"]},eas
 steps = int(T * 12)
 J += [f'tl.fromTo("#lb-top",{{yPercent:0}},{{yPercent:-100,duration:.9,ease:"power3.inOut"}},0.15);',
       f'tl.fromTo("#lb-bot",{{yPercent:0}},{{yPercent:100,duration:.9,ease:"power3.inOut"}},0.15);',
-      f'tl.to("#lb-top",{{yPercent:-62,duration:.8,ease:"power3.inOut"}},{T-1.4});',
-      f'tl.to("#lb-bot",{{yPercent:62,duration:.8,ease:"power3.inOut"}},{T-1.4});',
+      f'tl.to("#lb-top",{{yPercent:-62,duration:.8,ease:"power3.inOut"}},{T-1.0});',
+      f'tl.to("#lb-bot",{{yPercent:62,duration:.8,ease:"power3.inOut"}},{T-1.0});',
       f'tl.from(".logo,.pin,.bar",{{opacity:0,duration:.4}},0.6);',
       f'tl.to("#grain",{{x:-40,y:-60,duration:{1/12:.4f},ease:"steps(1)",yoyo:true,repeat:{steps - 1}}},0);']
 CSS = open(HERE + "/style.css").read()
