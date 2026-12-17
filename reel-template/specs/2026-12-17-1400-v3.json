@@ -1,0 +1,111 @@
+{
+ "location": "Saint-Germain-des-Prés",
+ "series": "PARIS · QUARTIER PAR QUARTIER",
+ "music": "/home/claude/cand/music1400.m4a",
+ "hook": {
+  "img": "/home/claude/cand/bouq3.jpg",
+  "l1": "8 choses",
+  "l2": "à faire !",
+  "sub": "8 things to do in the 6th · 8 πράγματα να κάνεις στο 6ο"
+ },
+ "quiz": {
+  "img": "/home/claude/cand/chess_p.jpg",
+  "q": "Au Luxembourg, les enfants poussent…",
+  "sub": "At the Luxembourg, kids push… · Στο Λουξεμβούργο τα παιδιά σπρώχνουν…",
+  "options": [
+   "des vélos",
+   "des voiliers",
+   "des trains"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "/home/claude/ifys-reels/map-template/out/2026-12-17-paris-6e-v2-story.png",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "/home/claude/cand/voilier.jpg",
+   "who": "enfants",
+   "fr": "le voilier",
+   "say": "luh vwah-LYAY",
+   "en": "the sailboat",
+   "gr": "το ιστιοφόρο",
+   "place": "Grand Bassin du Luxembourg"
+  },
+  {
+   "img": "/home/claude/cand/orgue.jpg",
+   "who": "grands",
+   "fr": "l'orgue",
+   "say": "LORG",
+   "en": "the organ",
+   "gr": "το εκκλησιαστικό όργανο",
+   "place": "Église Saint-Sulpice",
+   "g": "m"
+  },
+  {
+   "img": "/home/claude/cand/swing.jpg",
+   "who": "enfants",
+   "fr": "la balançoire",
+   "say": "lah bah-lahn-SWAHR",
+   "en": "the swing",
+   "gr": "η κούνια",
+   "place": "Jardin du Luxembourg"
+  },
+  {
+   "img": "/home/claude/cand/chess_p.jpg",
+   "who": "grands",
+   "fr": "les échecs",
+   "say": "layz ay-SHEK",
+   "en": "chess",
+   "gr": "το σκάκι",
+   "place": "Jardin du Luxembourg"
+  },
+  {
+   "img": "/home/claude/cand/monnaie.jpg",
+   "who": "enfants",
+   "fr": "la pièce",
+   "say": "lah PYESS",
+   "en": "the coin",
+   "gr": "το νόμισμα",
+   "place": "Monnaie de Paris"
+  },
+  {
+   "img": "/home/claude/cand/bouq1.jpg",
+   "who": "grands",
+   "fr": "le bouquiniste",
+   "say": "luh boo-kee-NEEST",
+   "en": "the second-hand bookseller",
+   "gr": "ο παλαιοβιβλιοπώλης",
+   "place": "Quai de Conti"
+  },
+  {
+   "img": "/home/claude/cand/seesaw.jpg",
+   "who": "enfants",
+   "fr": "la bascule",
+   "say": "lah bas-KOOL",
+   "en": "the seesaw",
+   "gr": "η τραμπάλα",
+   "place": "Jardin du Luxembourg"
+  },
+  {
+   "img": "/home/claude/cand/pont.jpg",
+   "who": "grands",
+   "fr": "le pont",
+   "say": "luh POHN",
+   "en": "the bridge",
+   "gr": "η γέφυρα",
+   "place": "Pont des Arts"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1785774019535-2cdfe6cf726d?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Jeudi prochain : épisode 2",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

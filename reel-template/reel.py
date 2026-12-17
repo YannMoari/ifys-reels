@@ -139,8 +139,10 @@ for i, s in enumerate(S):
         inner = inner.replace('<div class="shade"></div>', f'<div class="shade {zone}" id="{sid}-sh"></div>')
         place = s.get("place") or ""
         meta = (f'<span class="say2">/ {e(s["say"])} /</span>' if s.get("say") else "") + f'<span>{e(s["en"])}  ·  {e(s["gr"])}</span>'
-        inner += f'''<div class="txt {zone}-txt" id="{sid}-box">{rv}<div class="head"><div class="num" id="{sid}-num">N°{s["n"]}</div>{f'<div class="where" id="{sid}-pl">📍 {e(place)}</div>' if place else ""}</div>
-<div class="line wordline" id="{sid}-w">{f'<span class="art {g}{" ap" if art.endswith(("'", "’")) else ""}" id="{sid}-art">{e(art)}</span>' if art else ""}{letters(noun, "word", sid + "w")}</div>
+        who = s.get("who")
+        whoh = f'<div class="who {"k" if who == "enfants" else "a"}" id="{sid}-who">{"POUR LES ENFANTS" if who == "enfants" else "POUR LES GRANDS"}</div>' if who else ""
+        inner += f'''<div class="txt {zone}-txt" id="{sid}-box">{rv}{whoh}<div class="head"><div class="num" id="{sid}-num">N°{s["n"]}</div>{f'<div class="where" id="{sid}-pl">📍 {e(place)}</div>' if place else ""}</div>
+<div class="line wordline{" long" if len(noun) >= 10 else ""}" id="{sid}-w">{f'<span class="art {g}{" ap" if art.endswith(("'", "’")) else ""}" id="{sid}-art">{e(art)}</span>' if art else ""}{letters(noun, "word", sid + "w")}</div>
 <div class="meta" id="{sid}-meta">{meta}</div></div>'''
         if s["reveal"]:
             J.append(f'tl.from("#{sid}-stamp",{{scale:2.2,opacity:0,rotation:-12,duration:.45,ease:"back.out(2)"}},{b});')
@@ -148,6 +150,7 @@ for i, s in enumerate(S):
         else:
             b += 1.0   # let the photo breathe first
         J += [f'tl.from("#{sid}-num",{{scale:0,duration:.4,ease:"back.out(2.2)"}},{b});']
+        if who: J += [f'tl.from("#{sid}-who",{{x:-60,opacity:0,duration:.4,ease:"power3.out"}},{b-.15});']
         if place: J += [f'tl.from("#{sid}-pl",{{x:-40,opacity:0,duration:.45,ease:"power3.out"}},{b+.1});']
         if art: J += [f'tl.from("#{sid}-art",{{y:-50,opacity:0,duration:.4,ease:"back.out(2)"}},{b+.25});']
         J += [f'tl.from("#{sid}-w .ch",{{yPercent:110,opacity:0,duration:.4,stagger:.03,ease:"back.out(1.7)"}},{b+.35});',

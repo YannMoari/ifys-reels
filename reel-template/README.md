@@ -23,3 +23,9 @@ Goal: someone who does not care about French must want to travel. The PHOTO domi
 - Item fields: fr (with article), say (« luh POHN »), en, gr (with article), place (short!), fact, phrase/phrase_en/phrase_gr
   (fact and phrase are NOT shown on screen – put them in the caption: « 💬 On se retrouve sur le pont ? = Meet me on the bridge? »).
 - Items last 4.4 s (first 4.8 s). Example: example-2026-12-17-1400.json.
+
+## Activités: « Pour les enfants / Pour les grands » (Stephanie, 17/12)
+- Activities Reels alternate kids and grown-ups (4 + 4): item field "who": "enfants" (red chip) or "grands" (cream chip).
+- Words of 10+ letters get a smaller size automatically (no broken word like « balançoir/e »).
+- Avoid promoting one single café or brand twice in a day (17/12: no Café de Flore after the morning Reel).
+- Map cards: never show a café/brand as a spot; use landmarks, gardens, museums (map-template/configs/2026-12-17-paris-6e-v2.json).

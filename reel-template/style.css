@@ -72,3 +72,6 @@ body{margin:0;background:#000}
 .low-txt{top:auto;bottom:430px}.top-txt{top:300px}
 .txt .word,.txt .art,.meta,.where,.num{text-shadow:0 3px 18px rgba(0,0,0,.65)}
 .bg.card{inset:0;background-size:cover}
+
+.who{align-self:flex-start;font-family:IDB;font-size:30px;letter-spacing:.08em;padding:8px 20px;border-radius:12px;margin-bottom:0}.who.k{background:#D2453B;color:#fff}.who.a{background:#F6EFE3;color:#1F3A5F}
+.wordline.long .word{font-size:112px;letter-spacing:-2px}.low-txt .wordline.long .word{font-size:104px}
