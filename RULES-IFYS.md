@@ -8,6 +8,33 @@ review before publication, music instructions (music-template/).
 When this file and /home/claude/ifys-rules.md disagree, THIS FILE WINS. Copy every rule below into
 /home/claude/ifys-rules.md (replace the older rules it overrides, keep everything else).
 
+## 0. UPDATE 17/12/2026 16:00 – ONE CARNET + CARNET PROMO REEL (validated by Stephanie, applies from SATURDAY 19/12)
+This section overrides sections 5, 9, 10, 11 and 12 wherever they differ. 18/12 stays exactly as already built.
+- DAILY TIMETABLE from 19/12 (Cyprus time): 06:00 PLACES Reel · 09:00 THE CARNET carousel (ONE per destination)
+  + its ONE cover Story · 12:00 Rendez-vous musical (Mon/Wed/Sat, unchanged) · 14:00 ACTIVITIES Reel ·
+  18:00 FLAVOURS Reel · 21:00 CARNET PROMO REEL (Sunday 21:15, after the 20:30 « Carnet de la semaine »).
+  The 16:00 and 19:30 carousels are REMOVED. Never publish three category Carnets again (no duplicates).
+- THE CARNET = one comprehensive guide covering PLACES, ACTIVITIES and FLAVOURS + practical information, same
+  card design (4:5, 1080×1350), 14–16 cards. Order so that the first 10 (Instagram) work alone:
+  1 cover (destination name « {Lieu} & ses merveilles », « Le grand Carnet de voyage ») · 2–3 LIEUX · 4–5 ACTIVITÉS ·
+  6–7 SAVEURS · 8 « Le conseil IFYS » (access, parking, distances, seasons, verified prices/hours) ·
+  9 « Ma balade en 1 journée » (route) · 10 map card « Ce lieu sur La carte IFYS ». Cards 11–16 (Facebook only):
+  more places/activities/flavours, « Le saviez-vous ? », vocabulary card (FR + pronunciation + EN + ΕΛ), sources.
+  Each card keeps its category label (CARNET · LIEUX / ACTIVITÉS / SAVEURS / CONSEILS).
+  Facebook gets ALL cards, Instagram the first 10. Then ONE cover Story (section 11 wording).
+- EDITORIAL REELS (06:00, 14:00, 18:00) are unchanged except the end card and caption line:
+  reel-template spec field end.carnet = « Le Carnet complet · sur notre profil » (no hour), caption
+  « 📖 Le Carnet complet de {Lieu} : dans notre fil (publié à 09:00) ». Facebook captions add the Carnet permalink
+  (clickable) once it exists (14:00 and 18:00 Reels; the 06:00 Reel goes out before the Carnet).
+- CARNET PROMO REEL « Le Carnet s'ouvre »: promo-template/ (README there). Built automatically from the day's
+  Carnet JPEGs + the day's best photo. Instagram: REELS TAB ONLY (share_to_feed=false) so the grid stays clean;
+  Facebook Page: Reel. Caption template in promo-template/README.md; on Facebook add the Carnet permalink.
+- Review email the day before: show the ONE Carnet (first 10 cards marked « Instagram »), its cover Story,
+  the 3 Reels and the promo Reel contact sheet. URGENT checks: 05:45, 08:45, (11:45 music days), 13:45, 17:45, 20:45
+  (Sunday 21:00). Facebook posts per day: 4 Reels + 1 album + 1 Story (+ music) – far below 30.
+- Sunday: « Carnet de la semaine » 20:30 stays; the 21:15 promo Reel promotes the day's « Dimanche en famille » Carnet.
+- Content library (section 18): record per destination also the Carnet permalink and the promo Reel permalink.
+
 ## 1. Identity
 IFYS = a worldwide French-discovery and light French-learning platform. International audience (people who
 love France, travel, culture, food, experiences, a little French) – not only Cyprus. French at the centre,

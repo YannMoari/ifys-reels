@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-17",
+ "loc": "Saint-Germain · Paris 6e",
+ "title_l1": "Saint-Germain",
+ "title_l2": "& ses merveilles",
+ "carnet_label": "Paris 6e",
+ "hero": "https://images.unsplash.com/photo-1788101841102-7476321f050d?fm=jpg&q=88&w=2000",
+ "hero_focus_y": 0.35,
+ "cards": {
+  "lieux": ["../stories/2026-12-17/09h00-01.jpg", "../stories/2026-12-17/09h00-03.jpg"],
+  "activites": ["../stories/2026-12-17/16h00-02.jpg"],
+  "saveurs": ["../stories/2026-12-17/19h30-02.jpg", "../stories/2026-12-17/19h30-06.jpg"],
+  "conseils": "../stories/2026-12-17/09h00-12.jpg",
+  "carte": "../stories/2026-12-17/08h58-map.jpg",
+  "grid_cover": "../stories/2026-12-17/09h00-01.jpg"
+ }
+}

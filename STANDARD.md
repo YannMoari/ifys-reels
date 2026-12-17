@@ -24,8 +24,8 @@ Never: Eleni (or any AI character), share requests (« partage… »), hard sell
 (Small sample: 4 days, 13 IG / 2 FB followers. Re-check every Sunday with Windsor and update this list.)
 
 ## 1. Grid (Instagram profile)
-- [ ] One grid row = one place: 06:00 LIEUX 1/3 · 14:00 ACTIVITÉS 2/3 · 18:00 SAVEURS 3/3 (Reels) and the
-      three Carnet carousels form the row(s) of the same place. Nothing else that day in the grid.
+- [ ] From 19/12 the grid of a day = 06:00 LIEUX 1/3 · 09:00 the ONE Carnet · 14:00 ACTIVITÉS 2/3 · 18:00 SAVEURS 3/3
+      (+ music on Mon/Wed/Sat). The 21:00 Carnet promo Reel goes to the Reels tab ONLY (share_to_feed=false).
 - [ ] Music Reel (Mon/Wed/Sat 12:00) must not break the rows: publish it to the Reels tab only (not in the
       grid) when the tool allows it; otherwise warn Stephanie in the review email.
 - [ ] Never publish the same content twice (Reel + identical carousel with the same caption).
