@@ -131,16 +131,30 @@ locations, geographical relevance, distances, artisans and products (section 7B)
 invent opening hours, addresses, prices. Keep source URLs in the content record.
 
 ## 18. Content library
-Use the EXISTING library (no duplicate database): the Claude Sheet « Daily posts » / « Programme rules »
-(https://claude.ai/artifact/24RHub2Av2GfV7Ft7j1iU2) and the files of this repo. For each day record:
+Use the EXISTING library (no duplicate database): the files of this repo and La carte IFYS. (The old Sheet planner,
+« IFYS daily Reels email » and « IFYS daily to-do email » tasks of the old 08:30/18:00 system were switched off on
+17/12 at Stephanie's request; the Sheet stays as an archive.) For each day record:
 main destination, surrounding area, city + arrondissement (Thursdays), nearby villages and attractions,
 Reel files, Carnet files (9:16 and 4:5), Story cover, publication URLs (permalinks returned by the tools),
 map reference, sources. Thursdays also keep the list of arrondissements already featured per city.
 
 ## 19. Stephanie's manual part (unchanged)
 She receives before 17:00 the day before an email with everything for the next day, for review. Her manual tasks:
-1) review and approve; 2) add the new destination pin to « La carte IFYS »; 3) add the song on music days
-(Mon, Wed, Sat). Keep the review process.
+1) review and approve; 2) add the song on music days (Mon, Wed, Sat). Keep the review process.
+LA CARTE IFYS (Stephanie, 17/12): keep updating the interactive map EVERY DAY automatically, as done so far
+(map-template/, artifact https://claude.ai/artifact/6KqsGr5dYAJ4EJjzDojyYM): add the day's destination pin with
+its Reels and Carnets, and say in the review email that it is done (only if the update was confirmed).
+URGENT REMINDER (Stephanie, 17/12): 15 minutes BEFORE every publication slot (05:45, 08:45, 11:45 on music days,
+13:45, 15:45, 17:45, 19:15), if the content of that slot has NOT been validated by Stephanie (no « OK » or answer
+in this chat or by email to the review email), send her an URGENT email (Gmail send_message to
+ifysnicosia@gmail.com, subject « ⚠️ URGENT – IFYS {slot} ({dd/mm}) pas encore validé », with the post preview and
+a one-tap way to answer « OK »), plus a SendUserMessage. The same urgent email goes out at once whenever an
+automatic publication is refused or fails (« ⚠️ URGENT – IFYS {slot} ({dd/mm}) non publié : à publier à la main »,
+with the files attached). Schedule these urgent checks with the publish reminders each day.
+
+## 19b. Planning beyond 21/12
+New daily builders after Monday 21/12 will be decided by Stephanie on Sunday 20/12, depending on her credits.
+Do not create them before she decides.
 
 ## 20. Reliability
 Never say a post, Story, carousel, link or map update is done unless the tool confirmed it. If a step is refused or
