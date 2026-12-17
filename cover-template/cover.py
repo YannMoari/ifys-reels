@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """IFYS Reel cover « le rêve » – sell a piece of France while teaching French.
 Photo fades into night blue; one French dream phrase, its pronunciation for English speakers, English · Greek.
-Top: location pill + mini France with the pin. Numbered set 1/3 · 2/3 · 3/3 so a grid row = one place.
+Top: IFYS chip + location pill + mini France with the pin. Numbered set 1/3 · 2/3 · 3/3 so a grid row = one place.
    python3 cover-template/cover.py spec.json   (one object or a list; see README.md)"""
 import json, sys, os, math
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -19,6 +19,16 @@ CREAM = (246, 239, 227, 255)
 def fit_font(d, text, name, weight, size, maxw, minsize=40):
     while size > minsize and d.textlength(text, font=M.font(name, size, weight)) > maxw: size -= 3
     return M.font(name, size, weight)
+
+def brand_chip(d, loc, x=60, y=280):
+    """Navy « IFYS » chip joined to the white location pill: IFYS ● Saint-Germain · Paris 6e"""
+    fb = M.font('Montserrat.ttf', 36, 'ExtraBold'); fl = M.font('Montserrat.ttf', 34, 'Bold')
+    bw = d.textlength('IFYS', font=fb) + 56; tw = d.textlength(loc, font=fl); px = x + bw
+    d.rounded_rectangle([px - 36, y, px + tw + 92, y + 72], radius=36, fill=(255, 255, 255, 240))
+    d.ellipse([px + 24, y + 22, px + 52, y + 50], fill=M.rgb(M.RED)); d.text((px + 66, y + 36), loc, font=fl, fill=M.rgb(M.NAVY), anchor='lm')
+    d.rounded_rectangle([x, y, px + 8, y + 72], radius=36, fill=M.rgb(M.NAVY))
+    w1 = d.textlength('IFY', font=fb); w2 = d.textlength('S', font=fb); tx = x + (bw + 8 - w1 - w2) / 2
+    d.text((tx, y + 37), 'IFY', font=fb, fill=(255, 255, 255, 255), anchor='lm'); d.text((tx + w1, y + 37), 'S', font=fb, fill=M.rgb(M.RED), anchor='lm')
 
 def cover(s):
     photo = Image.open(s['photo']).convert('RGB')
@@ -43,10 +53,8 @@ def cover(s):
     ctx.arc(x, y, 10, 0, 2 * math.pi); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(3); ctx.stroke()
     mp = M.surface_to_pil(surf); img.paste(mp, (790, 250), mp)
     d = ImageDraw.Draw(img, 'RGBA')
-    # location pill (top left)
-    fl = M.font('Montserrat.ttf', 34, 'Bold'); loc = s['loc']
-    tw = d.textlength(loc, font=fl); d.rounded_rectangle([60, 280, 60 + tw + 92, 352], radius=36, fill=(255, 255, 255, 235))
-    d.ellipse([84, 302, 112, 330], fill=M.rgb(M.RED)); d.text((126, 316), loc, font=fl, fill=M.rgb(M.NAVY), anchor='lm')
+    # IFYS chip + location pill (top left) – the brand must be on every cover
+    brand_chip(d, s['loc'])
     # bottom block (inside the grid crop: y < 1680)
     lab = f"{s.get('part', '')}  ·  {SLOTS[s['slot']]}".strip(' ·')
     M.text_c(d, (W / 2, 1150), lab, M.font('Montserrat.ttf', 34, 'ExtraBold'), (255, 255, 255, 210))
