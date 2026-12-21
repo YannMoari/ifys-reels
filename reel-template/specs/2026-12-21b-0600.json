@@ -1,0 +1,128 @@
+{
+ "location": "Carcassonne · Aude",
+ "series": "CARCASSONNE · AUDE",
+ "music": "/home/claude/rv2/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1620815253545-03cf0bd96140?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "où on est !",
+  "sub": "Guess where we are · Μάντεψε πού είμαστε"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1746540698979-d4a90ee6b558?fm=jpg&q=88&w=2000",
+  "q": "Combien de tours a cette cité ?",
+  "sub": "How many towers? · Πόσους πύργους έχει;",
+  "options": [
+   "12",
+   "52",
+   "102"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-21-mystery.png",
+   "after": "hook",
+   "dur": 2.8
+  },
+  {
+   "img": "maps/2026-12-21-carc.png",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1746540698979-d4a90ee6b558?fm=jpg&q=88&w=2000",
+   "fr": "la cité",
+   "say": "lah see-TAY",
+   "en": "the walled city",
+   "gr": "η καστροπολιτεία",
+   "place": "La Cité · Carcassonne",
+   "fact": "52 tours · 3 km de remparts",
+   "phrase": "Quelle merveille !",
+   "phrase_en": "What a wonder!",
+   "phrase_gr": "Τι θαύμα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1758966392439-a17c2ca13e06?fm=jpg&q=88&w=2000",
+   "fr": "les remparts",
+   "say": "lay rahn-PAR",
+   "en": "the ramparts",
+   "gr": "τα τείχη",
+   "place": "Double enceinte",
+   "fact": "Deux murailles, l'une dans l'autre",
+   "phrase": "On fait le tour ?",
+   "phrase_en": "Shall we walk around?",
+   "phrase_gr": "Κάνουμε τον γύρο;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1694771216015-aa5865db26dc?fm=jpg&q=88&w=2000",
+   "fr": "le château",
+   "say": "luh sha-TOH",
+   "en": "the castle",
+   "gr": "το κάστρο",
+   "place": "Château comtal",
+   "fact": "Bâti au XIIe siècle",
+   "phrase": "On entre ?",
+   "phrase_en": "Shall we go in?",
+   "phrase_gr": "Μπαίνουμε;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1718102775231-d72daa5e4aba?fm=jpg&q=88&w=2000",
+   "fr": "la tour",
+   "say": "lah TOOR",
+   "en": "the tower",
+   "gr": "ο πύργος",
+   "place": "Les tours",
+   "fact": "Des toits pointus, comme un conte",
+   "phrase": "C'est magique !",
+   "phrase_en": "It's magical!",
+   "phrase_gr": "Είναι μαγικό!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1620814570826-782d6e0916a1?fm=jpg&q=88&w=2000",
+   "fr": "le pont",
+   "say": "luh POHN",
+   "en": "the bridge",
+   "gr": "η γέφυρα",
+   "place": "Le Pont Vieux · l'Aude",
+   "fact": "Il relie la Cité à la ville basse",
+   "phrase": "On traverse le pont ?",
+   "phrase_en": "Shall we cross the bridge?",
+   "phrase_gr": "Περνάμε τη γέφυρα;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1759571246454-b06c90723fac?fm=jpg&q=88&w=2000",
+   "fr": "la ville basse",
+   "say": "lah veel BAHS",
+   "en": "the lower town",
+   "gr": "η κάτω πόλη",
+   "place": "La Bastide Saint-Louis",
+   "fact": "La ville « d'en bas », pleine de vie",
+   "phrase": "On descend en ville ?",
+   "phrase_en": "Shall we go down to town?",
+   "phrase_gr": "Κατεβαίνουμε στην πόλη;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6?fm=jpg&q=88&w=2000",
+   "fr": "la nuit",
+   "say": "lah NWEE",
+   "en": "the night",
+   "gr": "η νύχτα",
+   "place": "La Cité illuminée",
+   "fact": "Elle brille chaque soir",
+   "phrase": "Que c'est beau la nuit !",
+   "phrase_en": "So beautiful at night!",
+   "phrase_gr": "Τι όμορφα τη νύχτα!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1753709697924-3f30695a50d7?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Carcassonne & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

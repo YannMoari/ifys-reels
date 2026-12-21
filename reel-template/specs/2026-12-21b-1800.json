@@ -1,0 +1,92 @@
+{
+ "location": "Carcassonne · Aude",
+ "series": "CARCASSONNE · AUDE",
+ "music": "/home/claude/rv2/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1465153690352-10c1b29577f8?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "le plat !",
+  "sub": "Guess the dish · Μάντεψε το πιάτο"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1700770089779-c30c44a5865a?fm=jpg&q=88&w=2000",
+  "q": "Le cassoulet, c'est surtout des…",
+  "sub": "Cassoulet is mostly… · Το κασουλέ είναι κυρίως…",
+  "options": [
+   "haricots",
+   "lentilles",
+   "pâtes"
+  ],
+  "answer": "A"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1700770089779-c30c44a5865a?fm=jpg&q=88&w=2000",
+   "fr": "le cassoulet",
+   "say": "luh ka-soo-LAY",
+   "en": "cassoulet",
+   "gr": "το κασουλέ",
+   "place": "Castelnaudary · Aude",
+   "fact": "Haricots, confit, saucisse",
+   "phrase": "C'est copieux !",
+   "phrase_en": "It's hearty!",
+   "phrase_gr": "Είναι χορταστικό!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1767117997091-5617a7a2968e?fm=jpg&q=88&w=2000",
+   "fr": "le confit de canard",
+   "say": "luh kohn-FEE duh ka-NAR",
+   "en": "duck confit",
+   "gr": "το κονφί πάπιας",
+   "place": "Sud-Ouest",
+   "fact": "Cuit lentement dans sa graisse",
+   "phrase": "Ça fond dans la bouche !",
+   "phrase_en": "It melts in your mouth!",
+   "phrase_gr": "Λιώνει στο στόμα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1582391123232-6130296f1fcd?fm=jpg&q=88&w=2000",
+   "fr": "le magret",
+   "say": "luh ma-GRAY",
+   "en": "duck breast",
+   "gr": "το στήθος πάπιας",
+   "place": "Sud-Ouest",
+   "fact": "Rosé, avec des légumes",
+   "phrase": "Saignant, s'il vous plaît !",
+   "phrase_en": "Rare, please!",
+   "phrase_gr": "Μισοψημένο, παρακαλώ!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1567590997610-cca4b1fd9027?fm=jpg&q=88&w=2000",
+   "fr": "le raisin",
+   "say": "luh ray-ZAN",
+   "en": "the grapes",
+   "gr": "το σταφύλι",
+   "place": "Vignobles de l'Aude",
+   "fact": "Corbières, Minervois, Limoux…",
+   "phrase": "Quel beau raisin !",
+   "phrase_en": "What lovely grapes!",
+   "phrase_gr": "Τι ωραία σταφύλια!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1543418219-44e30b057fea?fm=jpg&q=88&w=2000",
+   "fr": "le vin",
+   "say": "luh VAN",
+   "en": "the wine",
+   "gr": "το κρασί",
+   "place": "Autour de la Cité",
+   "fact": "Des vignes à perte de vue",
+   "phrase": "À votre santé !",
+   "phrase_en": "Cheers!",
+   "phrase_gr": "Στην υγειά σας!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Carcassonne & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

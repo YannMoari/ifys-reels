@@ -1,0 +1,136 @@
+{
+ "location": "Carcassonne · Aude",
+ "series": "CARCASSONNE · AUDE",
+ "music": "/home/claude/rv2/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1769317048871-9b150a644304?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "l'activité !",
+  "sub": "Guess the activity · Μάντεψε τη δραστηριότητα"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1746540690014-fc3f913df074?fm=jpg&q=88&w=2000",
+  "q": "Sur les remparts, on fait…",
+  "sub": "On the ramparts, you… · Στα τείχη κάνεις…",
+  "options": [
+   "du ski",
+   "le tour à pied",
+   "du surf"
+  ],
+  "answer": "B"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1746540690014-fc3f913df074?fm=jpg&q=88&w=2000",
+   "fr": "le chemin de ronde",
+   "say": "luh shuh-MAN duh ROHND",
+   "en": "the wall walk",
+   "gr": "ο διάδρομος των τειχών",
+   "place": "Les remparts",
+   "fact": "Le tour complet : environ 1,5 km",
+   "phrase": "On marche là-haut !",
+   "phrase_en": "We walk up there!",
+   "phrase_gr": "Περπατάμε εκεί πάνω!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1769317048871-9b150a644304?fm=jpg&q=88&w=2000",
+   "fr": "la porte",
+   "say": "lah PORT",
+   "en": "the gate",
+   "gr": "η πύλη",
+   "place": "Porte Narbonnaise",
+   "fact": "On entre comme au Moyen Âge",
+   "phrase": "On entre dans la cité !",
+   "phrase_en": "Let's enter the city!",
+   "phrase_gr": "Μπαίνουμε στην πόλη!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1595751053074-c20010323845?fm=jpg&q=88&w=2000",
+   "fr": "le bateau",
+   "say": "luh ba-TOH",
+   "en": "the boat",
+   "gr": "η βάρκα",
+   "place": "Canal du Midi",
+   "fact": "Un bateau sans permis, à louer",
+   "phrase": "On part en bateau ?",
+   "phrase_en": "Shall we go by boat?",
+   "phrase_gr": "Πάμε με βάρκα;",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1645390841042-77720e06e2b9?fm=jpg&q=88&w=2000",
+   "fr": "le vélo",
+   "say": "luh vay-LOH",
+   "en": "the bike",
+   "gr": "το ποδήλατο",
+   "place": "Canal du Midi",
+   "fact": "À vélo, à l'ombre des platanes",
+   "phrase": "On prend les vélos ?",
+   "phrase_en": "Shall we take the bikes?",
+   "phrase_gr": "Παίρνουμε τα ποδήλατα;",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1543418219-44e30b057fea?fm=jpg&q=88&w=2000",
+   "fr": "la vigne",
+   "say": "lah VEEN-yuh",
+   "en": "the vineyard",
+   "gr": "το αμπέλι",
+   "place": "Autour de Carcassonne",
+   "fact": "La Cité est entourée de vignes",
+   "phrase": "On visite un domaine ?",
+   "phrase_en": "Shall we visit a wine estate?",
+   "phrase_gr": "Επισκεπτόμαστε ένα κτήμα;",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1544212415-b269f18bf7ed?fm=jpg&q=88&w=2000",
+   "fr": "le manège",
+   "say": "luh ma-NEZH",
+   "en": "the merry-go-round",
+   "gr": "το καρουζέλ",
+   "place": "Magie de Noël",
+   "fact": "Manèges et patinoire jusqu'au 3 janvier",
+   "phrase": "Encore un tour !",
+   "phrase_en": "One more ride!",
+   "phrase_gr": "Άλλον έναν γύρο!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1620815253545-03cf0bd96140?fm=jpg&q=88&w=2000",
+   "fr": "le spectacle",
+   "say": "luh spek-TAH-kluh",
+   "en": "the show",
+   "gr": "η παράσταση",
+   "place": "Festival de Carcassonne",
+   "fact": "Concerts en plein air en juillet",
+   "phrase": "Quel spectacle !",
+   "phrase_en": "What a show!",
+   "phrase_gr": "Τι παράσταση!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1753709697924-3f30695a50d7?fm=jpg&q=88&w=2000",
+   "fr": "le coucher de soleil",
+   "say": "luh koo-SHAY duh so-LAY",
+   "en": "the sunset",
+   "gr": "το ηλιοβασίλεμα",
+   "place": "Vue sur la Cité",
+   "fact": "La Cité devient dorée",
+   "phrase": "Regarde le ciel !",
+   "phrase_en": "Look at the sky!",
+   "phrase_gr": "Κοίτα τον ουρανό!",
+   "who": "enfants"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1746540698979-d4a90ee6b558?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Carcassonne & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}
