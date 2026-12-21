@@ -1,0 +1,159 @@
+{
+ "_doc": "Historique des publications IFYS. Une ligne = une publication CONFIRMÉE par l'outil (id renvoyé). status: published | failed | deleted. Ajouter avec tools/log_pub.py.",
+ "items": [
+  {
+   "date": "2026-12-16",
+   "slot": "06:00",
+   "dest": "gavarnie",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18075448037503228",
+   "url": "https://www.instagram.com/reel/Dg_skHxRbDy/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "14:00",
+   "dest": "gavarnie",
+   "cat": "activites",
+   "platform": "instagram",
+   "id": "18128452906898482",
+   "url": "https://www.instagram.com/reel/DhAjiuNB_oE/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "18:00",
+   "dest": "gavarnie",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18137986717681896",
+   "url": "https://www.instagram.com/reel/DhA--57su_K/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "06:00",
+   "dest": "saint-germain-des-pres",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18069971042796150",
+   "url": "https://www.instagram.com/reel/DhCRZssz54P/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "06:00",
+   "dest": "saint-germain-des-pres",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "reel 1910233883329522",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "14:00",
+   "dest": "saint-germain-des-pres",
+   "cat": "activites",
+   "platform": "instagram",
+   "id": "18117480923271243",
+   "url": "https://www.instagram.com/reel/DhDISebBuq1/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "14:00",
+   "dest": "saint-germain-des-pres",
+   "cat": "activites",
+   "platform": "facebook",
+   "id": "reel 1718977653285119",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-17",
+   "slot": "18:00",
+   "dest": "saint-germain-des-pres",
+   "cat": "saveurs",
+   "status": "failed",
+   "error": "non publié : limite d'utilisation Claude + connexion Windsor coupée (17-20/12)"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "06:30",
+   "dest": "france-insolite-ep1",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18117918758616307",
+   "status": "published",
+   "note": "à supprimer à la main (demande de Stephanie)"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "06:30",
+   "dest": "france-insolite-ep1",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122108523207579472",
+   "status": "deleted"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "07:00",
+   "dest": "carcassonne",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18144552859729554",
+   "url": "https://www.instagram.com/reel/DhMrqtvPtuR/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "07:00",
+   "dest": "carcassonne",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122108534295579472",
+   "url": "https://www.facebook.com/reel/1168234656076067",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "09:00",
+   "dest": "carcassonne",
+   "cat": "carnet",
+   "platform": "instagram",
+   "id": "18176116177478930",
+   "url": "https://www.instagram.com/p/DhM5Rhsly50/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "09:00",
+   "dest": "carcassonne",
+   "cat": "carnet",
+   "platform": "facebook",
+   "id": "1536695892840860_122108567739579472",
+   "url": "https://www.facebook.com/1536695892840860_122108567739579472",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "09:00",
+   "dest": "carcassonne",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18204355720390389",
+   "status": "published",
+   "note": "ancienne Story de 09h02 (remplacée par 20h00 à partir du 22/12)"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "09:00",
+   "dest": "carcassonne",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "2270520407217863",
+   "status": "published"
+  }
+ ]
+}

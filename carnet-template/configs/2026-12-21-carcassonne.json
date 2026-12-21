@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-21",
+ "dest": "Carcassonne",
+ "cover_spec": "carnet-template/configs/2026-12-21-carcassonne-cover.json",
+ "cards": [
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1718102775231-d72daa5e4aba",
+   "license": "Unsplash License",
+   "place": "Aude",
+   "title": "La Cité",
+   "fr": "« les remparts » /lay rahn-PAR/",
+   "en": "52 towers and 3 km of double walls · UNESCO World Heritage since 1997",
+   "gr": "52 πύργοι και 3 χλμ. διπλά τείχη · UNESCO από το 1997",
+   "cx": 0.5,
+   "cy": 0.45,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/en/list/345/",
+   "sources": [
+    "https://whc.unesco.org/en/list/345/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1694771216015-aa5865db26dc",
+   "license": "Unsplash License",
+   "place": "La Cité",
+   "title": "Le château comtal",
+   "fr": "« le château » /luh sha-TOH/",
+   "en": "built in the 12th century by the Trencavel family, with its own walls",
+   "gr": "χτισμένο τον 12ο αιώνα από τους Τρενκαβέλ, με δικά του τείχη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "remparts-carcassonne.fr",
+   "info_url": "http://www.remparts-carcassonne.fr/en/",
+   "sources": [
+    "http://www.remparts-carcassonne.fr/en/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1746540690014-fc3f913df074",
+   "license": "Unsplash License",
+   "place": "Les remparts",
+   "title": "Le chemin de ronde",
+   "fr": "« On marche là-haut ! » /ohn marsh lah-OH/",
+   "en": "the full wall walk, about 1.5 km, with views over the Aude plain",
+   "gr": "όλος ο γύρος των τειχών, περίπου 1,5 χλμ., με θέα στην πεδιάδα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourisme-occitanie.com",
+   "info_url": "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/",
+   "sources": [
+    "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1595751053074-c20010323845",
+   "license": "Unsplash License",
+   "place": "Canal du Midi",
+   "title": "Le bateau",
+   "fr": "« le bateau » /luh ba-TOH/",
+   "en": "rent a boat without a licence on the Canal du Midi (UNESCO, 1996)",
+   "gr": "νοίκιασε βάρκα χωρίς δίπλωμα στο Canal du Midi (UNESCO, 1996)",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "tourisme-occitanie.com",
+   "info_url": "https://www.tourisme-occitanie.com/decouverte-gastronomique-a-m-gallery-hotel-de-la-cite/carcassonne",
+   "sources": [
+    "https://www.tourisme-occitanie.com/decouverte-gastronomique-a-m-gallery-hotel-de-la-cite/carcassonne"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1700770089779-c30c44a5865a",
+   "license": "Unsplash License",
+   "place": "Castelnaudary · Aude",
+   "title": "Le cassoulet",
+   "fr": "« C'est copieux ! » /say ko-PYUH/",
+   "en": "white beans, duck confit and sausage, slowly baked in a clay pot",
+   "gr": "φασόλια, κονφί πάπιας και λουκάνικο, σε πήλινο σκεύος",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "audetourisme.com",
+   "info_url": "https://www.audetourisme.com/en/see-and-do/not-to-be-missed/castelnaudary-cassoulet/",
+   "sources": [
+    "https://www.audetourisme.com/en/see-and-do/not-to-be-missed/castelnaudary-cassoulet/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1767117997091-5617a7a2968e",
+   "license": "Unsplash License",
+   "place": "Sud-Ouest",
+   "title": "Le confit de canard",
+   "fr": "« le canard » /luh ka-NAR/",
+   "en": "duck slowly cooked in its own fat: crispy outside, tender inside",
+   "gr": "πάπια μαγειρεμένη αργά στο λίπος της: τραγανή και τρυφερή",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "fr.wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/Confit_de_canard",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Confit_de_canard"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1769317048871-9b150a644304",
+   "license": "Unsplash License",
+   "place": "Le conseil IFYS",
+   "title": "Le conseil IFYS",
+   "fr": "« tôt le matin » /toh luh ma-TAN/",
+   "en": "come early: the Cité streets are free, castle and walls need a ticket. Christmas lights until 3 January",
+   "gr": "έλα νωρίς: τα σοκάκια είναι δωρεάν, το κάστρο θέλει εισιτήριο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourisme-carcassonne.fr",
+   "info_url": "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/",
+   "sources": [
+    "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1759571246454-b06c90723fac",
+   "license": "Unsplash License",
+   "place": "Ma balade en 1 journée",
+   "title": "Ma balade en 1 journée",
+   "fr": "« la balade » /lah ba-LAD/",
+   "en": "morning: the Cité and its walls → lunch: cassoulet → afternoon: Pont Vieux, lower town, Christmas market → evening: the Cité lit up",
+   "gr": "πρωί η Cité → μεσημέρι κασουλέ → απόγευμα κάτω πόλη → βράδυ η φωτισμένη Cité",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "tourisme-carcassonne.fr",
+   "info_url": "https://www.tourisme-carcassonne.fr/",
+   "sources": [
+    "https://www.tourisme-carcassonne.fr/"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-21-carc-feed.png",
+   "map_config": "configs/2026-12-21-carc.json"
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1620814570826-782d6e0916a1",
+   "license": "Unsplash License",
+   "place": "L'Aude",
+   "title": "Le Pont Vieux",
+   "fr": "« le pont » /luh POHN/",
+   "en": "the old stone bridge between the Cité and the lower town",
+   "gr": "η παλιά πέτρινη γέφυρα ανάμεσα στην Cité και την κάτω πόλη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourisme-carcassonne.fr",
+   "info_url": "https://www.tourisme-carcassonne.fr/",
+   "sources": [
+    "https://www.tourisme-carcassonne.fr/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6",
+   "license": "Unsplash License",
+   "place": "La nuit",
+   "title": "La Cité illuminée",
+   "fr": "« la nuit » /lah NWEE/",
+   "en": "at night the walls glow like a golden crown",
+   "gr": "τη νύχτα τα τείχη λάμπουν σαν χρυσό στέμμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "tourisme-occitanie.com",
+   "info_url": "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/",
+   "sources": [
+    "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1544212415-b269f18bf7ed",
+   "license": "Unsplash License",
+   "place": "Magie de Noël",
+   "title": "La Magie de Noël",
+   "fr": "« le manège » /luh ma-NEZH/",
+   "en": "Christmas market, rides and ice rink: 2 December to 3 January",
+   "gr": "χριστουγεννιάτικη αγορά, καρουζέλ, παγοδρόμιο: 2/12 – 3/1",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourisme-carcassonne.fr",
+   "info_url": "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/",
+   "sources": [
+    "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1543418219-44e30b057fea",
+   "license": "Unsplash License",
+   "place": "Vignobles de l'Aude",
+   "title": "Le vin",
+   "fr": "« À votre santé ! » /ah vo-truh sahn-TAY/",
+   "en": "the Cité sits among vineyards: Corbières, Minervois, Limoux",
+   "gr": "η Cité ανάμεσα σε αμπέλια: Corbières, Minervois, Limoux",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "audetourisme.com",
+   "info_url": "https://www.audetourisme.com/",
+   "sources": [
+    "https://www.audetourisme.com/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1588278183316-7c7a88cc683d",
+   "license": "Unsplash License",
+   "place": "Le saviez-vous ?",
+   "title": "Sauvée de la ruine",
+   "fr": "« sauver » /soh-VAY/",
+   "en": "in the 1800s the Cité was a ruin used as a stone quarry; Viollet-le-Duc restored it from 1853",
+   "gr": "τον 19ο αιώνα ήταν ερείπιο· ο Viollet-le-Duc την αναστήλωσε από το 1853",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "fr.wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Cit%C3%A9_de_Carcassonne"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1465153690352-10c1b29577f8",
+   "license": "Unsplash License",
+   "place": "Les animaux",
+   "title": "Le canard",
+   "fr": "« coin-coin ! » /kwan KWAN/",
+   "en": "the duck is the star of South-West cooking: confit, magret, cassoulet",
+   "gr": "η πάπια είναι το αστέρι της κουζίνας του Νοτιοδυτικού",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "fr.wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/Canard_domestique",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Canard_domestique"
+   ]
+  }
+ ]
+}

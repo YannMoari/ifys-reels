@@ -102,7 +102,13 @@ def split_art(fr, g=None):
     return a, rest, gg
 
 def letters(txt, cls, idp):
-    return "".join(f'<span class="ch {cls}" id="{idp}-{k}">{e(c) if c != " " else "&nbsp;"}</span>' for k, c in enumerate(txt))
+    # 21/12: each word stays whole (nowrap group) – a line may break only BETWEEN words, never inside one
+    out, k = [], 0
+    for wi, word in enumerate(txt.split(" ")):
+        if wi: out.append(f'<span class="ch {cls}" id="{idp}-{k}">&nbsp;</span>'); k += 1
+        chars = "".join(f'<span class="ch {cls}" id="{idp}-{k + j}">{e(c)}</span>' for j, c in enumerate(word)); k += len(word)
+        out.append(f'<span style="display:inline-flex;flex-wrap:nowrap">{chars}</span>')
+    return "".join(out)
 
 H = []; J = []
 for i, s in enumerate(S):

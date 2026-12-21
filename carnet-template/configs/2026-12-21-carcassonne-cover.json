@@ -1,0 +1,19 @@
+{
+ "dest": "Carcassonne",
+ "sub": "& ses merveilles",
+ "region": "Aude · Occitanie",
+ "focus_y": 0.5,
+ "word": {
+  "fr": "la cité",
+  "say": "lah see-TAY",
+  "en": "the walled city",
+  "gr": "η καστροπολιτεία"
+ },
+ "candidates": [
+  "https://images.unsplash.com/photo-1753709697924-3f30695a50d7",
+  "https://images.unsplash.com/photo-1746540698979-d4a90ee6b558",
+  "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6"
+ ],
+ "photo": "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6",
+ "chosen": "3 – night, golden walls, calm title zone, strongest atmosphere (test)"
+}

@@ -1,0 +1,547 @@
+{
+ "_doc": "Base destinations IFYS (21/12/2026). Statuts: publie = preuve (permalien) · programme = planifié pas encore publié · identifie = recherché/créé mais non publié · reserve = gardé pour une future campagne (à vérifier avant usage). Ne jamais marquer 'publie' sans permalien. Mettre à jour après chaque publication (tools/log_pub.py).",
+ "destinations": [
+  {
+   "id": "rocamadour",
+   "dest": "Rocamadour",
+   "dept": "Lot (46)",
+   "region": "Occitanie",
+   "series": "departement",
+   "date": "2026-12-14",
+   "published": {
+    "lieux": [
+     {
+      "name": "Rocamadour, village accroché à la falaise",
+      "proof": "https://www.instagram.com/p/Dg7J12VDF-W/"
+     }
+    ],
+    "saveurs": [
+     {
+      "name": "Rocamadour AOP (fromage de chèvre)",
+      "proof": "https://www.instagram.com/p/Dg74qp-CDBx/"
+     },
+     {
+      "name": "Foie gras du Quercy",
+      "proof": "https://www.instagram.com/p/Dg74qp-CDBx/"
+     },
+     {
+      "name": "Magret de canard du Quercy",
+      "proof": "https://www.instagram.com/p/Dg74qp-CDBx/"
+     }
+    ],
+    "activites": []
+   },
+   "identified": [],
+   "reserved": [],
+   "future_destinations": [],
+   "sources": [],
+   "note": "Ancien format (posts photo), avant les Reels/Carnet."
+  },
+  {
+   "id": "mont-saint-michel",
+   "dest": "Mont-Saint-Michel",
+   "dept": "Manche (50)",
+   "region": "Normandie",
+   "series": "departement",
+   "date": "2026-12-15",
+   "published": {
+    "lieux": [
+     {
+      "name": "Mont-Saint-Michel (abbaye, île à marée haute)",
+      "proof": "https://www.instagram.com/reel/Dg9cWcMiNan/"
+     },
+     {
+      "name": "Saint-Malo",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     },
+     {
+      "name": "Bayeux",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     },
+     {
+      "name": "Omaha Beach",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     }
+    ],
+    "saveurs": [
+     {
+      "name": "Omelette de la Mère Poulard",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     },
+     {
+      "name": "Moules de la baie",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     },
+     {
+      "name": "Huîtres de Cancale",
+      "proof": "https://www.instagram.com/reel/Dg-moGBDoK1/"
+     },
+     {
+      "name": "Camembert (rôti au four)",
+      "proof": "https://www.instagram.com/p/Dg-iyjKjbpK/"
+     },
+     {
+      "name": "Pommes du Pays d'Auge, cidre, calvados",
+      "proof": "https://www.instagram.com/p/Dg-iyjKjbpK/"
+     }
+    ],
+    "activites": []
+   },
+   "identified": [],
+   "reserved": [],
+   "future_destinations": [],
+   "sources": [],
+   "note": "Ancien format."
+  },
+  {
+   "id": "gavarnie",
+   "dest": "Gavarnie",
+   "dept": "Hautes-Pyrénées (65)",
+   "region": "Occitanie",
+   "series": "departement",
+   "date": "2026-12-16",
+   "published": {
+    "lieux": [
+     {
+      "name": "Cirque de Gavarnie (Grande Cascade 422 m)",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "L'ours",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Pont Napoléon",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Gouffre d'Esparros",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Grottes de Bétharram",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Col du Tourmalet",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Lourdes",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Pic du Midi (2 877 m)",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Pont d'Espagne",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     },
+     {
+      "name": "Lac de Gaube",
+      "proof": "https://www.instagram.com/reel/Dg_skHxRbDy/"
+     }
+    ],
+    "activites": [
+     {
+      "name": "Canyoning",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Cheval",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "GR10",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Marmottes",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Grotte de Gargas",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Luge du Hautacam",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Rafting sur le Gave de Pau",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Via ferrata de Cauterets",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Parapente à Saint-Lary",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Bains thermaux",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Piste 007 de Peyragudes",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     },
+     {
+      "name": "Grand Tourmalet",
+      "proof": "https://www.instagram.com/reel/DhAjiuNB_oE/"
+     }
+    ],
+    "saveurs": [
+     {
+      "name": "Berlingots de Cauterets",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Tarte aux myrtilles",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Vin de Madiran",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Ossau-Iraty",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Haricot tarbais",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Garbure",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Agneau de Barèges-Gavarnie",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     },
+     {
+      "name": "Jambon noir de Bigorre",
+      "proof": "https://www.instagram.com/reel/DhA--57su_K/"
+     }
+    ]
+   },
+   "identified": [],
+   "reserved": [
+    {
+     "name": "Cirque de Troumouse",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Gâteau à la broche",
+     "status": "a_verifier"
+    }
+   ],
+   "future_destinations": [
+    "Cauterets",
+    "Lourdes (déjà citée le 16/12)",
+    "Luz-Saint-Sauveur",
+    "Barèges",
+    "Argelès-Gazost"
+   ],
+   "sources": [],
+   "note": "Le Reel du 16/12 mentionnait Eleni (règle abandonnée depuis)."
+  },
+  {
+   "id": "saint-germain-des-pres",
+   "dest": "Saint-Germain-des-Prés",
+   "dept": "Paris 6e (75)",
+   "region": "Île-de-France",
+   "series": "paris",
+   "episode": 1,
+   "date": "2026-12-17",
+   "published": {
+    "lieux": [
+     {
+      "name": "Église Saint-Sulpice",
+      "proof": "https://www.instagram.com/reel/DhCRZssz54P/"
+     },
+     {
+      "name": "Fontaine Saint-Michel et son dragon",
+      "proof": "https://www.instagram.com/reel/DhCRZssz54P/"
+     },
+     {
+      "name": "Café de Flore",
+      "proof": "https://www.instagram.com/reel/DhCRZssz54P/"
+     },
+     {
+      "name": "Boulevard Saint-Germain",
+      "proof": "https://www.instagram.com/reel/DhCRZssz54P/"
+     },
+     {
+      "name": "Jardin du Luxembourg",
+      "proof": "https://www.instagram.com/reel/DhCRZssz54P/"
+     }
+    ],
+    "activites": [
+     {
+      "name": "Voiliers du Grand Bassin (Luxembourg)",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Grand orgue de Saint-Sulpice",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Aire de jeux du Luxembourg",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Échecs en plein air (Luxembourg)",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Monnaie de Paris",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Bouquinistes du quai de Conti",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     },
+     {
+      "name": "Pont des Arts",
+      "proof": "https://www.instagram.com/reel/DhDISebBuq1/"
+     }
+    ],
+    "saveurs": []
+   },
+   "identified": [
+    {
+     "cat": "saveurs",
+     "name": "Poilâne (rue du Cherche-Midi)",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Huîtres en terrasse",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Le Procope",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Pierre Hermé (macarons)",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Patrick Roger (chocolat)",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Marché Saint-Germain (fromage)",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Guy Savoy (Monnaie de Paris)",
+     "note": "Reel 18:00 du 17/12 construit, publication non confirmée (panne 17-20/12)"
+    }
+   ],
+   "reserved": [],
+   "future_destinations": [
+    "Paris, épisode 2 (24/12)"
+   ],
+   "sources": [],
+   "note": "2 Reels Instagram du 18/12 sans légende (DhFuUgKDAcE, DhGIl7DGwlW) : contenu non identifié, à vérifier."
+  },
+  {
+   "id": "france-insolite-ep1",
+   "dest": "La France insolite · épisode 1",
+   "dept": "plusieurs",
+   "region": "France",
+   "series": "insolite",
+   "date": "2026-12-18 (prévu)",
+   "published": {
+    "lieux": [],
+    "activites": [],
+    "saveurs": []
+   },
+   "identified": [
+    {
+     "cat": "lieux",
+     "name": "Dune du Pilat"
+    },
+    {
+     "cat": "lieux",
+     "name": "Saint-Michel d'Aiguilhe"
+    },
+    {
+     "cat": "lieux",
+     "name": "Catacombes de Paris"
+    },
+    {
+     "cat": "lieux",
+     "name": "Pont d'Arc"
+    },
+    {
+     "cat": "lieux",
+     "name": "Ocres de Roussillon"
+    },
+    {
+     "cat": "lieux",
+     "name": "Pont du Gard"
+    },
+    {
+     "cat": "lieux",
+     "name": "Notre-Dame de France (Le Puy)"
+    },
+    {
+     "cat": "activites",
+     "name": "Pas dans le Vide (Aiguille du Midi)"
+    },
+    {
+     "cat": "activites",
+     "name": "Gouffre de Padirac"
+    },
+    {
+     "cat": "activites",
+     "name": "Canoë sous le Pont d'Arc"
+    },
+    {
+     "cat": "activites",
+     "name": "Sentier des Ocres"
+    },
+    {
+     "cat": "activites",
+     "name": "Baignade au Pont du Gard"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Escargots de Bourgogne"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Truffe du Périgord"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Roquefort"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Canelé de Bordeaux"
+    }
+   ],
+   "reserved": [],
+   "future_destinations": [],
+   "sources": [
+    "https://ladunedupilat.com/en/",
+    "https://www.myhauteloire.fr/",
+    "https://pontdugard.fr/en/"
+   ],
+   "note": "Pack complet construit (non publié, sauf 1 Reel le 21/12 vers 06h30 : supprimé de Facebook, à supprimer d'Instagram à la main). Réutilisable un vendredi après nouvelle vérification."
+  },
+  {
+   "id": "carcassonne",
+   "dest": "Carcassonne",
+   "dept": "Aude (11)",
+   "region": "Occitanie",
+   "series": "departement",
+   "date": "2026-12-21",
+   "published": {
+    "lieux": [
+     {
+      "name": "La Cité (52 tours, 3 km de remparts, UNESCO 1997)",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "Les remparts (double enceinte)",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "Château comtal (XIIe s.)",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "Les tours",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "Pont Vieux sur l'Aude",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "Bastide Saint-Louis (ville basse)",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     },
+     {
+      "name": "La Cité illuminée",
+      "proof": "https://www.instagram.com/reel/DhMrqtvPtuR/"
+     }
+    ],
+    "carnet": [
+     {
+      "name": "Carnet Carcassonne & ses merveilles (16 cartes)",
+      "proof": "https://www.instagram.com/p/DhM5Rhsly50/"
+     }
+    ],
+    "activites": [],
+    "saveurs": []
+   },
+   "programmed": {
+    "activites": [
+     "Chemin de ronde",
+     "Porte Narbonnaise",
+     "Bateau sur le canal du Midi",
+     "Vélo le long du canal",
+     "Domaine viticole",
+     "Manèges de la Magie de Noël",
+     "Festival de Carcassonne (juillet)",
+     "Coucher de soleil sur la Cité"
+    ],
+    "saveurs": [
+     "Cassoulet (Castelnaudary)",
+     "Confit de canard",
+     "Magret",
+     "Raisin",
+     "Vins de l'Aude (Corbières, Minervois, Limoux)"
+    ]
+   },
+   "identified": [],
+   "reserved": [
+    {
+     "name": "Lagrasse",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Châteaux cathares (Peyrepertuse, Quéribus)",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Minerve",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Le Somail (canal du Midi)",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Limoux et sa blanquette",
+     "status": "a_verifier"
+    }
+   ],
+   "future_destinations": [
+    "Castelnaudary",
+    "Pays cathare"
+   ],
+   "sources": [
+    "https://whc.unesco.org/en/list/345/",
+    "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/",
+    "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/",
+    "https://www.audetourisme.com/en/see-and-do/not-to-be-missed/castelnaudary-cassoulet/"
+   ]
+  }
+ ]
+}
