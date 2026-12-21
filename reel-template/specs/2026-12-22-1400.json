@@ -1,0 +1,123 @@
+{
+ "location": "Colmar · Haut-Rhin",
+ "series": "COLMAR · HAUT-RHIN",
+ "music": "/home/claude/rv2/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1769722039460-0d9832079217?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "l'activité !",
+  "sub": "Guess the activity · Μάντεψε τη δραστηριότητα"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1599653599637-c7cc4ffff3f4?fm=jpg&q=88&w=2000",
+  "q": "Sur la Lauch, on monte dans…",
+  "sub": "On the Lauch, you get into… · Στη Lauch ανεβαίνεις σε…",
+  "options": [
+   "un avion",
+   "une barque",
+   "un train"
+  ],
+  "answer": "B"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1599653599637-c7cc4ffff3f4?fm=jpg&q=88&w=2000",
+   "fr": "la barque",
+   "say": "lah BARK",
+   "en": "the little boat",
+   "gr": "η βαρκούλα",
+   "place": "Petite Venise",
+   "fact": "25 minutes sur l'eau",
+   "phrase": "On monte à bord !",
+   "phrase_en": "All aboard!",
+   "phrase_gr": "Ανεβαίνουμε!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1733816042364-4422d1aacad5?fm=jpg&q=88&w=2000",
+   "fr": "le marché de Noël",
+   "say": "luh mar-SHAY duh no-EL",
+   "en": "the Christmas market",
+   "gr": "η χριστουγεννιάτικη αγορά",
+   "place": "Vieux Colmar",
+   "fact": "Six marchés jusqu'au 29/12",
+   "phrase": "On fait un tour ?",
+   "phrase_en": "Shall we look around?",
+   "phrase_gr": "Κάνουμε μια βόλτα;",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1544212415-85fec3f52087?fm=jpg&q=88&w=2000",
+   "fr": "le manège",
+   "say": "luh ma-NEZH",
+   "en": "the merry-go-round",
+   "gr": "το καρουζέλ",
+   "place": "Noël à Colmar",
+   "fact": "Un tour pour les petits",
+   "phrase": "Encore un tour !",
+   "phrase_en": "One more ride!",
+   "phrase_gr": "Άλλη μια βόλτα!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1760995579965-3a1e5cb3dcd2?fm=jpg&q=88&w=2000",
+   "fr": "la balade",
+   "say": "lah ba-LAD",
+   "en": "the walk",
+   "gr": "η βόλτα",
+   "place": "Vieille ville",
+   "fact": "Un centre historique piéton",
+   "phrase": "On marche ?",
+   "phrase_en": "Shall we walk?",
+   "phrase_gr": "Περπατάμε;",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1675026294659-0ee76bb66975?fm=jpg&q=88&w=2000",
+   "fr": "la route des vins",
+   "say": "lah root day VAN",
+   "en": "the wine route",
+   "gr": "ο δρόμος του κρασιού",
+   "place": "Autour de Colmar",
+   "fact": "De village en village",
+   "phrase": "On prend la route !",
+   "phrase_en": "Let's hit the road!",
+   "phrase_gr": "Πάμε για δρόμο!",
+   "who": "grands"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1730470566893-7199c999cae3?fm=jpg&q=88&w=2000",
+   "fr": "le château",
+   "say": "luh sha-TOH",
+   "en": "the castle",
+   "gr": "το κάστρο",
+   "place": "Haut-Kœnigsbourg",
+   "fact": "Noël au château jusqu'au 3/1",
+   "phrase": "On monte au château !",
+   "phrase_en": "Up to the castle!",
+   "phrase_gr": "Ανεβαίνουμε στο κάστρο!",
+   "who": "enfants"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1636107291840-2bc857f612ba?fm=jpg&q=88&w=2000",
+   "fr": "le sapin",
+   "say": "luh sa-PAN",
+   "en": "the Christmas tree",
+   "gr": "το έλατο",
+   "place": "Noël à Colmar",
+   "fact": "La ville s'illumine le soir",
+   "phrase": "Qu'il est grand !",
+   "phrase_en": "It's so big!",
+   "phrase_gr": "Τι μεγάλο!",
+   "who": "enfants"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1701943518200-ab1359551bf7?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Colmar & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

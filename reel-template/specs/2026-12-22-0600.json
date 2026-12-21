@@ -1,0 +1,140 @@
+{
+ "location": "Colmar · Haut-Rhin",
+ "series": "COLMAR · HAUT-RHIN",
+ "music": "/home/claude/rv2/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1601913463132-42453ea75691?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "où on est !",
+  "sub": "Guess where we are · Μάντεψε πού είμαστε"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1549889699-bbca54432749?fm=jpg&q=88&w=2000",
+  "q": "Né ici, Bartholdi a créé…",
+  "sub": "Born here, Bartholdi made… · Γεννημένος εδώ, ο Bartholdi έφτιαξε…",
+  "options": [
+   "la tour Eiffel",
+   "la statue de la Liberté",
+   "le Louvre"
+  ],
+  "answer": "B"
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-22-mystery.png",
+   "after": "hook",
+   "dur": 2.8
+  },
+  {
+   "img": "maps/2026-12-22-colmar.png",
+   "after": "answer",
+   "dur": 2.8
+  }
+ ],
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1584109504427-f9b960c94cdb?fm=jpg&q=88&w=2000",
+   "fr": "le canal",
+   "say": "luh ka-NAL",
+   "en": "the canal",
+   "gr": "το κανάλι",
+   "place": "La Petite Venise",
+   "fact": "Maisons colorées au bord de la Lauch",
+   "phrase": "Quelle merveille !",
+   "phrase_en": "What a wonder!",
+   "phrase_gr": "Τι θαύμα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1672331731804-4b5b245bc903?fm=jpg&q=88&w=2000",
+   "fr": "les colombages",
+   "say": "lay ko-lohm-BAZH",
+   "en": "half-timbering",
+   "gr": "τα ξύλινα δοκάρια",
+   "place": "Vieux Colmar",
+   "fact": "Des maisons de toutes les couleurs",
+   "phrase": "C'est trop joli !",
+   "phrase_en": "It's so pretty!",
+   "phrase_gr": "Είναι πανέμορφο!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1549889699-bbca54432749?fm=jpg&q=88&w=2000",
+   "fr": "le quai",
+   "say": "luh KAY",
+   "en": "the quay",
+   "gr": "η αποβάθρα",
+   "place": "Quai de la Poissonnerie",
+   "fact": "L'ancien quartier des pêcheurs",
+   "phrase": "On se promène ?",
+   "phrase_en": "Shall we stroll?",
+   "phrase_gr": "Κάνουμε βόλτα;"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1704383751043-a40db4382aa1?fm=jpg&q=88&w=2000",
+   "fr": "les lumières",
+   "say": "lay lew-MYAIR",
+   "en": "the lights",
+   "gr": "τα φώτα",
+   "place": "Colmar à Noël",
+   "fact": "Six marchés de Noël jusqu'au 29/12",
+   "phrase": "C'est magique !",
+   "phrase_en": "It's magical!",
+   "phrase_gr": "Είναι μαγικό!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1761489179404-9eed0152f1d1?fm=jpg&q=88&w=2000",
+   "fr": "le village",
+   "say": "luh vee-LAZH",
+   "en": "the village",
+   "gr": "το χωριό",
+   "place": "Eguisheim · 7 km",
+   "fact": "Village préféré des Français 2013",
+   "phrase": "On dirait un conte !",
+   "phrase_en": "Like a fairy tale!",
+   "phrase_gr": "Σαν παραμύθι!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1584109035548-ae9606fa5322?fm=jpg&q=88&w=2000",
+   "fr": "la rivière",
+   "say": "lah ree-VYAIR",
+   "en": "the river",
+   "gr": "το ποτάμι",
+   "place": "Kaysersberg · 11 km",
+   "fact": "Village préféré des Français 2017",
+   "phrase": "Quel calme !",
+   "phrase_en": "So peaceful!",
+   "phrase_gr": "Τι ηρεμία!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1641492599677-eb904ad3dc75?fm=jpg&q=88&w=2000",
+   "fr": "la ruelle",
+   "say": "lah rew-EL",
+   "en": "the little street",
+   "gr": "το σοκάκι",
+   "place": "Riquewihr · 14 km",
+   "fact": "Au cœur du vignoble",
+   "phrase": "On se perd ici !",
+   "phrase_en": "Let's get lost here!",
+   "phrase_gr": "Ας χαθούμε εδώ!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1731446268140-f520ca33de6c?fm=jpg&q=88&w=2000",
+   "fr": "le château fort",
+   "say": "luh sha-TOH FOR",
+   "en": "the fortress",
+   "gr": "το φρούριο",
+   "place": "Haut-Kœnigsbourg",
+   "fact": "Perché sur les Vosges",
+   "phrase": "Quelle vue !",
+   "phrase_en": "What a view!",
+   "phrase_gr": "Τι θέα!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1584999534798-5f4dc63b48db?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Colmar & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

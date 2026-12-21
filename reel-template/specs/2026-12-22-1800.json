@@ -1,0 +1,104 @@
+{
+ "location": "Colmar · Haut-Rhin",
+ "series": "COLMAR · HAUT-RHIN",
+ "music": "/home/claude/rv2/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "le plat !",
+  "sub": "Guess the dish · Μάντεψε το πιάτο"
+ },
+ "quiz": {
+  "img": "https://images.unsplash.com/photo-1745827223757-c98bc93108d2?fm=jpg&q=88&w=2000",
+  "q": "La choucroute, c'est surtout du…",
+  "sub": "Sauerkraut is mostly… · Η σουκρούτ είναι κυρίως…",
+  "options": [
+   "chou",
+   "riz",
+   "maïs"
+  ],
+  "answer": "A"
+ },
+ "items": [
+  {
+   "img": "https://images.unsplash.com/photo-1745827223757-c98bc93108d2?fm=jpg&q=88&w=2000",
+   "fr": "la choucroute",
+   "say": "lah shoo-KROOT",
+   "en": "sauerkraut",
+   "gr": "η σουκρούτ",
+   "place": "Alsace",
+   "fact": "Chou, saucisses et pommes de terre",
+   "phrase": "C'est copieux !",
+   "phrase_en": "It's hearty!",
+   "phrase_gr": "Είναι χορταστικό!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb?fm=jpg&q=88&w=2000",
+   "fr": "la tarte flambée",
+   "say": "lah tart flahn-BAY",
+   "en": "flammkuchen",
+   "gr": "η ταρτ φλαμπέ",
+   "place": "Alsace",
+   "fact": "Pâte fine, crème, oignons",
+   "phrase": "Ça croustille !",
+   "phrase_en": "It's crispy!",
+   "phrase_gr": "Είναι τραγανό!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1649507384248-8e9ce1c89795?fm=jpg&q=88&w=2000",
+   "fr": "le bretzel",
+   "say": "luh bret-ZEL",
+   "en": "the pretzel",
+   "gr": "το πρέτσελ",
+   "place": "Boulangerie alsacienne",
+   "fact": "Un nœud doré au gros sel",
+   "phrase": "J'en veux un !",
+   "phrase_en": "I want one!",
+   "phrase_gr": "Θέλω ένα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1648541831882-758e1166db1f?fm=jpg&q=88&w=2000",
+   "fr": "le fromage",
+   "say": "luh fro-MAZH",
+   "en": "the cheese",
+   "gr": "το τυρί",
+   "place": "Le munster · Vosges",
+   "fact": "AOC depuis 1969",
+   "phrase": "Ça sent fort !",
+   "phrase_en": "It smells strong!",
+   "phrase_gr": "Μυρίζει δυνατά!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1610562275255-03b7fa0d4655?fm=jpg&q=88&w=2000",
+   "fr": "les biscuits",
+   "say": "lay bees-KWEE",
+   "en": "the cookies",
+   "gr": "τα μπισκότα",
+   "place": "Les bredele de Noël",
+   "fact": "Les petits biscuits de Noël",
+   "phrase": "Miam, c'est bon !",
+   "phrase_en": "Yum, so good!",
+   "phrase_gr": "Μμμ, τι νόστιμο!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1675026294521-44316d6c2d60?fm=jpg&q=88&w=2000",
+   "fr": "le raisin",
+   "say": "luh ray-ZAN",
+   "en": "the grapes",
+   "gr": "το σταφύλι",
+   "place": "Vignoble d'Alsace",
+   "fact": "Des vignes au pied des Vosges",
+   "phrase": "Quelle couleur !",
+   "phrase_en": "What a colour!",
+   "phrase_gr": "Τι χρώμα!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1575358980749-9f557f59aa62?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Colmar & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ }
+}

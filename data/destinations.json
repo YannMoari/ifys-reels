@@ -566,6 +566,101 @@
     "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/",
     "https://www.audetourisme.com/en/see-and-do/not-to-be-missed/castelnaudary-cassoulet/"
    ]
+  },
+  {
+   "id": "colmar",
+   "dest": "Colmar",
+   "dept": "Haut-Rhin (68)",
+   "region": "Grand Est (Alsace)",
+   "series": "departement",
+   "date": "2026-12-22",
+   "published": {
+    "lieux": [],
+    "activites": [],
+    "saveurs": [],
+    "carnet": []
+   },
+   "programmed": {
+    "lieux": [
+     "La Petite Venise",
+     "Maisons à colombages",
+     "Quai de la Poissonnerie",
+     "Colmar à Noël",
+     "Eguisheim",
+     "Kaysersberg",
+     "Riquewihr",
+     "Haut-Kœnigsbourg"
+    ],
+    "activites": [
+     "Barque dans la Petite Venise",
+     "Marchés de Noël",
+     "Manège de Noël",
+     "Balade dans la vieille ville",
+     "Route des vins",
+     "Château du Haut-Kœnigsbourg (Noël)",
+     "Grand sapin"
+    ],
+    "saveurs": [
+     "Choucroute",
+     "Tarte flambée",
+     "Bretzel",
+     "Munster",
+     "Bredele",
+     "Raisin d'Alsace"
+    ],
+    "carnet": [
+     "Carnet Colmar & ses merveilles (16 cartes)"
+    ]
+   },
+   "identified": [
+    {
+     "cat": "lieux",
+     "name": "Musée Bartholdi (maison natale)",
+     "note": "cité dans le Carnet, pas de photo libre"
+    }
+   ],
+   "reserved": [
+    {
+     "name": "Kougelhopf (pas de photo libre fiable)",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Musée Unterlinden",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Maison des Têtes",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Ribeauvillé",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Hunawihr",
+     "status": "a_verifier"
+    },
+    {
+     "name": "Écomusée d'Alsace",
+     "status": "a_verifier"
+    }
+   ],
+   "future_destinations": [
+    "Strasbourg (marché de Noël, petite France)",
+    "Vallée de Munster"
+   ],
+   "sources": [
+    "https://www.festivalenfrance.com/festival/marche-de-noel-de-colmar",
+    "https://www.evous.fr/alsace/colmar/marches-de-noel/",
+    "https://tourisme-colmar.com/en/whats-on/events/event-calendar/F235007698_sweet-narcisse-boats-trips-colmar",
+    "https://en.wikipedia.org/wiki/Eguisheim",
+    "https://www.rome2rio.com/s/Colmar/Kaysersberg",
+    "https://www.rome2rio.com/s/Colmar/Riquewihr",
+    "https://www.jds.fr/redirection-22108_A",
+    "https://inao.gouv.fr/node/5877/printable/pdf",
+    "https://noel.strasbourg.eu/en/recettes-de-noel",
+    "https://www.nps.gov/museum/exhibits/statue_liberty/exb/Imagining_Liberty/Bartholdi_Designing_Liberty/Bartholdi%20portrait-008.html"
+   ]
   }
  ]
 }

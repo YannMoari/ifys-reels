@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-22",
+ "dest": "Colmar",
+ "cover_spec": "carnet-template/configs/2026-12-22-colmar-cover.json",
+ "cards": [
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1584109504427-f9b960c94cdb",
+   "license": "Unsplash License",
+   "place": "Colmar",
+   "title": "La Petite Venise",
+   "fr": "« le canal » /luh ka-NAL/",
+   "en": "colourful houses along the Lauch, the most photographed corner of Colmar",
+   "gr": "πολύχρωμα σπίτια στη Lauch, η πιο φωτογραφημένη γωνιά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "gites-de-france.com",
+   "info_url": "https://www.gites-de-france.com/fr/colmar-petite-venise",
+   "sources": [
+    "https://www.gites-de-france.com/fr/colmar-petite-venise"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1733816042364-4422d1aacad5",
+   "license": "Unsplash License",
+   "place": "Noël à Colmar",
+   "title": "Les marchés de Noël",
+   "fr": "« le marché de Noël » /luh mar-SHAY duh no-EL/",
+   "en": "six Christmas markets, free entry, until 29 December; food market and big wheel until 3 January",
+   "gr": "έξι χριστουγεννιάτικες αγορές ως τις 29/12· η αγορά φαγητού ως 3/1",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "festivalenfrance.com",
+   "info_url": "https://www.festivalenfrance.com/festival/marche-de-noel-de-colmar",
+   "sources": [
+    "https://www.festivalenfrance.com/festival/marche-de-noel-de-colmar",
+    "https://www.evous.fr/alsace/colmar/marches-de-noel/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1599653599637-c7cc4ffff3f4",
+   "license": "Unsplash License",
+   "place": "Petite Venise",
+   "title": "La barque",
+   "fr": "« On monte à bord ! » /ohn MOHNT ah BOR/",
+   "en": "a 25-minute ride in a flat-bottomed boat on the Lauch; booking recommended in winter",
+   "gr": "25 λεπτά με βαρκούλα στη Lauch· καλύτερα με κράτηση τον χειμώνα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourisme-colmar.com",
+   "info_url": "https://tourisme-colmar.com/en/whats-on/events/event-calendar/F235007698_sweet-narcisse-boats-trips-colmar",
+   "sources": [
+    "https://tourisme-colmar.com/en/whats-on/events/event-calendar/F235007698_sweet-narcisse-boats-trips-colmar"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1761489179404-9eed0152f1d1",
+   "license": "Unsplash License",
+   "place": "Route des vins",
+   "title": "Eguisheim",
+   "fr": "« le village » /luh vee-LAZH/",
+   "en": "a round medieval village, voted France's favourite village in 2013",
+   "gr": "στρογγυλό μεσαιωνικό χωριό, το αγαπημένο χωριό της Γαλλίας το 2013",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Eguisheim",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eguisheim"
+   ],
+   "drives": [
+    {
+     "km": 7,
+     "min": 15,
+     "source": "https://en.wikipedia.org/wiki/Eguisheim · https://www.sncf-connect.com/fr-ch/article/top-5-des-plus-beaux-villages-d-alsace"
+    }
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1584109035548-ae9606fa5322",
+   "license": "Unsplash License",
+   "place": "Route des vins",
+   "title": "Kaysersberg",
+   "fr": "« la rivière » /lah ree-VYAIR/",
+   "en": "the Weiss river, a fortified bridge and a castle on the hill; favourite village 2017",
+   "gr": "ο ποταμός Weiss, οχυρωμένη γέφυρα και κάστρο στον λόφο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lebonbon.fr",
+   "info_url": "https://lebonbon.fr/strasbourg/loisirs/10-villages-magnifiques-a-decouvrir-en-alsace/",
+   "sources": [
+    "https://lebonbon.fr/strasbourg/loisirs/10-villages-magnifiques-a-decouvrir-en-alsace/"
+   ],
+   "drives": [
+    {
+     "km": 11,
+     "min": 12,
+     "source": "https://www.rome2rio.com/s/Colmar/Kaysersberg"
+    }
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1745827223757-c98bc93108d2",
+   "license": "Unsplash License",
+   "place": "Alsace",
+   "title": "La choucroute",
+   "fr": "« C'est copieux ! » /say ko-PYUH/",
+   "en": "fermented cabbage with sausages and potatoes, the great Alsatian winter dish",
+   "gr": "ξινό λάχανο με λουκάνικα και πατάτες, το μεγάλο χειμωνιάτικο πιάτο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/Choucroute",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Choucroute"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb",
+   "license": "Unsplash License",
+   "place": "Alsace",
+   "title": "La tarte flambée",
+   "fr": "« Ça croustille ! » /sah kroo-STEE/",
+   "en": "a very thin dough with cream and onions, baked in a very hot oven; each place adds its own topping",
+   "gr": "πολύ λεπτή ζύμη με κρέμα και κρεμμύδια, στον πολύ ζεστό φούρνο· κάθε μέρος βάζει τη δική του γαρνιτούρα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/Tarte_flamb%C3%A9e",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/Tarte_flamb%C3%A9e"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1701943513658-b66020f2d6ef",
+   "license": "Unsplash License",
+   "place": "Le conseil IFYS",
+   "title": "Le conseil IFYS",
+   "fr": "« à la tombée de la nuit » /ah lah tohm-BAY duh lah NWEE/",
+   "en": "come around 5 pm, when the lights come on; on weekdays the markets are calmer",
+   "gr": "έλα γύρω στις 5 μ.μ., όταν ανάβουν τα φώτα· τις καθημερινές έχει λιγότερο κόσμο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "evous.fr",
+   "info_url": "https://www.evous.fr/alsace/colmar/marches-de-noel/",
+   "sources": [
+    "https://www.evous.fr/alsace/colmar/marches-de-noel/",
+    "https://cityvoyagerhub.com/fr/voyages-saisonniers/marches-noel-colmar-conte-fees-alsace/"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-22-colmar-feed.png",
+   "map_config": "configs/2026-12-22-colmar.json"
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1641492599677-eb904ad3dc75",
+   "license": "Unsplash License",
+   "place": "Route des vins",
+   "title": "Riquewihr",
+   "fr": "« la ruelle » /lah rew-EL/",
+   "en": "cobbled lanes and old ramparts in the middle of the vineyards",
+   "gr": "λιθόστρωτα σοκάκια και παλιά τείχη μέσα στα αμπέλια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "sncf-connect.com",
+   "info_url": "https://www.sncf-connect.com/fr-ch/article/top-5-des-plus-beaux-villages-d-alsace",
+   "sources": [
+    "https://www.sncf-connect.com/fr-ch/article/top-5-des-plus-beaux-villages-d-alsace"
+   ],
+   "drives": [
+    {
+     "km": 14,
+     "min": 15,
+     "source": "https://www.rome2rio.com/s/Colmar/Riquewihr"
+    }
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1731446268141-12f7b2b674e7",
+   "license": "Unsplash License",
+   "place": "Orschwiller",
+   "title": "Le Haut-Kœnigsbourg",
+   "fr": "« le château fort » /luh sha-TOH FOR/",
+   "en": "a castle high above the plain; Christmas activities until 3 January (closed 25 and 26 Dec)",
+   "gr": "κάστρο ψηλά πάνω από την πεδιάδα· χριστουγεννιάτικες δράσεις ως 3/1",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "jds.fr",
+   "info_url": "https://www.jds.fr/redirection-22108_A",
+   "sources": [
+    "https://www.jds.fr/redirection-22108_A",
+    "https://www.jds.fr/redirection-67485_A"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1549889699-bbca54432749",
+   "license": "Unsplash License",
+   "place": "Le saviez-vous ?",
+   "title": "Bartholdi",
+   "fr": "« la statue » /lah sta-TEW/",
+   "en": "the sculptor of the Statue of Liberty was born in Colmar in 1834; his house is now a museum",
+   "gr": "ο γλύπτης του Αγάλματος της Ελευθερίας γεννήθηκε εδώ το 1834",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "nps.gov",
+   "info_url": "https://www.nps.gov/stli/learn/historyculture/fr%C3%A9d%C3%A9ric-auguste-bartholdi.htm",
+   "sources": [
+    "https://www.nps.gov/museum/exhibits/statue_liberty/exb/Imagining_Liberty/Bartholdi_Designing_Liberty/Bartholdi%20portrait-008.html",
+    "https://en.wikipedia.com/wiki/Mus%C3%A9e_Bartholdi"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1610562275255-03b7fa0d4655",
+   "license": "Unsplash License",
+   "place": "Noël en Alsace",
+   "title": "Les bredele",
+   "fr": "« les biscuits » /lay bees-KWEE/",
+   "en": "small Christmas biscuits: cinnamon, vanilla, anise… every family has its recipes",
+   "gr": "μικρά χριστουγεννιάτικα μπισκότα· κάθε οικογένεια έχει τη συνταγή της",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/en/recettes-de-noel",
+   "sources": [
+    "https://noel.strasbourg.eu/en/recettes-de-noel"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1648541831882-758e1166db1f",
+   "license": "Unsplash License",
+   "place": "Vosges",
+   "title": "Le munster",
+   "fr": "« Ça sent fort ! » /sah sahn FOR/",
+   "en": "a soft cow's-milk cheese with a strong smell, AOC since 1969",
+   "gr": "μαλακό αγελαδινό τυρί με έντονη μυρωδιά, ΠΟΠ από το 1969",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "inao.gouv.fr",
+   "info_url": "https://inao.gouv.fr/node/5877/printable/pdf",
+   "sources": [
+    "https://inao.gouv.fr/node/5877/printable/pdf",
+    "https://extranet.inao.gouv.fr/fichier/CNAOP-2017-206-MunsterGerome.pdf"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1760995579965-3a1e5cb3dcd2",
+   "license": "Unsplash License",
+   "place": "Ma balade en 1 journée",
+   "title": "Ma balade en 1 journée",
+   "fr": "« la balade » /lah ba-LAD/",
+   "en": "morning: Petite Venise by boat → lunch: tarte flambée → afternoon: Eguisheim → evening: the Christmas markets lit up",
+   "gr": "πρωί βάρκα → μεσημέρι ταρτ φλαμπέ → απόγευμα Eguisheim → βράδυ αγορές",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "tourisme-colmar.com",
+   "info_url": "https://tourisme-colmar.com/",
+   "sources": [
+    "https://tourisme-colmar.com/"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "dest": "Colmar",
+ "sub": "& ses merveilles",
+ "region": "Haut-Rhin · Alsace",
+ "focus_y": 0.5,
+ "word": {
+  "fr": "les colombages",
+  "say": "lay ko-lohm-BAZH",
+  "en": "half-timbered houses",
+  "gr": "τα ξυλόπηκτα σπίτια"
+ },
+ "candidates": [
+  "https://images.unsplash.com/photo-1769722039460-0d9832079217",
+  "https://images.unsplash.com/photo-1584109504427-f9b960c94cdb",
+  "https://images.unsplash.com/photo-1704383751043-a40db4382aa1"
+ ],
+ "photo": "https://images.unsplash.com/photo-1704383751043-a40db4382aa1",
+ "chosen": "3 – Christmas illuminations (purple/blue half-timbered houses), calmest title zone, strongest seasonal atmosphere"
+}

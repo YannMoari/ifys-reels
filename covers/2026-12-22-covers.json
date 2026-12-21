@@ -1,0 +1,53 @@
+[
+ {
+  "place": "Colmar",
+  "sub": "Haut-Rhin · 68",
+  "date_label": "Mardi 22/12",
+  "lat": 48.0794,
+  "lon": 7.3585,
+  "focus_y": 0.5,
+  "photo": "/tmp/c22/full/cm01.jpg",
+  "slot": "lieux",
+  "part": "1/3",
+  "loc": "Colmar · Haut-Rhin",
+  "fr": "C'est un conte de fées !",
+  "say": "say tuhn kohnt duh FAY",
+  "en": "It's a fairy tale!",
+  "gr": "Είναι σαν παραμύθι!",
+  "out": "covers/2026-12-22-0600.jpg"
+ },
+ {
+  "place": "Colmar",
+  "sub": "Haut-Rhin · 68",
+  "date_label": "Mardi 22/12",
+  "lat": 48.0794,
+  "lon": 7.3585,
+  "focus_y": 0.5,
+  "photo": "/tmp/c22/full/pv04.jpg",
+  "slot": "activites",
+  "part": "2/3",
+  "loc": "Petite Venise · Colmar",
+  "fr": "On monte en barque !",
+  "say": "ohn MOHNT ahn BARK",
+  "en": "Let's take the boat!",
+  "gr": "Ανεβαίνουμε στη βάρκα!",
+  "out": "covers/2026-12-22-1400.jpg"
+ },
+ {
+  "place": "Colmar",
+  "sub": "Haut-Rhin · 68",
+  "date_label": "Mardi 22/12",
+  "lat": 48.0794,
+  "lon": 7.3585,
+  "focus_y": 0.5,
+  "photo": "/tmp/c22/full/fd02.jpg",
+  "slot": "saveurs",
+  "part": "3/3",
+  "loc": "Choucroute · Alsace",
+  "fr": "Bon appétit !",
+  "say": "bohn a-pay-TEE",
+  "en": "Enjoy your meal!",
+  "gr": "Καλή όρεξη!",
+  "out": "covers/2026-12-22-1800.jpg"
+ }
+]
