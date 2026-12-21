@@ -521,17 +521,32 @@
       "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
      }
     ],
-    "saveurs": []
+    "saveurs": [
+     {
+      "name": "Cassoulet (Castelnaudary)",
+      "proof": "18424200826081071"
+     },
+     {
+      "name": "Confit de canard",
+      "proof": "18424200826081071"
+     },
+     {
+      "name": "Magret",
+      "proof": "18424200826081071"
+     },
+     {
+      "name": "Raisin",
+      "proof": "18424200826081071"
+     },
+     {
+      "name": "Vins de l'Aude (Corbières, Minervois, Limoux)",
+      "proof": "18424200826081071"
+     }
+    ]
    },
    "programmed": {
     "activites": [],
-    "saveurs": [
-     "Cassoulet (Castelnaudary)",
-     "Confit de canard",
-     "Magret",
-     "Raisin",
-     "Vins de l'Aude (Corbières, Minervois, Limoux)"
-    ]
+    "saveurs": []
    },
    "identified": [],
    "reserved": [
