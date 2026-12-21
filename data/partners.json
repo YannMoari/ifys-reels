@@ -1,0 +1,95 @@
+{
+ "_doc": "Partenaires POTENTIELS repérés pendant la recherche (RULES-IFYS.md § 12). Statut « identifié ». AUCUN contact sans l'autorisation explicite de Stephanie. Ne noter que des informations vérifiables.",
+ "items": [
+  {
+   "name": "Office de tourisme Colmar",
+   "type": "office de tourisme",
+   "official_site": "https://tourisme-colmar.com/",
+   "destination": "colmar",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reels destination + Carnet pratique Noël/hors saison",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Sweet Narcisse – barques de la Petite Venise",
+   "type": "prestataire d'activités",
+   "official_site": "https://tourisme-colmar.com/en/whats-on/events/event-calendar/F235007698_sweet-narcisse-boats-trips-colmar",
+   "destination": "colmar",
+   "marketing_seen": "à analyser",
+   "ifys_value": "expérience filmée pour le Reel ACTIVITÉS",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Château du Haut-Kœnigsbourg",
+   "type": "site culturel",
+   "official_site": "https://www.haut-koenigsbourg.fr",
+   "destination": "colmar",
+   "marketing_seen": "à analyser",
+   "ifys_value": "saisons et animations (Noël) racontées en Reel",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Office de tourisme Dijon Métropole",
+   "type": "office de tourisme",
+   "official_site": "https://www.destinationdijon.com",
+   "destination": "dijon",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Parcours de la Chouette, tour Philippe le Bon, Halles : guide + Reels",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Moutarderie Fallot",
+   "type": "producteur",
+   "official_site": "https://www.fallot.com",
+   "destination": "dijon",
+   "marketing_seen": "à analyser",
+   "ifys_value": "récit de producteur (meule de pierre) – format « local producer »",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Mulot & Petitjean",
+   "type": "producteur / marque régionale",
+   "official_site": "https://mulotpetitjean.com",
+   "destination": "dijon",
+   "marketing_seen": "à analyser",
+   "ifys_value": "tradition du pain d'épices depuis 1796, fabrique visitable",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Cité internationale de la gastronomie et du vin",
+   "type": "site culturel",
+   "official_site": "https://www.citedelagastronomie-dijon.fr",
+   "destination": "dijon",
+   "marketing_seen": "à analyser",
+   "ifys_value": "gastronomie et vin : contenus SAVEURS",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Hospices de Beaune – Hôtel-Dieu",
+   "type": "site culturel",
+   "official_site": "https://musee.hospices-de-beaune.com",
+   "destination": "dijon",
+   "marketing_seen": "à analyser",
+   "ifys_value": "patrimoine (1443) : Reel LIEUX + guide",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Office de tourisme de Carcassonne",
+   "type": "office de tourisme",
+   "official_site": "https://www.tourisme-carcassonne.fr",
+   "destination": "carcassonne",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Cité, Noël, canal du Midi",
+   "status": "identifié",
+   "contacted": false
+  }
+ ]
+}

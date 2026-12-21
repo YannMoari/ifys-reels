@@ -201,3 +201,39 @@ toute la stratégie sur une semaine.
   - facebook_organic_update_post ne fonctionne pas sur les Reels ;
   - 10 éléments maximum par carrousel Instagram ;
   - pas de sticker lien dans les Stories.
+
+## 12. Marque média et futurs partenariats (21/12)
+Ambition : faire d'IFYS une marque média reconnue (voyage, culture, art de vivre français) que l'on suit par plaisir,
+puis un partenaire créatif rémunéré pour les offices de tourisme, hôtels, restaurants, producteurs, sites culturels
+et marques françaises.
+- **Crédibilité d'abord** : storytelling de qualité, formats originaux et reconnaissables, identité visuelle
+  constante, recherche fiable, découvertes authentiques, infos utiles, communauté engagée. Jamais d'effet
+  « catalogue publicitaire ». Confiance du public et indépendance éditoriale avant tout.
+- **Signature** : la promesse « Discover France. Experience its culture. Remember its language. » ; petite ligne
+  de fin des Reels : « IFYS · Discover France ».
+- **Repérage des partenaires** : à chaque destination, noter dans `data/partners.json` 3 à 6 partenaires potentiels
+  rencontrés pendant la recherche (office de tourisme, agence de développement, hébergement, restaurant, domaine,
+  producteur, musée/site, prestataire d'activités, marque régionale, transport), avec leur site officiel, ce qu'ils
+  font déjà en marketing (seulement ce qui est vérifiable) et la valeur qu'IFYS pourrait leur apporter.
+  Statut « identifié ». **Aucun contact, aucune négociation, aucune offre acceptée, aucun engagement financier sans
+  l'autorisation explicite de Stephanie.**
+- **Contenus qui montrent la valeur** : rendre une destination désirable, raconter un producteur ou une maison,
+  présenter un hôtel/restaurant/expérience, des traditions et produits, des vidéos courtes, des guides utiles.
+  Une recommandation éditoriale reste indépendante et non payée ; ne jamais offrir de travail gratuit
+  automatiquement. Distinguer : inspiration éditoriale / recommandation indépendante / collaboration commerciale.
+- **Contenu sponsorisé** (le jour où il y en aura) : toujours signalé clairement (mention « Partenariat rémunéré
+  avec … » + outil « partenariat rémunéré » d'Instagram/Facebook) et conforme aux règles de publicité applicables ;
+  mêmes standards éditoriaux.
+- **Portfolio** : `data/portfolio.json`, mis à jour chaque lundi avec les VRAIES statistiques des plateformes
+  (portée, vues, partages, enregistrements, commentaires, visites, croissance) : meilleurs Reels, Carnets les plus
+  enregistrés, meilleurs exemples de récit, couverture de destinations et d'entreprises, études de cas. Jamais de
+  chiffre inventé ni d'estimation présentée comme un résultat.
+- **Kit média** : à préparer quand le portfolio a assez de données réelles (présentation, positionnement, audience
+  si disponible, portée/engagement, meilleurs contenus, capacités de production, formats de partenariat, contact).
+- **Formats possibles** à étudier (valeur, coût de production, livrables, obligations de transparence) avant toute
+  recommandation : Reel destination sponsorisé, hébergement, restaurant/gastronomie, producteur, guide sponsorisé,
+  campagne de destination, partenariat régional multi-publications, création de contenus pour un office de tourisme.
+- **Qualité d'audience > nombre d'abonnés** : viser des gens qui veulent voyager en France, enregistrent les guides,
+  partagent, posent des questions, s'intéressent aux lieux et commerces, font confiance à IFYS.
+- **Opportunités entrantes** : garder un moyen de contact professionnel et le portfolio à jour ; signaler à
+  Stephanie quand IFYS semble prêt à approcher une organisation précise (recommandation seulement).

@@ -42,7 +42,10 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec.
 9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information) dès que tout est programmé.
 10. **Musique** : ne rien faire (Rendez-vous musical manuel, rappel e-mail séparé dim/mar/ven 14:19).
-11. `data/destinations.json` (statut « programmed ») + commit/push.
+11. `data/destinations.json` (statut « programmed ») + `data/partners.json` (3–6 partenaires potentiels de la
+    destination, statut « identifié », jamais contactés – RULES § 12) + commit/push.
+    Le lundi : mettre à jour `data/portfolio.json` avec les vraies statistiques Windsor (get_data Instagram et
+    Facebook séparément) de la semaine écoulée.
 12. **Préparation suivante** : send_later {demain}T10:00:00[Asia/Nicosia] « DAILY BUILDER {date}: follow
     ops/daily-builder-prompt.md » avec le thème du jour suivant.
 
