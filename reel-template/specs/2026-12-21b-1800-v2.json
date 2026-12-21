@@ -1,0 +1,102 @@
+{
+ "location": "Carcassonne · Aude",
+ "series": "CARCASSONNE · AUDE",
+ "music": "/home/claude/rv2/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1753709697924-3f30695a50d7?fm=jpg&q=88&w=2000",
+  "l1": "Devine",
+  "l2": "le plat !",
+  "sub": "Guess the dish · Μάντεψε το πιάτο"
+ },
+ "quiz": {
+  "img": "https://images.pexels.com/photos/41290346/pexels-photo-41290346.jpeg?auto=compress&cs=tinysrgb&w=2400",
+  "q": "Le cassoulet, c'est surtout des…",
+  "sub": "Cassoulet is mostly… · Το κασουλέ είναι κυρίως…",
+  "options": [
+   "haricots",
+   "lentilles",
+   "pâtes"
+  ],
+  "answer": "A"
+ },
+ "items": [
+  {
+   "img": "https://images.pexels.com/photos/41290346/pexels-photo-41290346.jpeg?auto=compress&cs=tinysrgb&w=2400",
+   "fr": "le cassoulet",
+   "say": "luh ka-soo-LAY",
+   "en": "cassoulet",
+   "gr": "το κασουλέ",
+   "place": "Castelnaudary · Aude",
+   "fact": "Haricots, confit, saucisse",
+   "phrase": "C'est copieux !",
+   "phrase_en": "It's hearty!",
+   "phrase_gr": "Είναι χορταστικό!"
+  },
+  {
+   "img": "https://images.pexels.com/photos/17242599/pexels-photo-17242599.jpeg?auto=compress&cs=tinysrgb&w=2400",
+   "fr": "le confit",
+   "say": "luh kohn-FEE",
+   "en": "duck confit",
+   "gr": "το κονφί πάπιας",
+   "place": "Confit de canard · Sud-Ouest",
+   "fact": "Cuit lentement dans sa graisse",
+   "phrase": "Ça fond dans la bouche !",
+   "phrase_en": "It melts in your mouth!",
+   "phrase_gr": "Λιώνει στο στόμα!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1582391123232-6130296f1fcd?fm=jpg&q=88&w=2000",
+   "fr": "le magret",
+   "say": "luh ma-GRAY",
+   "en": "duck breast",
+   "gr": "το στήθος πάπιας",
+   "place": "Sud-Ouest",
+   "fact": "Rosé, avec des légumes",
+   "phrase": "Saignant, s'il vous plaît !",
+   "phrase_en": "Rare, please!",
+   "phrase_gr": "Μισοψημένο, παρακαλώ!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1683312698917-688e8f7ad72a?fm=jpg&q=88&w=2000",
+   "fr": "le raisin",
+   "say": "luh ray-ZAN",
+   "en": "the grapes",
+   "gr": "το σταφύλι",
+   "place": "Vignobles de l'Aude",
+   "fact": "Corbières, Minervois, Limoux…",
+   "phrase": "Quel beau raisin !",
+   "phrase_en": "What lovely grapes!",
+   "phrase_gr": "Τι ωραία σταφύλια!"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1758966392408-f321b025e73b?fm=jpg&q=88&w=2000",
+   "fr": "le vin",
+   "say": "luh VAN",
+   "en": "the wine",
+   "gr": "το κρασί",
+   "place": "Autour de la Cité",
+   "fact": "Des vignes à perte de vue",
+   "phrase": "À votre santé !",
+   "phrase_en": "Cheers!",
+   "phrase_gr": "Στην υγειά σας!"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1561624753-0fad2a72c0f6?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Carcassonne & ses merveilles",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "Learn French in Nicosia · IFYS"
+ },
+ "_photo_review_21_12": {
+  "hook": "Cité de Carcassonne – Unsplash 1753709697924 (Tom Podmore), Unsplash License",
+  "cassoulet": "Pexels 41290346 'Rustic French Cassoulet' (Bingqian Li) – cassole + confit + white beans, Pexels License",
+  "confit": "Pexels 17242599 'gourmet duck confit' – crispy duck leg, Pexels License",
+  "magret": "kept – sliced pink duck breast (Unsplash 1582391123232)",
+  "raisin": "Unsplash 200qCnGJvcw (Wojciech Rzepka) – vineyard, location Carcassonne, Unsplash License",
+  "vin": "Unsplash 7sryjpBBaY0 (c gom) – vineyards seen from the Cité, location Carcassonne, Unsplash License",
+  "end": "kept – Cité at night (Unsplash 1561624753)",
+  "replaced": "duck (generic mallard), cassoulet (bean soup, not a cassoulet), confit (duck with orange), raisin & vin (generic vineyards, not Aude)"
+ }
+}
