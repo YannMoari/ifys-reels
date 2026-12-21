@@ -50,7 +50,11 @@ def check_reels(date):
         if not m: E(f'{name}: pas de musique')
         elif os.path.basename(m) not in lic: E(f'{name}: musique {os.path.basename(m)} absente de LICENSES.md')
         for it in s.get('items', []):
-            if len(it['fr']) > 14: E(f'{name}: mot trop long, risque de coupure « {it["fr"]} »')
+            # since 21/12 reel.py never breaks inside a word; only a single word too wide for the line is a risk
+            longw = max(it['fr'].split(), key=len)
+            if len(longw) > 14: E(f'{name}: mot « {longw} » trop long pour une ligne (« {it["fr"]} »)')
+            # specs rendered before the 21/12 template fix (reel.py letters()) may contain cut words
+            if name < '2026-12-22' and len(it['fr']) > 14: W(f'{name}: rendu avec l\'ancien gabarit – vérifier la coupure de « {it["fr"]} »')
             for k in ('say', 'en', 'gr'):
                 if not it.get(k): E(f'{name}: « {it["fr"]} » sans {k}')
         if len(s.get('items', [])) < 5: W(f'{name}: seulement {len(s.get("items", []))} découvertes (objectif TOP 10 si les faits vérifiés le permettent)')
