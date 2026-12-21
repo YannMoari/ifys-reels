@@ -22,11 +22,11 @@
  "items": [
   {
    "img": "https://images.unsplash.com/photo-1746540690014-fc3f913df074?fm=jpg&q=88&w=2000",
-   "fr": "le chemin de ronde",
-   "say": "luh shuh-MAN duh ROHND",
-   "en": "the wall walk",
-   "gr": "ο διάδρομος των τειχών",
-   "place": "Les remparts",
+   "fr": "la balade",
+   "say": "lah ba-LAD",
+   "en": "the walk",
+   "gr": "η βόλτα",
+   "place": "Chemin de ronde",
    "fact": "Le tour complet : environ 1,5 km",
    "phrase": "On marche là-haut !",
    "phrase_en": "We walk up there!",
