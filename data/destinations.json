@@ -487,20 +487,44 @@
       "proof": "https://www.instagram.com/p/DhM5Rhsly50/"
      }
     ],
-    "activites": [],
+    "activites": [
+     {
+      "name": "Chemin de ronde",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Porte Narbonnaise",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Bateau sur le canal du Midi",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Vélo le long du canal",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Domaine viticole",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Manèges de la Magie de Noël",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Festival de Carcassonne (juillet)",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     },
+     {
+      "name": "Coucher de soleil sur la Cité",
+      "proof": "https://www.instagram.com/reel/DhNbfL8h8d-/"
+     }
+    ],
     "saveurs": []
    },
    "programmed": {
-    "activites": [
-     "Chemin de ronde",
-     "Porte Narbonnaise",
-     "Bateau sur le canal du Midi",
-     "Vélo le long du canal",
-     "Domaine viticole",
-     "Manèges de la Magie de Noël",
-     "Festival de Carcassonne (juillet)",
-     "Coucher de soleil sur la Cité"
-    ],
+    "activites": [],
     "saveurs": [
      "Cassoulet (Castelnaudary)",
      "Confit de canard",
