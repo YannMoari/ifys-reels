@@ -63,6 +63,11 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 - Les mots ne se coupent jamais en deux. reel.py groupe chaque mot (correctif du 21/12). Un élément FR
   fait ≤ 14 caractères par mot long, sinon qc.py le signale.
 - Photos libres uniquement : Unsplash, Pexels, Pixabay, Wikimedia. Pas de photos d'artistes. Jamais de paroles.
+- Fidélité des photos de plats (21/12, après l'erreur du cassoulet) : un mot-clé de recherche ne suffit pas.
+  Avant d'utiliser une photo de spécialité, la comparer à la description de référence du plat (récipient,
+  ingrédients visibles, aspect) ; ex. cassoulet = cassole en terre cuite, croûte dorée, haricots blancs, saucisse
+  ou confit. Si aucune photo libre n'est fidèle, chercher sur Wikimedia (licence CC BY / CC0) ou retirer le plat
+  du Reel – jamais une photo « approchante » présentée comme le plat.
 
 ## 3 bis. Nouvelle ligne éditoriale (à partir du 23/12)
 IFYS devient une expérience de découverte et de voyage en France : lieux, histoire, géographie, traditions,
