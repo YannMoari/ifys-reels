@@ -36,15 +36,16 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 |---|---|
 | 06:00 | Reel LIEUX |
 | 09:00 | UN Carnet en carrousel (Instagram : 10 premières cartes · Facebook : toutes) |
-| 12:00 | Rendez-vous musical (lun/mer/sam). Stephanie ajoute la chanson à la main. Story auto à 12:05 |
+| 12:00 | Rendez-vous musical (lun/mer/sam) : Reel UNIQUEMENT, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
 | 14:00 | Reel ACTIVITÉS |
 | 18:00 | Reel SAVEURS |
 | **20:00** | **Story de couverture du Carnet, Instagram + Facebook Stories (NOUVEAU)** |
 | 21:00 | Reel promo « Le Carnet s'ouvre » (dimanche 21:15). Instagram : share_to_feed=false |
 
 - La Story automatique de 09:02 est SUPPRIMÉE. Le Carnet de 09:00 reste un post distinct.
+- Musique : la préparation quotidienne ne touche jamais au Rendez-vous musical.
 - Préparation quotidienne à **10:00** : elle construit le jour J+1. Les publications 06:00/09:00 du jour sont
-  déjà parties. Elle doit se terminer avant 12:00, pour ne pas bloquer les rappels de 12:05/14:00
+  déjà parties. Elle doit se terminer avant 12:00, pour ne pas bloquer le rappel de 14:00
   (une seule session : un tour long retarde les rappels).
 
 ## 3. Contenu

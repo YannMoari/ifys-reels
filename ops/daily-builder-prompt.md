@@ -4,11 +4,11 @@ Ce texte remplacera celui de la tâche « IFYS – construire et programmer dema
 Cette tâche est en pause depuis le 21/12, et n'est réactivée qu'avec l'accord de Stephanie.
 
 **Heure : 10:00 (Asia/Nicosia).**
-- 10:00 tombe après les publications de 06:00 et 09:00, et avant 12:00/12:05.
+- 10:00 tombe après les publications de 06:00 et 09:00, et avant 12:00.
 - Aucune tâche concurrente : les tâches cloud récurrentes tournent à 09:47 le lundi (stats), à 14:19 dim/mar/ven
   (musique) et à 21:47 (carte).
 - Si la construction dépasse 11:50, on s'arrête : on programme ce qui a passé le contrôle qualité, sinon on envoie
-  l'e-mail d'échec. Il ne faut pas retarder les rappels de 12:05/14:00, qui partagent la même session.
+  l'e-mail d'échec. Il ne faut pas retarder les rappels de 14:00, qui partagent la même session.
 
 ---
 
@@ -53,8 +53,8 @@ DAILY BUILDER {JOUR dd/mm} (préparer J+1). La seule référence est RULES-IFYS.
    - le Reel promo ;
    - les légendes ;
    - le résultat de qc.py.
-7. **Musique.** Les lundi, mercredi et samedi, vérifier que `stories/{date}/12h05-01.jpg` existe. Sinon, le dire
-   dans l'e-mail.
+7. **Musique.** Ne rien faire : le Rendez-vous musical est géré à la main par Stephanie (rappel e-mail séparé,
+   dim/mar/ven 14:19). Jamais de Story musique ni de programmation musicale.
 8. **Mettre à jour** `data/destinations.json` (statut « programmed ») puis commit/push.
 9. **Programmer la préparation du lendemain :** send_later {demain}T10:00:00[Asia/Nicosia] avec ce même texte,
    adapté au jour suivant.
