@@ -66,8 +66,21 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 
 ## 3 bis. Nouvelle ligne éditoriale (à partir du 23/12)
 IFYS devient une expérience de découverte et de voyage en France : lieux, histoire, géographie, traditions,
-expériences authentiques, gastronomie régionale (restaurants, recettes, producteurs), vocabulaire français appris
-naturellement. Chaque contenu a une vraie valeur éditoriale.
+expériences authentiques, gastronomie régionale (restaurants, recettes, producteurs) ; le français s'apprend
+naturellement, sans leçon. Chaque contenu a une vraie valeur éditoriale.
+
+**Principe « le voyage d'abord » (21/12)** – Promesse : *Discover France. Experience its culture. Remember its
+language.* Le but est de donner envie de voyager en France. Le voyage est l'histoire principale ; le français
+s'y glisse naturellement. Référence : documentaire de voyage + beau magazine + découverte personnelle.
+- Chaque Reel : accroche qui crée curiosité ou émotion → beauté, atmosphère, personnalité du lieu → une vraie
+  histoire, un fait surprenant ou une expérience authentique → une raison de s'imaginer sur place → 1 à 3 mots ou
+  expressions FR utiles, intégrés au récit et rendus mémorables par l'image (on n'arrête jamais la vidéo pour une
+  leçon) → une conclusion satisfaisante ou une invitation.
+- À éviter : effet salle de classe, listes de vocabulaire scène après scène, définitions et exercices de
+  prononciation répétés, trop de texte sur les belles images, listes touristiques sans histoire, contenu
+  éducatif qui oublie de donner envie de voyager.
+- Texte à l'écran : court (une phrase brève par scène au maximum), images d'abord ; la prononciation n'apparaît
+  que pour les 1 à 3 expressions clés.
 
 **Les trois Reels (chacun avec un concept éditorial défini AVANT la production)**
 - LIEUX – Découvrir la France : monuments, architecture, lieux célèbres ou méconnus, anecdotes historiques,
