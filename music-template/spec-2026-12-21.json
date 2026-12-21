@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-21",
+ "artist": "disiz & Theodora",
+ "song": "melodrama",
+ "reel": {
+  "hook_fr": "Cette chanson française a",
+  "counter_value": 140,
+  "counter_unit": "millions",
+  "hook_unit_fr": "d'écoutes",
+  "hook_en": "This French song has 140 million streams in France",
+  "hook_gr": "Αυτό το γαλλικό τραγούδι έχει 140 εκ. ακροάσεις",
+  "meta_line": "2025  ·  disiz & Theodora",
+  "award_line": "Record historique",
+  "award_sub": "le plus long n°1 des charts français",
+  "words": [
+   [
+    "le mélodrame",
+    "the melodrama",
+    "το μελόδραμα"
+   ],
+   [
+    "la cicatrice",
+    "the scar",
+    "η ουλή"
+   ],
+   [
+    "l'amour",
+    "love",
+    "η αγάπη"
+   ]
+  ]
+ },
+ "cards": {
+  "clip": {
+   "big": "140 M",
+   "title_html": "d'écoutes<br>sur Spotify France.",
+   "text_html": "Sortie en 2025. <b class=\"g\">Numéro un</b> en France plus longtemps que toutes les chansons avant elle.",
+   "en": "140 million streams in France. It stayed No. 1 longer than any song before it.",
+   "gr": "140 εκατομμύρια ακροάσεις στη Γαλλία. Έμεινε Νο 1 περισσότερο από κάθε άλλο τραγούδι.",
+   "label": "LE SUCCÈS",
+   "pill": "À écouter sur YouTube et Spotify"
+  },
+  "quiz": {
+   "title_html": "Un mélodrame,<br>c'est…",
+   "options": [
+    "un dessert",
+    "une histoire pleine d'émotions",
+    "un sport"
+   ],
+   "answer": "B",
+   "en": "Tap the right answer. Easy… or not?",
+   "gr": "Πάτα τη σωστή απάντηση. Εύκολο… ή όχι;"
+  },
+  "word": {
+   "fr": "la cicatrice",
+   "en": "the scar",
+   "gr": "η ουλή",
+   "foot_en": "Rate it from 1 to 10. The song is about the scars that love leaves.",
+   "foot_gr": "Βαθμολόγησέ το από 1 έως 10. Μιλά για τις ουλές της αγάπης."
+  },
+  "next": {
+   "title_html": "Theodora<br>en tournée :",
+   "song": "automne 2027",
+   "text_html": "De <b class=\"g\">Toulouse</b> (14 octobre) jusqu'à deux soirs à l'<b class=\"g\">Accor Arena</b> de Paris.",
+   "extra": "Paris · 13 et 14 décembre 2027",
+   "en": "Theodora tours France in autumn 2027, ending with two nights in Paris.",
+   "gr": "Η Theodora σε περιοδεία το φθινόπωρο του 2027, με δύο βραδιές στο Παρίσι."
+  }
+ }
+}
