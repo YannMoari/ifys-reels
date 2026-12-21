@@ -104,11 +104,26 @@ La durée suit l'histoire, sans rallonger. Les images servent le récit. Le voca
    FR, appel) + plan du Carnet. Fichier `ops/plans/{date}-{destination}.md`.
 3. REVUE INTERNE : intéressant ? histoire cohérente ? éducatif ? visuel ? 3 catégories bien distinctes ? SAVEURS
    au-delà du diaporama ? Carnet utile ? sources fiables ? images disponibles et sous licence ?
-4. **Présenter le plan à Stephanie et ATTENDRE son accord** avant toute image ou vidéo finale.
+4. **Pas de validation de routine (décision de Stephanie, 21/12 16:00)** : Claude décide seul des choix éditoriaux,
+   créatifs et techniques habituels (destination, angle SAVEURS, images, gabarit) et enchaîne directement sur
+   la production. Le plan reste écrit dans `ops/plans/` (trace + revue interne) et il est envoyé pour information.
+   Une question n'est posée que pour une information personnelle inconnue, une dépense ou un engagement externe,
+   ou un risque important impossible à résoudre autrement.
 5. PRODUCTION : une seule version, sauf raison claire. On ne régénère pas un élément approuvé sans problème
    précis (qualité ou fait).
 6. VALIDATION : `tools/qc.py` + contrôle éditorial ; signaler tout manque. Jamais de substitution silencieuse
    (image inadaptée, info non vérifiée).
+
+**Autonomie durable (21/12)**
+- Destination : choix libre selon l'intérêt touristique, culturel et gastronomique, sans répétition.
+- SAVEURS : Claude choisit l'angle le plus intéressant (producteur, spécialité, recette, restaurant, marché,
+  tradition).
+- Images : qualité + licence clairement vérifiée ; si une licence est trop contraignante (ex. CC BY-SA sur une
+  vidéo), choisir une autre image ou adapter la scène. Ne jamais demander de choisir entre des images.
+- Incertitude (fait, licence, horaire) : vérifier la source officielle, adapter ou écarter. Jamais présenter une
+  information non vérifiée comme un fait.
+- Avant chaque production : programme complet + contrôles, puis production conforme. Pas de régénération inutile.
+  Ne jamais toucher aux contenus déjà programmés.
 
 **Performances** : analyser Instagram et Facebook séparément chaque semaine (catégories, horaires, portée, vues,
 partages, enregistrements, commentaires, visites). Ce sont des indicateurs, pas des conclusions : on ne change pas

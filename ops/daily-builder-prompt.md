@@ -1,8 +1,8 @@
 # Préparation quotidienne IFYS – texte du rappel (version du 21/12 soir : plan validé AVANT production)
 
-Réactivée le 21/12 avec l'accord de Stephanie. À partir du 23/12, elle se fait en DEUX TEMPS (RULES-IFYS.md § 3 bis) :
-A. 10:00 : recherche + plan éditorial + revue interne → plan envoyé à Stephanie → ON S'ARRÊTE.
-B. Après son accord (message dans cette conversation) : production, contrôle qualité, programmation.
+Réactivée le 21/12. Depuis le 21/12 16:00, Stephanie a donné l'AUTONOMIE : plus de validation de routine.
+A. 10:00 : recherche + plan éditorial + revue interne (écrit, envoyé pour information) ;
+B. enchaîner directement : production, contrôle qualité, programmation (RULES-IFYS.md § 3 bis).
 
 **Heure : 10:00 (Asia/Nicosia).**
 - 10:00 tombe après les publications de 06:00 et 09:00, et avant 12:00.
@@ -27,12 +27,10 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    manquants, mots FR, appel final ; angle SAVEURS choisi explicitement ; plan du Carnet (mini-guide pratique,
    16–18 cartes, sans répéter les Reels) ; Story 20:00 et promo 21:00.
 4. **Revue interne** (checklist § 3 bis) notée en fin de plan, avec les limites et les manques.
-5. **Envoyer le plan** : e-mail « IFYS – Plan éditorial {jour dd/mm} · {destination} (à valider) » + SendUserMessage
-   court. Commit/push du plan. **STOP : ne rien produire ni programmer sans son accord.**
-   Si aucun accord n'est arrivé à 16:00, rappeler une fois par e-mail que rien ne sera publié J+1 sans réponse.
+5. Commit/push du plan (pas d'attente : le plan part pour information avec l'e-mail du programme, étape 9).
 
-### Temps B – production (après l'accord de Stephanie)
-6. Produire UNE version selon le plan approuvé (corrections demandées incluses) : 3 Reels (`reel-template/reel.py`
+### Temps B – production (enchaîner sans attendre)
+6. Produire UNE version selon le plan : 3 Reels en mode histoire (`reel-template/reel.py`, spec `"mode":"story"`
    + `tools/coverfirst.sh`), couvertures (`cover-template`), Carnet (`carnet_cover.py candidates` → regarder →
    `build_carnet.py`), Story 20:00, promo 21:00, légendes `captions/{date}.md` + `captions/{date}/cap-*.txt`.
    Regarder chaque planche-contact.
