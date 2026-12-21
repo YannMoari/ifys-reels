@@ -193,6 +193,27 @@
    "platform": "facebook",
    "id": "1536695892840860_122108755983579472",
    "url": "https://www.facebook.com/reel/1898740494657544",
+   "status": "deleted",
+   "note": "introuvable le 21/12 18:22 (déjà supprimé) ; remplacé par la v2"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "18:00-v2",
+   "dest": "carcassonne",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18014660259006318",
+   "url": "https://www.instagram.com/reel/DhN5Z5aB4tx/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-21",
+   "slot": "18:00-v2",
+   "dest": "carcassonne",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122108766867579472",
+   "url": "https://www.facebook.com/reel/1739718937667632",
    "status": "published"
   }
  ]
