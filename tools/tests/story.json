@@ -1,0 +1,6 @@
+{"mode":"story","location":"Dijon · Côte-d'Or","series":"DIJON · CÔTE-D'OR","music":"../assets/music/folk.mp3",
+ "hook":{"img":"https://images.unsplash.com/photo-1657654001987-d3ba03c778a3?fm=jpg&q=88&w=2000","l1":"Ici, on fait","l2":"un vœu…","sub":"Here, people make a wish · Εδώ κάνουμε μια ευχή","dur":3.6},
+ "scenes":[
+  {"img":"https://images.unsplash.com/photo-1773678401653-6722e9026d22?fm=jpg&q=88&w=2000","place":"Dijon","text":"La ville des ducs de Bourgogne","sub":"The city of the Dukes of Burgundy · Η πόλη των δουκών της Βουργουνδίας"},
+  {"img":"https://images.unsplash.com/photo-1747611115635-72e60db74b9c?fm=jpg&q=88&w=2000","place":"Notre-Dame","text":"On touche la chouette de la main gauche…","sub":"You touch the owl with your left hand · Αγγίζεις την κουκουβάγια με το αριστερό χέρι","expr":{"fr":"faire un vœu","say":"fair uhn VUH","en":"make a wish","gr":"κάνω μια ευχή"}}],
+ "end":{"img":"https://images.unsplash.com/photo-1639743820688-1c73a88be366?fm=jpg&q=88&w=2000","title":"Et toi, quel vœu ?","sub":"And you, what's your wish? · Κι εσύ, ποια ευχή;","chip":"Dijon & la Côte","carnet":"Le Carnet complet · sur notre profil","small":"IFYS · Discover France"}}

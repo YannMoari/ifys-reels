@@ -57,6 +57,20 @@ def check_reels(date):
             if name < '2026-12-22' and len(it['fr']) > 14: W(f'{name}: rendu avec l\'ancien gabarit – vérifier la coupure de « {it["fr"]} »')
             for k in ('say', 'en', 'gr'):
                 if not it.get(k): E(f'{name}: « {it["fr"]} » sans {k}')
+        if s.get('mode') == 'story':   # 21/12 « le voyage d'abord »
+            sc = s.get('scenes', []); ex = [x['expr'] for x in sc if x.get('expr')]
+            if not 4 <= len(sc) <= 9: W(f'{name}: {len(sc)} scènes (une histoire tient en 4 à 9 scènes)')
+            if not 1 <= len(ex) <= 3: E(f'{name}: {len(ex)} expressions FR (il en faut 1 à 3, intégrées au récit)')
+            for x in sc:
+                t = x.get('text', '')
+                if not t: E(f'{name}: scène sans texte')
+                elif max(len(w) for w in t.split()) > 14: E(f'{name}: mot trop long pour une ligne dans « {t} »')
+                if len(t) > 70: E(f'{name}: texte trop long sur l\'image ({len(t)} car.) « {t} » – une phrase brève')
+                if not x.get('sub'): E(f'{name}: « {t} » sans traduction EN · GR')
+                if x.get('expr'):
+                    for k in ('fr', 'say', 'en', 'gr'):
+                        if not x['expr'].get(k): E(f'{name}: expression sans {k}')
+            continue
         if len(s.get('items', [])) < 5: W(f'{name}: seulement {len(s.get("items", []))} découvertes (objectif TOP 10 si les faits vérifiés le permettent)')
 
 def check_captions(date):

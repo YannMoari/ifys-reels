@@ -4,7 +4,10 @@
 Usage:  python3 reel.py spec.json OUT.mp4
 Needs:  Node >= 22 (npx), ffmpeg, Pillow, curl. HyperFrames is fetched by `npx -y hyperframes`
         (the engine of OpenMontage, https://github.com/calesthio/OpenMontage).
-Spec (see example-2026-12-17-1400.json):
+Story mode (21/12, « le voyage d'abord », see tools/tests/story.json): "mode":"story", hook{img,l1,l2,sub,dur?},
+  scenes[{img,text (one short FR sentence),sub ("EN · GR"),place?,expr?{fr,say,en,gr} (1–3 per Reel),dur?,zone?}],
+  cards (map: "after":"hook"|"sceneN"), end{...}. No quiz, no N°.
+Legacy list spec (see example-2026-12-17-1400.json):
   location, series, music (local file, optional), hook{img,l1,l2,sub}, quiz{img,q,sub,options[3],answer},
   items[{img,fr,en,gr,fact}] (3–8; the FIRST item is the quiz answer), end{img,title,sub,chip,small}
   img = local path or https URL (Unsplash/Pexels/Wikimedia, free licence). Portrait or landscape both work.
@@ -47,11 +50,17 @@ S = []; t = 0.0
 def add(kind, dur, **d):
     global t; S.append(dict(kind=kind, start=round(t, 2), dur=dur, **d)); t += dur
 CARDS = spec.get("cards", [])   # map cards: [{"img": png, "after": "hook"|"answer", "dur": 2.8}]
-add("hook", 4.5, **spec["hook"])
+STORY = spec.get("mode") == "story"   # 21/12: « le voyage d'abord » – one short sentence per scene, no quiz, no N°
+add("hook", 4.5 if not STORY else spec["hook"].get("dur", 3.8), **{k: v for k, v in spec["hook"].items() if k != "dur"})
 for c in CARDS:
     if c.get("after") == "hook": add("card", c.get("dur", 2.8), img=c["img"])
-add("quiz", 4.2, **spec["quiz"])
-for i, it in enumerate(spec["items"]):
+if STORY:
+    for i, sc in enumerate(spec["scenes"]):
+        add("story", sc.get("dur", 4.4), n=i + 1, **{k: v for k, v in sc.items() if k != "dur"})
+        for c in CARDS:
+            if c.get("after") == f"scene{i+1}": add("card", c.get("dur", 2.8), img=c["img"])
+if not STORY: add("quiz", 4.2, **spec["quiz"])
+for i, it in enumerate([] if STORY else spec["items"]):
     add("item", 4.8 if i == 0 else 4.4, n=i + 1, reveal=(i == 0), **it)
     if i == 0:
         for c in CARDS:
@@ -138,6 +147,24 @@ for i, s in enumerate(S):
         J += [f'tl.from("#{sid}-q",{{yPercent:110,duration:.6,ease:"power4.out"}},{b});', f'tl.from("#{sid}-sub",{{opacity:0,duration:.4}},{b+.4});']
         J += [f'tl.from("#{sid}-o{k}",{{x:-90,opacity:0,duration:.45,ease:"back.out(1.6)"}},{b+.7+k*.18});' for k in range(3)]
         J += [f'tl.from("#{sid}-cta",{{opacity:0,y:20,duration:.4}},{b+1.5});']
+    elif s["kind"] == "story":
+        zone = s.get("zone") or calm_zone(f"{W}/{src}")
+        inner = inner.replace('<div class="shade"></div>', f'<div class="shade {zone}" id="{sid}-sh"></div>')
+        place = s.get("place") or ""
+        ex = s.get("expr")   # the 1–3 key French expressions of the Reel: {fr, say, en, gr}
+        exh = (f'<div class="expr" id="{sid}-ex"><b>{e(ex["fr"])}</b>' + (f' <i>/ {e(ex["say"])} /</i>' if ex.get("say") else "")
+               + f'<span>{e(ex["en"])} · {e(ex["gr"])}</span></div>') if ex else ""
+        inner += f'''<div class="txt {zone}-txt story-txt" id="{sid}-box">{f'<div class="head"><div class="where" id="{sid}-pl">📍 {e(place)}</div></div>' if place else ""}
+<div class="story" id="{sid}-t">{letters(s["text"], "sw", sid + "t")}</div>
+{f'<div class="meta" id="{sid}-meta"><span>{e(s["sub"])}</span></div>' if s.get("sub") else ""}{exh}</div>'''
+        b += 0.6
+        if place: J += [f'tl.from("#{sid}-pl",{{x:-40,opacity:0,duration:.45,ease:"power3.out"}},{b});']
+        J += [f'tl.from("#{sid}-t .ch",{{yPercent:100,opacity:0,duration:.35,stagger:.012,ease:"power3.out"}},{b+.15});']
+        if s.get("sub"): J += [f'tl.from("#{sid}-meta",{{opacity:0,y:14,duration:.45}},{b+.9});']
+        if ex: J += [f'tl.from("#{sid}-ex",{{scale:.7,opacity:0,duration:.5,ease:"back.out(2)"}},{b+1.2});']
+        if not s.get("keep"):
+            J += [f'tl.to("#{sid}-box",{{opacity:0,y:{-30 if zone == "top" else 30},duration:.5,ease:"power2.inOut"}},{st + du - .95});',
+                  f'tl.to("#{sid}-sh",{{opacity:.3,duration:.5}},{st + du - .95});']
     elif s["kind"] == "item":
         rv = f'<div class="stamp" id="{sid}-stamp">RÉPONSE {e(spec["quiz"]["answer"])} ✓</div>' if s["reveal"] else ""
         art, noun, g = split_art(s["fr"], s.get("g"))
@@ -183,7 +210,7 @@ for i, s in enumerate(S):
         J += [f'tl.to(".logo,.pin,.bar",{{opacity:0,duration:.3}},{st + .1});', f'tl.to(".logo,.pin,.bar",{{opacity:1,duration:.3}},{st + du - .1});']
     else:
         J.insert(0, f'tl.fromTo("#{sid}-bg",{{scale:1.04,x:{-24 if i%2 else 24}}},{{scale:1.17,x:{24 if i%2 else -24},duration:{du},ease:"none"}},{st});')
-items = [s for s in S if s["kind"] == "item"]
+items = [s for s in S if s["kind"] in ("item", "story")]
 segs = "".join(f'<div class="seg"><div class="fill" id="seg{s["n"]}"></div></div>' for s in items)
 J += [f'tl.fromTo("#seg{s["n"]}",{{scaleX:0}},{{scaleX:1,duration:{s["dur"]},ease:"none"}},{s["start"]});' for s in items]
 steps = int(T * 12)

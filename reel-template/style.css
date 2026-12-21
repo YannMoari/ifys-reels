@@ -79,3 +79,9 @@ body{margin:0;background:#000}
 .carnet .c1{font-family:IDB;font-size:50px;line-height:1.08}
 .carnet .c2{font-family:IS;font-size:30px;color:#3F4560}
 .carnet .c3{font-family:IDX;font-size:34px;color:#E0463A}
+
+/* 21/12 story mode – « le voyage d'abord »: short sentence, image first */
+.story-txt{gap:16px}.story{font-family:IDB;font-size:72px;line-height:1.08;letter-spacing:-1px;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.65)}
+.story .ch{display:inline-block}
+.expr{align-self:flex-start;background:rgba(255,255,255,.94);color:#15192B;border-radius:22px;padding:14px 24px;font-family:IS;font-size:34px;display:flex;flex-direction:column;gap:4px;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.expr b{font-family:IDX;font-size:44px;color:#E0463A}.expr i{font-style:normal;color:#5a6075;font-size:32px}
