@@ -1,7 +1,9 @@
-# IFYS – RÈGLES UNIFIÉES (version du 21/12/2026)
+# IFYS – RÈGLES UNIFIÉES (version du 21/12/2026, mise à jour le 21/12 au soir)
 
 Source unique des règles. Elle remplace la version du 17/12 (archivée dans `ops/archive/RULES-IFYS-2026-12-17.md`)
-et les notes éparses. Elle reprend le « MASTER EDITORIAL STRATEGY » et les précisions de Stephanie du 21/12.
+et les notes éparses. Elle reprend le « MASTER EDITORIAL STRATEGY », les précisions de Stephanie du 21/12 et la
+« NEW EDITORIAL AND CONTENT PRODUCTION RULES » (valables pour toute destination à partir du mercredi 23/12 ;
+Colmar 22/12 reste dans l'ancien format et n'est pas modifié).
 STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord, ce fichier l'emporte.
 
 ## 0. Principes
@@ -36,7 +38,7 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 |---|---|
 | 06:00 | Reel LIEUX |
 | 09:00 | UN Carnet en carrousel (Instagram : 10 premières cartes · Facebook : toutes) |
-| 12:00 | Rendez-vous musical (lun/mer/sam) : Reel UNIQUEMENT, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
+| 12:30 | Rendez-vous musical (lun/mer/sam) : Reel UNIQUEMENT, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
 | 14:00 | Reel ACTIVITÉS |
 | 18:00 | Reel SAVEURS |
 | **20:00** | **Story de couverture du Carnet, Instagram + Facebook Stories (NOUVEAU)** |
@@ -55,19 +57,63 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
   Vérifier dans `data/destinations.json`.
 - Vérifier les lieux, distances, artisans et produits avec des sources fiables. Ne jamais inventer d'horaires,
   d'adresses, de prix ou de trajets. Garder les URL sources.
-- Format jeu des Reels : Devine → quiz A/B/C → N°1 = la réponse → … → « On y va ? ». Carte mystère après
-  l'accroche, carte complète à la réponse.
+- À partir du 23/12, chaque Reel RACONTE UNE HISTOIRE (plus de diaporama-liste). Voir section 3 bis.
+  L'ancien format jeu (Devine → quiz → N°1…N°8) et le Reel Gavarnie ne sont plus la référence.
 - Le Reel commence par sa couverture (`tools/coverfirst.sh`). Sinon, les vignettes Facebook sont noires.
 - Les mots ne se coupent jamais en deux. reel.py groupe chaque mot (correctif du 21/12). Un élément FR
   fait ≤ 14 caractères par mot long, sinon qc.py le signale.
 - Photos libres uniquement : Unsplash, Pexels, Pixabay, Wikimedia. Pas de photos d'artistes. Jamais de paroles.
 
+## 3 bis. Nouvelle ligne éditoriale (à partir du 23/12)
+IFYS devient une expérience de découverte et de voyage en France : lieux, histoire, géographie, traditions,
+expériences authentiques, gastronomie régionale (restaurants, recettes, producteurs), vocabulaire français appris
+naturellement. Chaque contenu a une vraie valeur éditoriale.
+
+**Les trois Reels (chacun avec un concept éditorial défini AVANT la production)**
+- LIEUX – Découvrir la France : monuments, architecture, lieux célèbres ou méconnus, anecdotes historiques,
+  géographie, UNESCO, traditions, faits inattendus. Le spectateur comprend ce qui rend le lieu unique.
+- ACTIVITÉS – Vivre la France : excursions, balades, sorties en plein air, bateau, expériences culturelles,
+  marchés, festivals, famille, saison, insolite. Expliquer : en quoi ça consiste, où, pourquoi c'est intéressant,
+  ce qu'il faut savoir. Pas de simple liste.
+- SAVEURS – Goûter la France (catégorie élargie) : recettes, techniques, préparation, spécialités, restaurants,
+  boulangeries/pâtisseries, producteurs, marchés, ingrédients, traditions, « quoi commander ». Choisir
+  explicitement l'angle : restaurant, recette, spécialité, marché ou tradition. Restaurants, recettes, horaires et
+  prix : toujours vérifiés (source officielle), sinon on ne les donne pas.
+
+**Structure narrative** : 1 ACCROCHE (curiosité immédiate) → 2 CONTEXTE → 3 HISTOIRE (détails, origine)
+→ 4 VALEUR (info utile, savoir, expérience) → 5 CONCLUSION (ce qu'on retient) → 6 APPEL (« découvre le Carnet »).
+La durée suit l'histoire, sans rallonger. Les images servent le récit. Le vocabulaire français vient naturellement.
+
+**Processus de production (économie de crédits)**
+1. RECHERCHE : lieux, histoires, activités réelles, recettes, restaurants, visuels, infos pratiques ; vérifier faits
+   et licences.
+2. PLAN ÉDITORIAL : les 3 concepts ensemble (titre, idée, accroche, script, scènes, faits + sources, visuels, mots
+   FR, appel) + plan du Carnet. Fichier `ops/plans/{date}-{destination}.md`.
+3. REVUE INTERNE : intéressant ? histoire cohérente ? éducatif ? visuel ? 3 catégories bien distinctes ? SAVEURS
+   au-delà du diaporama ? Carnet utile ? sources fiables ? images disponibles et sous licence ?
+4. **Présenter le plan à Stephanie et ATTENDRE son accord** avant toute image ou vidéo finale.
+5. PRODUCTION : une seule version, sauf raison claire. On ne régénère pas un élément approuvé sans problème
+   précis (qualité ou fait).
+6. VALIDATION : `tools/qc.py` + contrôle éditorial ; signaler tout manque. Jamais de substitution silencieuse
+   (image inadaptée, info non vérifiée).
+
+**Performances** : analyser Instagram et Facebook séparément chaque semaine (catégories, horaires, portée, vues,
+partages, enregistrements, commentaires, visites). Ce sont des indicateurs, pas des conclusions : on ne change pas
+toute la stratégie sur une semaine.
+
 ## 4. Carnet (09:00)
+- Le Carnet est un MINI-GUIDE PRATIQUE qui complète les Reels sans les répéter : lieux à visiter, itinéraires,
+  distances et proximité, transports et accès, restaurants et recommandations, budget estimé si fiable, infos
+  pratiques, conseils de saison, liens officiels. Les Reels donnent envie ; le Carnet aide à préparer le voyage.
 - Carnet professionnel de **16 à 18 cartes** quand le contenu le justifie. Ordonner les cartes pour que les
   10 premières (Instagram) se suffisent.
 - Les excursions sont organisées géographiquement. Les distances et temps de route sont vérifiés et sourcés
   (champ `drives: [{km, min, source}]`). Pas de trajet fictif.
 - Construction : `python3 carnet-template/build_carnet.py configs/{date}-{dest}.json OUT`.
+
+## 4 bis. Stories et promo
+- La Story de 20:00 et le Reel promo de 21:00 mettent en valeur la destination, invitent à interagir et renvoient
+  vers le Carnet. Ils complètent les Reels sans les dupliquer.
 
 ## 5. Couverture (qualité magazine)
 - `carnet_cover.py candidates` produit TROIS candidates. On les compare à l'œil sur la composition, la lisibilité
@@ -86,6 +132,8 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 - Les URL ne sont pas cliquables dans une légende de Reel Instagram : ne jamais promettre de lien cliquable.
 
 ## 7. La carte IFYS
+- Ajouter aussi les restaurants, activités et points d'intérêt recommandés ; cohérence géographique entre Reels,
+  Carnet et carte.
 - Chaque nouveau lieu reçoit son épingle LE JOUR MÊME, juste après le Reel de 06:00.
 - Procédure : `places.json` de l'artefact `2b1f3246-24f1-42c9-8659-6a80ea77722a` (edit_version, path places.json,
   shared_live "public", artifact_title « La carte IFYS »).
