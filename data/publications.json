@@ -315,6 +315,24 @@
    "id": "1536695892840860_122109334137579472",
    "url": "https://www.facebook.com/reel/2470990926986728",
    "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "20:00",
+   "dest": "colmar",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18001781511112042",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "20:00",
+   "dest": "colmar",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "3134128603585228",
+   "status": "published"
   }
  ]
 }
