@@ -49,5 +49,23 @@
   "en": "Enjoy your meal!",
   "gr": "Καλή όρεξη!",
   "out": "covers/2026-12-22-1800.jpg"
+ },
+ {
+  "place": "Colmar",
+  "sub": "Haut-Rhin · 68",
+  "date_label": "Mardi 22/12",
+  "lat": 48.0794,
+  "lon": 7.3585,
+  "focus_y": 0.5,
+  "photo": "/tmp/c22/full/carnet.jpg",
+  "slot": "carnet",
+  "part": "",
+  "loc": "Colmar · Haut-Rhin",
+  "fr": "Le Carnet de Colmar",
+  "say": "luh kar-NAY duh kol-MAR",
+  "en": "The Colmar travel notebook",
+  "gr": "Το ταξιδιωτικό σημειωματάριο της Κολμάρ",
+  "out": "covers/2026-12-22-2100.jpg",
+  "dept_code": "68"
  }
 ]
