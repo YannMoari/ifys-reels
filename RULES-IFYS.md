@@ -81,6 +81,12 @@ Points qui s'ajoutent ou précisent ce fichier :
 - Les mots ne se coupent jamais en deux. reel.py groupe chaque mot (correctif du 21/12). Un élément FR
   fait ≤ 14 caractères par mot long, sinon qc.py le signale.
 - Photos libres uniquement : Unsplash, Pexels, Pixabay, Wikimedia. Pas de photos d'artistes. Jamais de paroles.
+- **Règle définitive (22/12) : JAMAIS le nom d'une banque d'images (Unsplash, Pexels, Pixabay, Wikimedia, etc.) ni de
+  ligne « 📷 … » dans une légende Instagram ou Facebook.** Source, lien, licence et vérification de chaque image vont
+  dans le journal interne `data/image-sources.json` (`python3 tools/image_log.py {date}`). `tools/qc.py` échoue si
+  une légende cite une banque d'images. La priorité : qualité, authenticité et pertinence des images. (Une photo
+  sous licence exigeant une attribution publique – CC BY / BY-SA – n'est donc pas utilisée.) Le crédit musique
+  « 🎵 Music: Kevin MacLeod – … (CC BY) » reste, car la licence l'exige.
 - Fidélité des photos de plats (21/12, après l'erreur du cassoulet) : un mot-clé de recherche ne suffit pas.
   Avant d'utiliser une photo de spécialité, la comparer à la description de référence du plat (récipient,
   ingrédients visibles, aspect) ; ex. cassoulet = cassole en terre cuite, croûte dorée, haricots blancs, saucisse

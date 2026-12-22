@@ -36,6 +36,7 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    + `tools/coverfirst.sh`), couvertures (`cover-template`, specs dans `covers/{date}-covers.json` avec lat/lon/dept_code – carte obligatoire, promo 21:00 comprise avec slot "carnet"), Carnet (`carnet_cover.py candidates` → regarder →
    `build_carnet.py`), Story 20:00, promo 21:00, légendes `captions/{date}.md` + `captions/{date}/cap-*.txt`.
    Regarder chaque planche-contact.
+6 bis. `python3 tools/image_log.py {date}` (journal interne des images ; aucune banque d'images dans les légendes).
 7. Pousser (retirer d'abord les mp4 publiés), puis `python3 tools/qc.py --date … --carnet-config … --carnet …
    --urls {commit}`. Échec → corriger ou ne pas programmer l'élément + e-mail « ⚠️ IFYS – échec contrôle qualité ».
 8. **Programmer** (send_later, contenus validés seulement) : 06:00 Reel LIEUX (+ carte IFYS le jour même),

@@ -73,7 +73,16 @@ def check_reels(date):
             continue
         if len(s.get('items', [])) < 5: W(f'{name}: seulement {len(s.get("items", []))} découvertes (objectif TOP 10 si les faits vérifiés le permettent)')
 
+BANKS = re.compile(r'unsplash|pexels|pixabay|wikimedia|wikipedia commons|shutterstock|istock|adobe stock|getty|freepik|📷', re.I)
+def check_no_image_bank(date):
+    """RULE 22/12: never show an image bank's name in an IG/FB caption (the source lives in data/image-sources.json)."""
+    for f in sorted(glob.glob(os.path.join(ROOT, f'captions/{date}*'))) + sorted(glob.glob(os.path.join(ROOT, f'captions/{date}/*.txt'))):
+        if os.path.isdir(f): continue
+        for n, l in enumerate(open(f), 1):
+            if BANKS.search(l): E(f'{os.path.relpath(f, ROOT)}:{n}: nom de banque d\'images interdit dans une légende → « {l.strip()} »')
+
 def check_captions(date):
+    check_no_image_bank(date)
     p = os.path.join(ROOT, f'captions/{date}.md')
     if not os.path.exists(p): E(f'Légendes absentes: captions/{date}.md'); return
     for sec in re.split(r'^=== ', open(p).read(), flags=re.M)[1:]:

@@ -7,3 +7,7 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - ✅ (accord 07:13) 18:00 SAVEURS Colmar : photo de tarte flambée remplacée par une photo fidèle (Pixabay 2796419 :
   pâte fine, crème, oignons, lardons) ; hook et carte du plat. Légende et heure inchangées.
 - ✅ Stratégie consolidée enregistrée (ops/strategy/MASTER-STRATEGY-2026-12-22.md) ; RULES § 0 bis ; builder : 3 accroches, anti-répétition week-end, images retirées signalées.
+- ✅ Règle définitive : aucun nom de banque d'images dans les légendes IG/FB. Ligne « 📷 Unsplash » retirée des légendes
+  pas encore publiées du 22/12 (09:00, 14:00, 18:00) – rien d'autre changé. Journal interne data/image-sources.json
+  (tools/image_log.py), contrôle bloquant dans qc.py.
+- ⏳ Le Reel 06:00 du 22/12 et les publications antérieures gardent « 📷 Unsplash » (déjà publiés ; non modifiés).
