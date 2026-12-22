@@ -26,7 +26,9 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    accroche, script scène par scène (texte FR + EN + GR), faits + sources, visuels choisis (id + licence) ou
    manquants, mots FR, appel final ; angle SAVEURS choisi explicitement ; plan du Carnet (mini-guide pratique,
    16–18 cartes, sans répéter les Reels) ; Story 20:00 et promo 21:00.
-4. **Revue interne** (checklist § 3 bis) notée en fin de plan, avec les limites et les manques.
+3 bis. **Accroches** : pour chaque Reel, 3 accroches (curiosité, surprise visuelle, humaine/interactive) ; noter la
+   retenue. Sam/dim : relire les 12 publications précédentes de la série (anti-répétition, RULES § 0 bis).
+4. **Revue interne** (checklist § 3 bis + les 10 points de `ops/strategy/MASTER-STRATEGY-2026-12-22.md` § 11) notée en fin de plan, avec les limites et les manques.
 5. Commit/push du plan (pas d'attente : le plan part pour information avec l'e-mail du programme, étape 9).
 
 ### Temps B – production (enchaîner sans attendre)
@@ -40,7 +42,8 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    09:00 Carnet (IG 10 premières / FB toutes, pas de Story 09:02), 14:00 ACTIVITÉS, 18:00 SAVEURS, 20:00 Story
    couverture (IG + FB), 21:00 promo (share_to_feed=false, cover_url = covers/{date}-2100.jpg ; dimanche 21:15). Chaque rappel : « Publié ✅ »
    message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec.
-9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information) dès que tout est programmé.
+9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information ; y signaler toute image retirée faute de
+   photo vérifiée – jamais de substitution silencieuse) dès que tout est programmé.
 10. **Musique** : ne rien faire (Rendez-vous musical manuel, rappel e-mail séparé dim/mar/ven 14:19).
 11. `data/destinations.json` (statut « programmed ») + `data/partners.json` (3–6 partenaires potentiels de la
     destination, statut « identifié », jamais contactés – RULES § 12) + commit/push.

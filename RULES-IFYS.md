@@ -14,6 +14,24 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 - Toute nouvelle opération réelle de publication ou de programmation doit d'abord être autorisée par Stephanie.
   Cela ne s'applique pas à la routine quotidienne une fois qu'elle l'a réactivée.
 
+
+## 0 bis. Stratégie consolidée (22/12) – document de référence
+`ops/strategy/MASTER-STRATEGY-2026-12-22.md` est LA référence (programme, positionnement, identité visuelle en 3 niveaux,
+authenticité des images, récit 30 s+, week-end « social-first », Carnets, analyse, 5 étapes de développement).
+Points qui s'ajoutent ou précisent ce fichier :
+- Ne jamais changer horaires, légendes, vidéos, automatisations, rappels ou engagements éditoriaux, ni publier /
+  reprogrammer / supprimer / remplacer un contenu programmé, sans son accord explicite.
+- Image non vérifiable → on la retire (ou on retire l'élément) et on le signale ; jamais de substitution silencieuse.
+  Toute substitution d'une image déjà validée ou programmée lui est demandée avant.
+- Avant chaque nouveau Reel : 3 accroches (curiosité · surprise visuelle · humaine/émotionnelle/interactive), on choisit
+  la plus forte et on la note dans le plan. Récit avec petites récompenses tout au long et une vraie chute.
+- Samedi / dimanche : relire au moins les 12 publications précédentes de la série (sujet, lieu, idée, angle, accroche,
+  format, visuel, participation) ; un nouveau lieu ne suffit pas à rendre un épisode original.
+- Vendredi : distinguer clairement faits documentés et légendes.
+- Journal des changements : `ops/CHANGELOG.md` (fait / proposé / en attente d'accord).
+- Tests : un ou deux changements à la fois, sur 4 semaines, à partir d'une base réelle ; une technique gagnante ne
+  devient permanente qu'après accord si elle change un engagement établi.
+
 ## 1. Identité et ton
 - IFYS est une plateforme de découverte de la France, avec un peu de français. Le public est international.
 - Le français est au centre, avec l'anglais et le grec (FR + EN + GR).
@@ -28,7 +46,7 @@ STANDARD.md (17/12) reste une liste de contrôle visuelle. En cas de désaccord,
 | Jour | Contenu |
 |---|---|
 | Lun–Mer | Une destination (ville, village, site naturel, vallée… et ses environs réellement proches) |
-| Jeu | UN arrondissement de Paris, Lyon ou Marseille. Le 24/12 = Paris ép. 2 (place des Vosges), déjà annoncé |
+| Jeu | QUARTIER DE FRANCE – un quartier de Paris, Lyon ou Marseille (vie de rue, ambiance, architecture, habitants, surprises). Le 24/12 = Paris ép. 2 (place des Vosges), déjà annoncé |
 | Ven | La France insolite + grand quiz |
 | Sam | Samedi au marché |
 | Dim | Dimanche en famille. À 20:30, « Le Carnet de la semaine » |
