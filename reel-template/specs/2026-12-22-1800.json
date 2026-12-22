@@ -3,7 +3,7 @@
  "series": "COLMAR · HAUT-RHIN",
  "music": "/home/claude/rv2/parisian.mp3",
  "hook": {
-  "img": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb?fm=jpg&q=88&w=2000",
+  "img": "https://cdn.pixabay.com/photo/2017/09/28/18/22/tarte-flambee-2796419_1280.jpg",
   "l1": "Devine",
   "l2": "le plat !",
   "sub": "Guess the dish · Μάντεψε το πιάτο"
@@ -33,7 +33,7 @@
    "phrase_gr": "Είναι χορταστικό!"
   },
   {
-   "img": "https://images.unsplash.com/photo-1637341284945-628baa4fb7cb?fm=jpg&q=88&w=2000",
+   "img": "https://cdn.pixabay.com/photo/2017/09/28/18/22/tarte-flambee-2796419_1280.jpg",
    "fr": "la tarte flambée",
    "say": "lah tart flahn-BAY",
    "en": "flammkuchen",
