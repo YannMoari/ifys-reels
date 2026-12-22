@@ -590,22 +590,46 @@
    "series": "departement",
    "date": "2026-12-22",
    "published": {
-    "lieux": [],
+    "lieux": [
+     {
+      "name": "La Petite Venise",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Maisons à colombages",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Quai de la Poissonnerie",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Colmar à Noël",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Eguisheim",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Kaysersberg",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Riquewihr",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     },
+     {
+      "name": "Haut-Kœnigsbourg",
+      "proof": "https://www.instagram.com/reel/DhPJV3iRJ0a/"
+     }
+    ],
     "activites": [],
     "saveurs": [],
     "carnet": []
    },
    "programmed": {
-    "lieux": [
-     "La Petite Venise",
-     "Maisons à colombages",
-     "Quai de la Poissonnerie",
-     "Colmar à Noël",
-     "Eguisheim",
-     "Kaysersberg",
-     "Riquewihr",
-     "Haut-Kœnigsbourg"
-    ],
+    "lieux": [],
     "activites": [
      "Barque dans la Petite Venise",
      "Marchés de Noël",
