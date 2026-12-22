@@ -295,6 +295,26 @@
    "id": "1536695892840860_122109220977579472",
    "url": "https://www.facebook.com/reel/1512669877412816",
    "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "18:00",
+   "dest": "colmar",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18085985060378475",
+   "url": "https://www.instagram.com/reel/DhQbvNEBA9-/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "18:00",
+   "dest": "colmar",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122109334137579472",
+   "url": "https://www.facebook.com/reel/2470990926986728",
+   "status": "published"
   }
  ]
 }
