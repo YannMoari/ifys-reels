@@ -100,12 +100,25 @@ def check_urls(commit, date, carnet_dir):
         except Exception as e: code = getattr(e, 'code', str(e))
         if code != 200: E(f'URL {p}: {code}')
 
+def check_covers(date):
+    """RULE 22/12: every Reel cover carries the mini map (top-right, featured département + pin).
+    covers/{date}-covers.json lists the cover specs; each needs lat/lon/dept_code and its file must exist."""
+    p = os.path.join(ROOT, f'covers/{date}-covers.json')
+    if not os.path.exists(p): E(f'covers/{date}-covers.json absent : impossible de vérifier la carte sur les couvertures'); return
+    specs = json.load(open(p)); slots = {os.path.basename(c['out'])[11:15] for c in specs}
+    for need in ('0600', '1400', '1800', '2100'):
+        if need not in slots: E(f'couverture {date}-{need} absente (toutes les couvertures de Reels, promo comprise, ont la carte)')
+    for c in specs:
+        miss = [k for k in ('lat', 'lon', 'dept_code') if c.get(k) in (None, '')]
+        if miss: E(f'{c["out"]}: champs carte manquants {miss}')
+        if not os.path.exists(os.path.join(ROOT, c['out'])): E(f'{c["out"]}: fichier absent')
+
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--date', required=True); a.add_argument('--carnet-config'); a.add_argument('--carnet')
     a.add_argument('--urls'); a.add_argument('--skip-reels', action='store_true'); a.add_argument('--skip-captions', action='store_true')
     o = a.parse_args()
     if o.carnet_config: check_carnet(o.carnet_config, o.carnet)
-    if not o.skip_reels: check_reels(o.date)
+    if not o.skip_reels: check_reels(o.date); check_covers(o.date)
     if not o.skip_captions: check_captions(o.date)
     if o.urls: check_urls(o.urls, o.date, o.carnet)
     print(json.dumps({'result': 'FAIL' if errors else 'PASS', 'errors': errors, 'warnings': warns}, ensure_ascii=False, indent=1))

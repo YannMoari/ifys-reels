@@ -156,6 +156,16 @@ toute la stratégie sur une semaine.
   - la Story de 20:00 (`cover-2000.jpg`) ;
   - le Reel promo de 21:00.
 
+## 5 bis. Carte obligatoire sur TOUTES les couvertures de Reels (règle permanente, 22/12)
+- Chaque couverture de Reel (LIEUX, ACTIVITÉS, SAVEURS, CULTURE, promo « Le Carnet s'ouvre », toute catégorie)
+  porte une mini-carte en haut à droite : même taille (260 px), même position (790, 250), même style (contour de
+  la France blanc, département présenté en rouge, repère exact du lieu).
+- Imposé par le code : `cover-template/cover.py` refuse de produire une couverture sans `lat`, `lon` et
+  `dept_code` valides, et réduit (ou refuse) la pastille de lieu si elle risquait de toucher la carte.
+- `covers/{date}-covers.json` garde les specs du jour ; `tools/qc.py` échoue si une couverture (06:00, 14:00, 18:00,
+  21:00) manque ou n'a pas ses champs carte. Le Reel promo de 21:00 reçoit donc sa propre couverture
+  (`slot: "carnet"`) passée en `cover_url`.
+
 ## 6. Légendes (bibliothèque de profil)
 - 1re ligne : « 📍 {Lieu} · {Dept} — {LIEUX|ACTIVITÉS|SAVEURS} n/3 », ou « … — LE GRAND CARNET DE VOYAGE ».
 - ≤ 5 hashtags, toujours #IFYS{Lieu} + #IFYS{Lieux|Activites|Saveurs|Carnet}.

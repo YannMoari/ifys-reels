@@ -31,14 +31,14 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
 
 ### Temps B – production (enchaîner sans attendre)
 6. Produire UNE version selon le plan : 3 Reels en mode histoire (`reel-template/reel.py`, spec `"mode":"story"`
-   + `tools/coverfirst.sh`), couvertures (`cover-template`), Carnet (`carnet_cover.py candidates` → regarder →
+   + `tools/coverfirst.sh`), couvertures (`cover-template`, specs dans `covers/{date}-covers.json` avec lat/lon/dept_code – carte obligatoire, promo 21:00 comprise avec slot "carnet"), Carnet (`carnet_cover.py candidates` → regarder →
    `build_carnet.py`), Story 20:00, promo 21:00, légendes `captions/{date}.md` + `captions/{date}/cap-*.txt`.
    Regarder chaque planche-contact.
 7. Pousser (retirer d'abord les mp4 publiés), puis `python3 tools/qc.py --date … --carnet-config … --carnet …
    --urls {commit}`. Échec → corriger ou ne pas programmer l'élément + e-mail « ⚠️ IFYS – échec contrôle qualité ».
 8. **Programmer** (send_later, contenus validés seulement) : 06:00 Reel LIEUX (+ carte IFYS le jour même),
    09:00 Carnet (IG 10 premières / FB toutes, pas de Story 09:02), 14:00 ACTIVITÉS, 18:00 SAVEURS, 20:00 Story
-   couverture (IG + FB), 21:00 promo (share_to_feed=false ; dimanche 21:15). Chaque rappel : « Publié ✅ »
+   couverture (IG + FB), 21:00 promo (share_to_feed=false, cover_url = covers/{date}-2100.jpg ; dimanche 21:15). Chaque rappel : « Publié ✅ »
    message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec.
 9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information) dès que tout est programmé.
 10. **Musique** : ne rien faire (Rendez-vous musical manuel, rappel e-mail séparé dim/mar/ven 14:19).

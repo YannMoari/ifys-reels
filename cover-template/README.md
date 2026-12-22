@@ -14,3 +14,8 @@ Validated by Stephanie on 16/12/2026 (« la grille doit être un jeu d'enfant »
   (« Départements · Hautes-Pyrénées », « Paris, quartier par quartier · 2 », « Samedi au marché · 1 »…).
 Save to covers/{date}-{HHMM}.jpg, commit, use the commit-pinned jsDelivr URL as cover_url. LOOK at the cover before use.
 Music Reels: no IFYS cover (Stephanie posts them in the app).
+
+## Carte obligatoire (règle permanente du 22/12/2026)
+Chaque couverture contient la mini-carte (haut droite, 260 px à (790, 250), département en rouge + repère).
+Champs OBLIGATOIRES dans chaque spec : `lat`, `lon`, `dept_code` (ex. "68"). Sans eux, `cover.py` refuse.
+Slots : lieux, activites, saveurs, culture, marche, famille, insolite, carnet (promo 21:00), musique.
