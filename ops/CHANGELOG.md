@@ -12,3 +12,4 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
   (tools/image_log.py), contrôle bloquant dans qc.py.
 - ⏳ Le Reel 06:00 du 22/12 et les publications antérieures gardent « 📷 Unsplash » (déjà publiés ; non modifiés).
 - ✅ Cartes « Où sommes-nous ? » : silhouette de Chypre et comparaisons « Cyprus » retirées pour les prochains contenus (mapcard.py). Rien de déjà publié ou programmé n'est modifié.
+- ✅ 21:00 promo Colmar publié avec la couverture carte (accord 07:13).

@@ -333,6 +333,26 @@
    "platform": "facebook",
    "id": "3134128603585228",
    "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:00",
+   "dest": "colmar",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "17921321487501246",
+   "url": "https://www.instagram.com/reel/DhQwUYihBQp/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "21:00",
+   "dest": "colmar",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122109397287579472",
+   "url": "https://www.facebook.com/reel/1755695919517297",
+   "status": "published"
   }
  ]
 }
