@@ -176,19 +176,8 @@ def france_base(cfg, L):
                 (ctx.move_to if i == 0 else ctx.line_to)(*P(lo, la))
             ctx.set_source_rgba(*WATER, 0.9); ctx.set_line_width(2.6); ctx.stroke()
     ctx.restore()
-    # Cyprus at the same scale, in the Bay of Biscay
-    clat, clon = 35.1, 33.4
-    ppk = P.px_per_km()
-    ax, ay = P(-3.9, 45.4)
-    ctx.new_path()
-    for poly in rings(load('cyprus.geojson')['features'][0]['geometry']):
-        for i, (lo, la) in enumerate(poly[0]):
-            x = ax + (lo - clon) * 111.2 * math.cos(math.radians(la)) * ppk
-            y = ay - (la - clat) * 111.2 * ppk
-            (ctx.move_to if i == 0 else ctx.line_to)(x, y)
-        ctx.close_path()
-    ctx.set_source_rgba(*TEAL, 0.9); ctx.fill_preserve()
-    ctx.set_source_rgba(*TEAL, 0.9); ctx.set_line_width(1.5); ctx.stroke()
+    # (Cyprus silhouette removed – Stephanie 22/12: no Cyprus on the map cards)
+    ax, ay = 0, 0
     surf.flush()
     return surf, P, (ax, ay)
 
@@ -224,9 +213,6 @@ def france_card(cfg, L, pin_t=1.0, text_t=1.0, base=None):
     d = ImageDraw.Draw(img)
     header(d, L, 'OÙ SOMMES-NOUS ?', 'Where are we?  ·  Πού είμαστε;')
     d.text((px + 18, py - 4), 'Paris', font=font('Montserrat.ttf', 30, 'Bold'), fill=rgb(NAVY), anchor='lm')
-    d.text((cyp_xy[0], cyp_xy[1] + 72), 'Cyprus, same scale', font=font('Montserrat.ttf', 22, 'SemiBold'),
-           fill=rgb(TEAL), anchor='mm')
-    d.text((cyp_xy[0], cyp_xy[1] + 100), 'Κύπρος', font=font('NotoSans.ttf', 22, 'Medium'), fill=rgb(TEAL), anchor='mm')
     if mystery and pin_t >= 1:
         text_c(d, (tx, ty - 87), '?', font('Montserrat.ttf', 44, 'Black'), rgb(RED))
     # panel
@@ -245,10 +231,7 @@ def france_card(cfg, L, pin_t=1.0, text_t=1.0, base=None):
             if cfg.get('dept_code'): sub = f"{sub} ({cfg['dept_code']})".strip()
             if cfg.get('region'): sub = f"{sub}  ·  {cfg['region']}"
             text_c(d, (W / 2, y + 135), sub, font('Montserrat.ttf', 36, 'SemiBold'), rgb(RED, a))
-            n = dist / CYPRUS_LEN_KM
-            ruler = (f'≈ crossing Cyprus {round(n)} times' if n >= 1.5 else
-                     'about the length of Cyprus' if n >= 0.7 else 'less than Nicosia → Limassol')
-            facts = [f'{round(dist, -1):.0f} km from Paris  ({ruler})'] + cfg.get('facts', [])
+            facts = [f'{round(dist, -1):.0f} km from Paris'] + cfg.get('facts', [])
         if L['H'] < 1500: facts = facts[:3]
         bullets(d, L, y + (215 if L['H'] > 1500 else 205), facts, size=34 if L['H'] > 1500 else 30,
                 gap=58 if L['H'] > 1500 else 48)

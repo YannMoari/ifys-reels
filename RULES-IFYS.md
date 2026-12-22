@@ -199,6 +199,7 @@ toute la stratégie sur une semaine.
 - Les URL ne sont pas cliquables dans une légende de Reel Instagram : ne jamais promettre de lien cliquable.
 
 ## 7. La carte IFYS
+- (22/12) Plus de silhouette de Chypre ni de comparaison « Cyprus » sur les cartes « Où sommes-nous ? » (Carnet, Reels) : seulement la France, Paris et le lieu, avec « … km from Paris ».
 - Ajouter aussi les restaurants, activités et points d'intérêt recommandés ; cohérence géographique entre Reels,
   Carnet et carte.
 - Chaque nouveau lieu reçoit son épingle LE JOUR MÊME, juste après le Reel de 06:00.

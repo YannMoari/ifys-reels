@@ -11,3 +11,4 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
   pas encore publiées du 22/12 (09:00, 14:00, 18:00) – rien d'autre changé. Journal interne data/image-sources.json
   (tools/image_log.py), contrôle bloquant dans qc.py.
 - ⏳ Le Reel 06:00 du 22/12 et les publications antérieures gardent « 📷 Unsplash » (déjà publiés ; non modifiés).
+- ✅ Cartes « Où sommes-nous ? » : silhouette de Chypre et comparaisons « Cyprus » retirées pour les prochains contenus (mapcard.py). Rien de déjà publié ou programmé n'est modifié.
