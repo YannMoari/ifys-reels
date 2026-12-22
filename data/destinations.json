@@ -703,6 +703,58 @@
     "https://noel.strasbourg.eu/en/recettes-de-noel",
     "https://www.nps.gov/museum/exhibits/statue_liberty/exb/Imagining_Liberty/Bartholdi_Designing_Liberty/Bartholdi%20portrait-008.html"
    ]
+  },
+  {
+   "id": "dijon",
+   "dest": "Dijon & Beaune",
+   "dept": "Côte-d'Or (21)",
+   "region": "Bourgogne-Franche-Comté",
+   "series": "departement",
+   "date": "2026-12-23",
+   "published": {
+    "lieux": [],
+    "activites": [],
+    "saveurs": [],
+    "carnet": []
+   },
+   "programmed": {
+    "lieux": [
+     "La chouette de Notre-Dame",
+     "Palais des ducs",
+     "Hôtel-Dieu de Beaune (1443)"
+    ],
+    "activites": [
+     "Parcours de la Chouette",
+     "Tour Philippe le Bon",
+     "Beaune en train",
+     "Cour de l'Hôtel-Dieu"
+    ],
+    "saveurs": [
+     "Moutarde de Dijon (recette 1937)",
+     "Moutarderie Fallot (meule de pierre)",
+     "Bœuf bourguignon"
+    ],
+    "carnet": [
+     "Carnet Dijon & Beaune (16 cartes)"
+    ]
+   },
+   "identified": [
+    {
+     "cat": "activites",
+     "name": "Les Halles de Dijon",
+     "note": "pas de photo libre vérifiée : dans le Carnet seulement"
+    },
+    {
+     "cat": "saveurs",
+     "name": "Mulot & Petitjean (pain d'épices, 1796)",
+     "note": "pas de photo libre vérifiée : texte du Carnet"
+    },
+    {
+     "cat": "lieux",
+     "name": "La chouette (sculpture)",
+     "note": "seule photo trouvée en CC BY-SA : non utilisée"
+    }
+   ]
   }
  ]
 }

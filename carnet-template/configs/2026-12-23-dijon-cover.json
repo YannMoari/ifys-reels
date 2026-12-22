@@ -1,0 +1,19 @@
+{
+ "dest": "Dijon",
+ "sub": "& Beaune",
+ "region": "Côte-d'Or · Bourgogne",
+ "focus_y": 0.5,
+ "word": {
+  "fr": "la chouette",
+  "say": "lah SHWET",
+  "en": "the owl",
+  "gr": "η κουκουβάγια"
+ },
+ "candidates": [
+  "https://images.unsplash.com/photo-1639743820688-1c73a88be366",
+  "https://images.unsplash.com/photo-1760371908150-dfb9b9d7e409",
+  "https://images.unsplash.com/photo-1773678401653-6722e9026d22"
+ ],
+ "photo": "https://images.unsplash.com/photo-1773678401653-6722e9026d22",
+ "chosen": "3 – place de la Libération seen from above: the cover says « Dijon », so it shows Dijon itself (accuracy rule), calm title zone"
+}

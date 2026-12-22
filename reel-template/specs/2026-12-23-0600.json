@@ -1,0 +1,72 @@
+{
+ "mode": "story",
+ "location": "Dijon · Côte-d'Or",
+ "series": "DIJON · CÔTE-D'OR",
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1657654001987-d3ba03c778a3?fm=jpg&q=88&w=2000",
+  "l1": "Ici, on fait",
+  "l2": "un vœu…",
+  "sub": "Here, people make a wish · Εδώ κάνουμε μια ευχή",
+  "dur": 3.6
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-23-dijon.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1773678401653-6722e9026d22?fm=jpg&q=88&w=2000",
+   "place": "Dijon",
+   "text": "Dijon, la ville des ducs de Bourgogne",
+   "sub": "Dijon, city of the Dukes of Burgundy · Η πόλη των δουκών της Βουργουνδίας"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1641063055439-2b3e4dabb438?fm=jpg&q=88&w=2000",
+   "place": "Notre-Dame",
+   "text": "Sur l'église Notre-Dame, une petite chouette de pierre",
+   "sub": "On Notre-Dame church, a little stone owl · Μια μικρή πέτρινη κουκουβάγια"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1657654001987-d3ba03c778a3?fm=jpg&q=88&w=2000",
+   "place": "Rue de la Chouette",
+   "text": "On la caresse de la main gauche…",
+   "sub": "You stroke it with your left hand · Τη χαϊδεύεις με το αριστερό χέρι",
+   "expr": {
+    "fr": "faire un vœu",
+    "say": "fair uhn VUH",
+    "en": "make a wish",
+    "gr": "κάνω μια ευχή"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1653502623673-d6315c65f1f8?fm=jpg&q=88&w=2000",
+   "place": "Palais des ducs",
+   "text": "Leur palais est toujours là, au cœur de la ville",
+   "sub": "Their palace still stands in the heart of the city · Το παλάτι τους στέκει ακόμα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1760371908150-dfb9b9d7e409?fm=jpg&q=88&w=2000",
+   "place": "Beaune",
+   "text": "En 1443, leur chancelier fonde l'Hôtel-Dieu de Beaune",
+   "sub": "In 1443 their chancellor founded the Hôtel-Dieu · Το 1443 ιδρύεται το Hôtel-Dieu"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1685868383881-72610b868dea?fm=jpg&q=88&w=2000",
+   "place": "Hôtel-Dieu",
+   "text": "Un hôpital pour les pauvres, aux toits colorés",
+   "sub": "A hospital for the poor, with coloured roofs · Νοσοκομείο για τους φτωχούς"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1639743820688-1c73a88be366?fm=jpg&q=88&w=2000",
+  "title": "Et toi, quel vœu ?",
+  "sub": "And you, what would you wish for? · Κι εσύ, τι ευχή θα έκανες;",
+  "chip": "Dijon & Beaune",
+  "carnet": "Le Carnet complet · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

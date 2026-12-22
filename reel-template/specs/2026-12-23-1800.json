@@ -1,0 +1,55 @@
+{
+ "mode": "story",
+ "location": "Dijon · Côte-d'Or",
+ "series": "DIJON · CÔTE-D'OR",
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://cdn.pixabay.com/photo/2016/10/27/09/56/spices-1773834_1280.jpg",
+  "l1": "La moutarde de Dijon…",
+  "l2": "pas forcément de Dijon !",
+  "sub": "Dijon mustard… not always from Dijon! · Η μουστάρδα Ντιζόν… όχι πάντα από το Ντιζόν!",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://cdn.pixabay.com/photo/2013/12/20/14/01/mustard-231302_1280.jpg",
+   "place": "Le secret",
+   "text": "Une recette depuis 1937 : la plupart des graines viennent du Canada",
+   "sub": "A recipe since 1937: most seeds come from Canada · Συνταγή από το 1937· σπόροι από τον Καναδά"
+  },
+  {
+   "img": "/home/claude/ifys-reels/reel-template/local/fallot-dijon-crop.jpg",
+   "place": "Edmond Fallot",
+   "text": "La maison Fallot, à Beaune depuis 1840, les broie à la meule",
+   "sub": "Fallot, in Beaune since 1840, grinds them with a stone mill · Αλέθει με μυλόπετρα",
+   "expr": {
+    "fr": "ça pique !",
+    "say": "sah PEEK",
+    "en": "it's hot!",
+    "gr": "τσούζει!"
+   },
+   "zone": "top",
+   "_src": "https://images.unsplash.com/photo-1773678401235-4e164291567b (crop)"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1608354580588-23cac0af2381?fm=jpg&q=88&w=2000",
+   "place": "Les ingrédients",
+   "text": "Bœuf, carottes, oignons, champignons, vin rouge…",
+   "sub": "Beef, carrots, onions, mushrooms, red wine… · Μοσχάρι, καρότα, κρεμμύδια, κόκκινο κρασί…"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1608500218987-0f2b3be34b47?fm=jpg&q=88&w=2000",
+   "place": "Bourgogne",
+   "text": "3 h de cuisson : au restaurant, commande un bœuf bourguignon",
+   "sub": "3 hours of cooking: order beef bourguignon · 3 ώρες μαγείρεμα: παράγγειλε μπουργκινιόν"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1664339030060-191ccb53b5d2?fm=jpg&q=88&w=2000",
+  "title": "Tu goûterais ?",
+  "sub": "Would you taste it? · Θα το δοκίμαζες;",
+  "chip": "Dijon & Beaune",
+  "carnet": "La recette · dans le Carnet",
+  "small": "IFYS · Discover France"
+ }
+}

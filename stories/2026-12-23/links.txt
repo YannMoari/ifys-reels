@@ -1,0 +1,16 @@
+01 (couverture)
+02 https://www.sncf-connect.com/train/trajet/paris/dijon
+03 https://www.rome2rio.com/s/Dijon/Beaune
+04 https://www.jds.fr/dijon/marche/marche-des-halles-31730_L
+05 https://booking-hoteldieu.hospices-de-beaune.com/faq.html
+06 https://en.destinationdijon.com/
+07 https://www.jds.fr/dijon/patrimoine-historique/la-chouette-dijon-14744_L
+08 https://booking.destinationdijon.com
+09 https://beaux-arts.dijon.fr
+10 https://booking-hoteldieu.hospices-de-beaune.com/faq.html
+11 (carte)
+12 https://www.fallot.com
+13 https://www.inao.gouv.fr
+14 https://www.mulotpetitjean.fr
+15 https://www.cordonbleu.edu
+16 https://www.evous.fr/dijon/musees-gratuits.html

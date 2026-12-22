@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-23",
+ "dest": "Dijon",
+ "cover_spec": "carnet-template/configs/2026-12-23-dijon-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1628316492043-567795b66ef5",
+   "license": "Unsplash License",
+   "place": "Venir à Dijon",
+   "title": "Le train",
+   "fr": "« le TGV » /luh tay-zhay-VAY/",
+   "en": "direct TGV from Paris Gare de Lyon to Dijon in about 1 h 35; the city centre is pedestrian",
+   "gr": "απευθείας TGV από το Παρίσι σε περίπου 1 ώρα 35",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "sncf-connect.com",
+   "info_url": "https://www.sncf-connect.com/train/trajet/paris/dijon",
+   "sources": [
+    "https://www.sncf-connect.com/train/trajet/paris/dijon",
+    "https://www.ter.sncf.com/bourgogne-franche-comte/trajet-Paris-Dijon"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1724395369564-df401e149155",
+   "license": "Unsplash License",
+   "place": "Dijon – Beaune",
+   "title": "Se déplacer",
+   "fr": "« la gare » /lah GAR/",
+   "en": "Beaune by regional train in about 20 minutes, or 42 km by car (about 30 min)",
+   "gr": "Beaune με τρένο σε περίπου 20 λεπτά ή 42 χλμ με αυτοκίνητο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "rome2rio.com",
+   "info_url": "https://www.rome2rio.com/s/Dijon/Beaune",
+   "sources": [
+    "https://www.rome2rio.com/s/Dijon/Beaune"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1625853365848-c5736cb28b1b",
+   "license": "Unsplash License",
+   "place": "Jour 1",
+   "title": "Dijon à pied",
+   "fr": "« la balade » /lah ba-LAD/",
+   "en": "morning: the market halls (Tuesday to Saturday mornings) → the Owl Trail → afternoon: Fine Arts Museum (free) → evening: place François-Rude",
+   "gr": "πρωί: η αγορά → η διαδρομή της Κουκουβάγιας → απόγευμα: δωρεάν μουσείο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "jds.fr",
+   "info_url": "https://www.jds.fr/dijon/marche/marche-des-halles-31730_L",
+   "sources": [
+    "https://www.jds.fr/dijon/marche/marche-des-halles-31730_L"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1724882207681-9e7e8c3dd45c",
+   "license": "Unsplash License",
+   "place": "Jour 2",
+   "title": "Beaune",
+   "fr": "« la cave » /lah KAHV/",
+   "en": "morning: the Hôtel-Dieu (opens at 9 am) → afternoon: the Fallot mustard mill → end of the day: a wine-tasting cellar",
+   "gr": "πρωί: Hôtel-Dieu → απόγευμα: η μουσταρδοποιία Fallot → κελάρι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "hospices-de-beaune.com",
+   "info_url": "https://booking-hoteldieu.hospices-de-beaune.com/faq.html",
+   "sources": [
+    "https://booking-hoteldieu.hospices-de-beaune.com/faq.html"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://cdn.pixabay.com/photo/2021/07/11/10/10/street-6403355_1280.jpg",
+   "license": "Pixabay Content License",
+   "place": "Dijon",
+   "title": "Le Parcours de la Chouette",
+   "fr": "« suivre » /SWEEVR/",
+   "en": "22 stops marked by small owl plaques on the ground, about 1 hour, free; the trail booklet is sold at the tourist office",
+   "gr": "22 στάσεις με κουκουβάγιες στο έδαφος, περίπου 1 ώρα, δωρεάν",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "destinationdijon.com",
+   "info_url": "https://en.destinationdijon.com/",
+   "sources": [
+    "https://en.destinationdijon.com/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1641063055439-2b3e4dabb438",
+   "license": "Unsplash License",
+   "place": "Notre-Dame",
+   "title": "Où est la chouette ?",
+   "fr": "« la main gauche » /lah man GOHSH/",
+   "en": "on the side of Notre-Dame, in rue de la Chouette: stroke it with your left hand and make a wish",
+   "gr": "στο πλάι της Notre-Dame, στην rue de la Chouette: με το αριστερό χέρι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "jds.fr",
+   "info_url": "https://www.jds.fr/dijon/patrimoine-historique/la-chouette-dijon-14744_L",
+   "sources": [
+    "https://www.jds.fr/dijon/patrimoine-historique/la-chouette-dijon-14744_L",
+    "https://lebonbon.fr/dijon/societe/chouette-dijon-vraie-histoire"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1773678401653-6722e9026d22",
+   "license": "Unsplash License",
+   "place": "Palais des ducs",
+   "title": "La tour Philippe le Bon",
+   "fr": "« les marches » /lay MARSH/",
+   "en": "46 m and 316 steps for the best view of Dijon; guided visit only, booking required at the tourist office",
+   "gr": "46 μ. και 316 σκαλιά· μόνο με ξενάγηση και κράτηση",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "destinationdijon.com",
+   "info_url": "https://booking.destinationdijon.com",
+   "sources": [
+    "https://decibelles-data.media.tourinsoft.eu/upload/Activites---Visites-FR.pdf"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1653502623673-d6315c65f1f8",
+   "license": "Unsplash License",
+   "place": "Palais des ducs",
+   "title": "Le musée des Beaux-Arts",
+   "fr": "« c'est gratuit » /say gra-TWEE/",
+   "en": "free permanent collections in the dukes' palace, with the dukes' tombs; open every day except Tuesday",
+   "gr": "δωρεάν μουσείο στο παλάτι των δουκών· κλειστό την Τρίτη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "beaux-arts.dijon.fr",
+   "info_url": "https://beaux-arts.dijon.fr",
+   "sources": [
+    "https://www.evous.fr/dijon/musees-gratuits.html",
+    "https://www.routard.com/fr/guide/france/bourgogne/cote-d-or/dijon/palais-des-ducs-de-bourgogne"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1760371906066-c4f05c45eb64",
+   "license": "Unsplash License",
+   "place": "Beaune",
+   "title": "L'Hôtel-Dieu",
+   "fr": "« les toits » /lay TWAH/",
+   "en": "until 31 Dec: 9 am–12.30 pm and 2–6.30 pm (25 Dec: afternoon only); last entry 1 hour before closing",
+   "gr": "έως 31/12: 9:00–12:30 και 14:00–18:30· τελευταία είσοδος 1 ώρα πριν",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "hospices-de-beaune.com",
+   "info_url": "https://booking-hoteldieu.hospices-de-beaune.com/faq.html",
+   "sources": [
+    "https://booking-hoteldieu.hospices-de-beaune.com/faq.html"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-23-dijon-feed.png",
+   "map_config": "configs/2026-12-23-dijon.json"
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1773678401235-4e164291567b",
+   "license": "Unsplash License",
+   "place": "Beaune",
+   "title": "La moutarderie Fallot",
+   "fr": "« la meule » /lah MUHL/",
+   "en": "a family mill since 1840 that still grinds the seeds with a millstone; tour 10 € (8 € for ages 10–17), booking advised",
+   "gr": "οικογενειακή μουσταρδοποιία από το 1840· ξενάγηση 10 €",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "fallot.com",
+   "info_url": "https://www.fallot.com",
+   "sources": [
+    "https://www.burgundy-tourism.com"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://cdn.pixabay.com/photo/2013/12/20/14/01/mustard-231302_1280.jpg",
+   "license": "Pixabay Content License",
+   "place": "Le saviez-vous ?",
+   "title": "Moutarde de Dijon ou de Bourgogne ?",
+   "fr": "« la graine » /lah GREN/",
+   "en": "« Dijon mustard » is a recipe (1937 ruling); « moutarde de Bourgogne » (IGP 2009) uses Burgundy seeds and white Burgundy wine",
+   "gr": "η « Dijon » είναι συνταγή· η « de Bourgogne » (ΠΓΕ 2009) έχει σπόρους και κρασί Βουργουνδίας",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "inao.gouv.fr",
+   "info_url": "https://www.inao.gouv.fr",
+   "sources": [
+    "https://www.inao.gouv.fr"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1664339030060-191ccb53b5d2",
+   "license": "Unsplash License",
+   "place": "Quoi commander",
+   "title": "À table !",
+   "fr": "« Je vais prendre… » /zhuh vay PRAHNDR/",
+   "en": "beef bourguignon · Dijon gingerbread and nonnettes (Mulot & Petitjean, since 1796) · a jar of mustard to take home",
+   "gr": "μοσχάρι μπουργκινιόν · μελόψωμο Ντιζόν · μουστάρδα για το σπίτι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "mulotpetitjean.fr",
+   "info_url": "https://www.mulotpetitjean.fr",
+   "sources": [
+    "https://www.francevelotourisme.com/loisirs/musees-et-sites-touristiques/la-fabrique-de-pain-d-epices-mulot-petitjean"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1608354580588-23cac0af2381",
+   "license": "Unsplash License",
+   "place": "La recette",
+   "title": "Le bœuf bourguignon",
+   "fr": "« mijoter » /mee-zho-TAY/",
+   "en": "beef in chunks, red Burgundy wine, bacon lardons, mushrooms, small onions, carrots: brown, add the wine, simmer about 3 hours",
+   "gr": "μοσχάρι, κόκκινο κρασί, μπέικον, μανιτάρια, κρεμμυδάκια: σιγοβράζει περίπου 3 ώρες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "cordonbleu.edu",
+   "info_url": "https://www.cordonbleu.edu",
+   "sources": [
+    "https://www.cordonbleu.edu"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1639743820688-1c73a88be366",
+   "license": "Unsplash License",
+   "place": "Le conseil IFYS",
+   "title": "En hiver",
+   "fr": "« il fait froid » /eel fay FRWAH/",
+   "en": "in winter, book the tower and the Fallot tour ahead; on Tuesday the Dijon museums are closed — plan Beaune that day",
+   "gr": "τον χειμώνα κάνε κράτηση· την Τρίτη τα μουσεία του Ντιζόν είναι κλειστά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "evous.fr",
+   "info_url": "https://www.evous.fr/dijon/musees-gratuits.html",
+   "sources": [
+    "https://www.evous.fr/dijon/musees-gratuits.html"
+   ]
+  }
+ ]
+}

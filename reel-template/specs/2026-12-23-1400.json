@@ -1,0 +1,65 @@
+{
+ "mode": "story",
+ "location": "Dijon · Côte-d'Or",
+ "series": "DIJON · CÔTE-D'OR",
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1628316492043-567795b66ef5?fm=jpg&q=88&w=2000",
+  "l1": "Dijon,",
+  "l2": "ça se visite à pied",
+  "sub": "Dijon is a city to explore on foot · Το Dijon το γυρίζεις με τα πόδια",
+  "dur": 3.4
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1650612549964-ad9eb6e343b0?fm=jpg&q=88&w=2000",
+   "place": "Dijon",
+   "text": "Le Parcours de la Chouette : 22 étapes, environ 1 h",
+   "sub": "The Owl Trail: 22 stops, about 1 hour · 22 στάσεις, περίπου 1 ώρα",
+   "expr": {
+    "fr": "on y va à pied",
+    "say": "ohn ee VAH ah PYAY",
+    "en": "let's walk there",
+    "gr": "πάμε με τα πόδια"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1773678401222-03183e97b001?fm=jpg&q=88&w=2000",
+   "place": "Place François-Rude",
+   "text": "Il est gratuit : suis les chouettes au sol",
+   "sub": "It's free: follow the owls on the ground · Δωρεάν: ακολούθα τις κουκουβάγιες"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1625853365848-c5736cb28b1b?fm=jpg&q=88&w=2000",
+   "place": "Centre-ville",
+   "text": "Vieilles rues, maisons à colombages, manège",
+   "sub": "Old streets, half-timbered houses, a carousel · Παλιά σοκάκια και καρουζέλ"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1773678401653-6722e9026d22?fm=jpg&q=88&w=2000",
+   "place": "Tour Philippe le Bon",
+   "text": "Pour la vue : 316 marches, en visite guidée",
+   "sub": "For the view: 316 steps, guided visit · 316 σκαλιά, με ξενάγηση"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1724395369564-df401e149155?fm=jpg&q=88&w=2000",
+   "place": "Beaune",
+   "text": "L'après-midi, Beaune à une vingtaine de minutes en train",
+   "sub": "In the afternoon, Beaune is about 20 min by train · Η Beaune, περίπου 20 λεπτά με τρένο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1760371906590-7ae33c3b41ac?fm=jpg&q=88&w=2000",
+   "place": "Hôtel-Dieu",
+   "text": "On entre dans la cour de l'Hôtel-Dieu",
+   "sub": "Step into the Hôtel-Dieu courtyard · Μπαίνουμε στην αυλή του Hôtel-Dieu"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1639743820688-1c73a88be366?fm=jpg&q=88&w=2000",
+  "title": "Ta journée commence où ?",
+  "sub": "Where does your day start? · Από πού ξεκινά η μέρα σου;",
+  "chip": "Dijon & Beaune",
+  "carnet": "Horaires et prix · dans le Carnet",
+  "small": "IFYS · Discover France"
+ }
+}

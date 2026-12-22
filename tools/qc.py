@@ -100,7 +100,7 @@ def check_captions(date):
 
 def check_urls(commit, date, carnet_dir):
     import urllib.request
-    paths = [f'{date}-{s}.mp4' for s in ('0600', '1400', '1800')] + [f'covers/{date}-{s}.jpg' for s in ('0600', '1400', '1800')]
+    paths = [f'{date}-{s}.mp4' for s in ('0600', '1400', '1800', '2100-promo')] + [f'covers/{date}-{s}.jpg' for s in ('0600', '1400', '1800', '2100')]
     if carnet_dir: paths += [f'stories/{date}/{os.path.basename(f)}' for f in glob.glob(os.path.join(carnet_dir, 'carousel-0900-*.jpg'))] + [f'stories/{date}/cover-2000.jpg']
     for p in paths:
         u = f'https://raw.githubusercontent.com/YannMoari/ifys-reels/{commit}/{p}'
