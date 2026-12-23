@@ -451,6 +451,26 @@
    "platform": "facebook",
    "id": "1660527655063807",
    "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21:00",
+   "dest": "dijon",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18125878303964941",
+   "url": "https://www.instagram.com/reel/DhTRt2FxNkw/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "21:00",
+   "dest": "dijon",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122109798969579472",
+   "url": "https://www.facebook.com/reel/1993419125013789",
+   "status": "published"
   }
  ]
 }
