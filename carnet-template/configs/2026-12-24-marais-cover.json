@@ -1,0 +1,19 @@
+{
+ "dest": "Le Marais",
+ "sub": "& place des Vosges",
+ "region": "Paris 4e · Quartier de France",
+ "focus_y": 0.5,
+ "word": {
+  "fr": "le quartier",
+  "say": "luh kar-TYAY",
+  "en": "the neighbourhood",
+  "gr": "η γειτονιά"
+ },
+ "candidates": [
+  "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf",
+  "https://images.unsplash.com/photo-1622194318618-92c4a0aa9640",
+  "https://images.unsplash.com/photo-1724101962514-6a9e3bbf77e2"
+ ],
+ "photo": "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf",
+ "chosen": "1 – the whole square with fountain and pavilions: instantly recognisable, best score"
+}

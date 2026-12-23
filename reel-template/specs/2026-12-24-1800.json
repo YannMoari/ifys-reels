@@ -1,0 +1,53 @@
+{
+ "mode": "story",
+ "location": "Le Marais · Paris 4e",
+ "series": "QUARTIER DE FRANCE · ÉP. 2",
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1741980597454-54f338cea614?fm=jpg&q=88&w=2000",
+  "l1": "Dans le Marais,",
+  "l2": "ça sent le falafel",
+  "sub": "In the Marais, it smells of falafel · Στο Marais μυρίζει φαλάφελ",
+  "dur": 3.6
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1592823549535-53c18393f1c9?fm=jpg&q=88&w=2000",
+   "place": "Le Pletzl",
+   "text": "Boulangeries, épiceries et restaurants casher",
+   "sub": "Bakeries, grocers and kosher restaurants · Φούρνοι και κοσέρ εστιατόρια"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1788795567489-22430aa94402?fm=jpg&q=88&w=2000",
+   "place": "La recette",
+   "text": "Le falafel : des boulettes de pois chiches, dans une pita",
+   "sub": "Falafel: chickpea balls in a pita · Κεφτεδάκια από ρεβίθια σε πίτα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1672772994067-70ca0ef9f6b8?fm=jpg&q=88&w=2000",
+   "place": "24 décembre",
+   "text": "Et ce soir, c'est le réveillon de Noël",
+   "sub": "And tonight is Christmas Eve dinner · Απόψε είναι το ρεβεγιόν",
+   "expr": {
+    "fr": "le réveillon",
+    "say": "luh ray-vay-YOHN",
+    "en": "Christmas Eve dinner",
+    "gr": "το ρεβεγιόν"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1672772992738-91448e15890e?fm=jpg&q=88&w=2000",
+   "place": "Le dessert",
+   "text": "Au dessert, une bûche… avec ses champignons en meringue",
+   "sub": "For dessert, a Yule log with meringue mushrooms · Κορμός με μανιτάρια από μαρέγκα"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1678712562686-5be534812ab6?fm=jpg&q=88&w=2000",
+  "title": "Et toi, ce soir ?",
+  "sub": "And you, what's for dinner tonight? · Κι εσύ, τι τρως απόψε;",
+  "chip": "Paris · Le Marais",
+  "carnet": "Le Carnet du Marais · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Le Marais · Paris 4e",
+ "series": "QUARTIER DE FRANCE · ÉP. 2",
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1644316999990-04c86026accb?fm=jpg&q=88&w=2000",
+  "l1": "Il y a 400 ans,",
+  "l2": "Paris inventait la place parfaite",
+  "sub": "400 years ago, Paris invented the perfect square · Πριν από 400 χρόνια, η τέλεια πλατεία",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-24-paris-4e.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf?fm=jpg&q=88&w=2000",
+   "place": "Le Marais",
+   "text": "La place des Vosges, au cœur du Marais",
+   "sub": "Place des Vosges, in the heart of the Marais · Στην καρδιά του Marais"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1730652316009-f32c4110929d?fm=jpg&q=88&w=2000",
+   "place": "Place des Vosges",
+   "text": "Inaugurée en 1612 sous le nom de place Royale",
+   "sub": "Opened in 1612 as the Royal Square · Εγκαινιάστηκε το 1612 ως Βασιλική Πλατεία"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1724101962554-c4d33460a11e?fm=jpg&q=88&w=2000",
+   "place": "Les pavillons",
+   "text": "36 pavillons de brique rouge et d'ardoise",
+   "sub": "36 houses of red brick and slate · 36 σπίτια από κόκκινο τούβλο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1716125561153-cfea3837dcd2?fm=jpg&q=88&w=2000",
+   "place": "Les arcades",
+   "text": "Tout autour, des arcades pour flâner à l'abri",
+   "sub": "All around, arcades to stroll under · Γύρω-γύρω, στοές για βόλτα",
+   "expr": {
+    "fr": "flâner",
+    "say": "flah-NAY",
+    "en": "to stroll, to wander",
+    "gr": "κάνω βόλτα χωρίς βιασύνη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1724101962514-6a9e3bbf77e2?fm=jpg&q=88&w=2000",
+   "place": "1800",
+   "text": "En 1800, elle prend le nom du premier département à payer ses impôts",
+   "sub": "In 1800 it took the name of the first département to pay its taxes · Πήρε το όνομα των Vosges"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1656228458637-d8a9a86e87e7?fm=jpg&q=88&w=2000",
+   "place": "N° 6",
+   "text": "Victor Hugo y a vécu 16 ans, de 1832 à 1848",
+   "sub": "Victor Hugo lived here for 16 years · Ο Βίκτωρ Ουγκώ έζησε εδώ 16 χρόνια",
+   "expr": {
+    "fr": "chez lui",
+    "say": "shay LWEE",
+    "en": "at his home",
+    "gr": "στο σπίτι του"
+   }
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1622194318618-92c4a0aa9640?fm=jpg&q=88&w=2000",
+  "title": "Tu t'assiérais où ?",
+  "sub": "Where would you sit? · Πού θα καθόσουν;",
+  "chip": "Paris · Le Marais",
+  "carnet": "Le Carnet du Marais · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

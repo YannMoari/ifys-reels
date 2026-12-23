@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-24",
+ "dest": "Le Marais",
+ "cover_spec": "carnet-template/configs/2026-12-24-marais-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1622194318618-92c4a0aa9640",
+   "license": "Unsplash License",
+   "place": "Venir",
+   "title": "Le métro",
+   "fr": "« la station » /lah sta-SYOHN/",
+   "en": "metro Saint-Paul (line 1), Bastille (lines 1, 5, 8) or Chemin Vert; bus 29 stops at the square",
+   "gr": "μετρό Saint-Paul (γραμμή 1) ή Bastille (1, 5, 8)· λεωφορείο 29",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lasourisglobe-trotteuse.fr",
+   "info_url": "https://www.lasourisglobe-trotteuse.fr/balade-insolite-place-des-vosges-paris-itineraire-photos/",
+   "sources": [
+    "https://www.lasourisglobe-trotteuse.fr/balade-insolite-place-des-vosges-paris-itineraire-photos/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1724101962514-6a9e3bbf77e2",
+   "license": "Unsplash License",
+   "place": "24 & 25 décembre",
+   "title": "Noël à Paris",
+   "fr": "« fermé » /fer-MAY/",
+   "en": "Carnavalet's rooms close at 5 pm on 24 Dec; Carnavalet and Victor Hugo's House are closed on 25 Dec and on Mondays",
+   "gr": "24/12: το Carnavalet κλείνει στις 17:00· 25/12 και Δευτέρες κλειστά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "carnavalet.paris.fr",
+   "info_url": "https://www.carnavalet.paris.fr/en/visit/pratical-information",
+   "sources": [
+    "https://www.carnavalet.paris.fr/en/visit/pratical-information",
+    "https://www.visitparisregion.com/fr/maison-de-victor-hugo"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1588694450397-f0e42f4a2ea4",
+   "license": "Unsplash License",
+   "place": "Une journée",
+   "title": "Le Marais à pied",
+   "fr": "« à pied » /ah PYAY/",
+   "en": "morning: place des Vosges and Victor Hugo's House → lunch: rue des Rosiers → afternoon: Musée Carnavalet (free) → Enfants Rouges market, the oldest covered market in Paris (closed Monday)",
+   "gr": "πρωί: place des Vosges → μεσημέρι: rue des Rosiers → απόγευμα: Carnavalet → αγορά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "parisjetaime.com",
+   "info_url": "https://parisjetaime.com",
+   "sources": [
+    "https://parisjetaime.com"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf",
+   "license": "Unsplash License",
+   "place": "Place des Vosges",
+   "title": "La place Royale",
+   "fr": "« la place » /lah PLAS/",
+   "en": "opened in 1612 as the Royal Square, the oldest planned square in Paris: 36 houses around a garden",
+   "gr": "εγκαινιάστηκε το 1612· η παλαιότερη σχεδιασμένη πλατεία του Παρισιού",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Place_des_Vosges",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Place_des_Vosges",
+    "https://www.lonelyplanet.fr/poi/place-des-vosges"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1656228458637-d8a9a86e87e7",
+   "license": "Unsplash License",
+   "place": "Le saviez-vous ?",
+   "title": "Pourquoi « Vosges » ?",
+   "fr": "« les impôts » /lay-zan-POH/",
+   "en": "in 1800 it took the name of the first département to pay its taxes: the Vosges",
+   "gr": "το 1800 πήρε το όνομα του πρώτου νομού που πλήρωσε τους φόρους του",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "timeout.fr",
+   "info_url": "https://www.timeout.fr/paris/place-des-vosges-sites-monuments-historiques",
+   "sources": [
+    "https://www.timeout.fr/paris/place-des-vosges-sites-monuments-historiques"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1716125561153-cfea3837dcd2",
+   "license": "Unsplash License",
+   "place": "Place des Vosges",
+   "title": "Les arcades",
+   "fr": "« flâner » /flah-NAY/",
+   "en": "ground-floor arcades run all around the square: the perfect walk on a rainy day",
+   "gr": "στοές γύρω-γύρω από την πλατεία: ιδανικές για βόλτα όταν βρέχει",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "lonelyplanet.com",
+   "info_url": "https://www.lonelyplanet.com/points-of-interest/place-des-vosges/372341",
+   "sources": [
+    "https://www.lonelyplanet.com/points-of-interest/place-des-vosges/372341"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1730652316009-f32c4110929d",
+   "license": "Unsplash License",
+   "place": "N° 6",
+   "title": "La Maison de Victor Hugo",
+   "fr": "« l'écrivain » /lay-kree-VAN/",
+   "en": "his flat from 1832 to 1848, where he wrote Ruy Blas; Tue–Sun 10 am–6 pm (last entry 5.30 pm); check the price, an exhibition may be paid",
+   "gr": "το διαμέρισμά του 1832–1848· Τρίτη–Κυριακή 10:00–18:00",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "maisonsvictorhugo.paris.fr",
+   "info_url": "https://maisonsvictorhugo.paris.fr/en/paris",
+   "sources": [
+    "https://maisonsvictorhugo.paris.fr/en/paris",
+    "https://www.visitparisregion.com/fr/maison-de-victor-hugo"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1611333388444-044f48767eec",
+   "license": "Unsplash License",
+   "place": "Rue des Rosiers",
+   "title": "Le Pletzl",
+   "fr": "« la petite place » /lah puh-TEET PLAS/",
+   "en": "the heart of the old Jewish quarter, called the Pletzl, \"little place\" in Yiddish; the street is first mentioned around 1230",
+   "gr": "η καρδιά της παλιάς εβραϊκής συνοικίας, το Pletzl",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Rue_des_Rosiers",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rue_des_Rosiers",
+    "https://frenchmoments.eu/rue-des-rosiers/"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-24-paris-4e-feed.png",
+   "map_config": "configs/2026-12-24-paris-4e.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1678712562686-5be534812ab6",
+   "license": "Unsplash License",
+   "place": "Rue de Rivoli",
+   "title": "Les lumières de Noël",
+   "fr": "« les vitrines » /lay vee-TREEN/",
+   "en": "at night the BHV Marais department store lights up for Christmas",
+   "gr": "το βράδυ το πολυκατάστημα BHV Marais φωτίζεται για τα Χριστούγεννα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "parisjetaime.com",
+   "info_url": "https://parisjetaime.com",
+   "sources": [
+    "https://parisjetaime.com"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1768812910769-d037b90aee77",
+   "license": "Unsplash License",
+   "place": "À goûter",
+   "title": "Le falafel",
+   "fr": "« les pois chiches » /lay pwah SHEESH/",
+   "en": "chickpea balls, fried and served in a pita with salad; falafel shops line the far end of rue des Rosiers",
+   "gr": "κεφτεδάκια από ρεβίθια σε πίτα· πολλά μαγαζιά στη rue des Rosiers",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "parismarais.com",
+   "info_url": "https://www.parismarais.com/en/discover-the-marais/the-marais-neighborhoods/rue-des-rosiers.html",
+   "sources": [
+    "https://www.parismarais.com/en/discover-the-marais/the-marais-neighborhoods/rue-des-rosiers.html",
+    "https://parisjetaime.com/restaurant-paris/70999/L'As-du-Fallafel"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1617358586245-e5b5f07c13eb",
+   "license": "Unsplash License",
+   "place": "Le Pletzl",
+   "title": "Les boulangeries",
+   "fr": "« la boulangerie » /lah boo-lahn-zhuh-REE/",
+   "en": "Jewish bakeries such as Finkelsztajn (rue des Rosiers) and Florence Kahn (rue des Écouffes) still sell challah bread",
+   "gr": "εβραϊκοί φούρνοι με ψωμί χαλά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "parismarais.com",
+   "info_url": "https://www.parismarais.com/en/discover-the-marais/the-marais-neighborhoods/rue-des-rosiers.html",
+   "sources": [
+    "https://www.parismarais.com/en/discover-the-marais/the-marais-neighborhoods/rue-des-rosiers.html"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1592823549535-53c18393f1c9",
+   "license": "Unsplash License",
+   "place": "Le Pletzl",
+   "title": "Ouvert le dimanche",
+   "fr": "« le dimanche » /luh dee-MAHNSH/",
+   "en": "Saturday is the Jewish Sabbath, so the area's shops have an exception to open on Sunday; plan your Pletzl walk for Sunday",
+   "gr": "το Σάββατο είναι Σαμπάτ· γι' αυτό τα μαγαζιά ανοίγουν την Κυριακή",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Rue_des_Rosiers",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rue_des_Rosiers"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1672772992738-91448e15890e",
+   "license": "Unsplash License",
+   "place": "24 décembre",
+   "title": "Le réveillon",
+   "fr": "« le réveillon » /luh ray-vay-YOHN/",
+   "en": "the big Christmas Eve dinner; for dessert, the bûche de Noël, a rolled log-shaped cake",
+   "gr": "το μεγάλο δείπνο της παραμονής· για επιδόρπιο, ο κορμός",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl",
+   "sources": [
+    "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1644316999990-04c86026accb",
+   "license": "Unsplash License",
+   "place": "Le conseil IFYS",
+   "title": "En hiver",
+   "fr": "« il fait froid » /eel fay FRWAH/",
+   "en": "walk the Marais on foot; on a cold day, warm up in the free museums — Carnavalet and Victor Hugo's House — except Mondays",
+   "gr": "περπάτα· αν κάνει κρύο, ζεστάσου στα δωρεάν μουσεία (όχι Δευτέρα)",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "paris.fr",
+   "info_url": "https://www.paris.fr/lieux/musee-carnavalet-histoire-de-paris-1518",
+   "sources": [
+    "https://www.paris.fr/lieux/musee-carnavalet-histoire-de-paris-1518"
+   ]
+  }
+ ]
+}

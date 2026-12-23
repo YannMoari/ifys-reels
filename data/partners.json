@@ -90,6 +90,46 @@
    "ifys_value": "Cité, Noël, canal du Midi",
    "status": "identifié",
    "contacted": false
+  },
+  {
+   "name": "Paris je t'aime – Office du tourisme de Paris",
+   "type": "office de tourisme",
+   "official_site": "https://parisjetaime.com",
+   "destination": "marais",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Série « Quartier de France » + Carnets pratiques Paris",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Maison de Victor Hugo (Paris Musées)",
+   "type": "site culturel",
+   "official_site": "https://maisonsvictorhugo.paris.fr",
+   "destination": "marais",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel patrimoine/littérature + Carnet",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Musée Carnavalet – Histoire de Paris",
+   "type": "site culturel",
+   "official_site": "https://www.carnavalet.paris.fr",
+   "destination": "marais",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reels histoire de Paris quartier par quartier",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Marché couvert des Enfants Rouges",
+   "type": "marché / producteurs",
+   "official_site": "https://parisjetaime.com/shopping/marche-couvert-les-enfants-rouges-p2274",
+   "destination": "marais",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel SAVEURS (photos à faire sur place)",
+   "status": "identifié",
+   "contacted": false
   }
  ]
 }

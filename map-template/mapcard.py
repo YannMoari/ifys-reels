@@ -373,9 +373,11 @@ def paris_card(cfg, L, pin_t=1.0, text_t=1.0, base=None):
         if cfg.get('subtitle'):
             text_c(d, (W / 2, y + 174), cfg['subtitle'], font('Playfair.ttf', 46, 'Bold'), rgb(NAVY, a))
         clo, cla = centroid(arr_polys(arrs, n0))
-        nd = km((cla, clo), (48.8530, 2.3499))
+        if cfg.get('center'): cla, clo = cfg['center']          # the featured place, not the arrondissement centroid
+        nd = km((cla, clo), (48.8530, 2.3499)) * 1.3            # straight line → street distance (≈ +30 %)
         facts = list(cfg.get('facts', []))
-        if nd > 0.4: facts.append(f'{max(5, round(nd / 5 * 60 / 5) * 5)} min walk to Notre-Dame')
+        if nd > 0.4 and cfg.get('walk_fact', True):
+            facts.append(f'about {max(5, round(nd / 5 * 60 / 5) * 5)} min walk to Notre-Dame')
         big = L['H'] > 1500
         if not big: facts = facts[:2]
         bullets(d, L, y + (255 if big else 235), facts, size=32 if big else 30, gap=54 if big else 46)

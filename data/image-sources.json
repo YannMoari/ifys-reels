@@ -741,6 +741,206 @@
    "used_in": [
     "carnet-template/configs/2026-12-23-dijon.json"
    ]
+  },
+  "https://images.unsplash.com/photo-1644316999990-04c86026accb": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1644316999990-04c86026accb?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1745050452874-bb0a767f4bdf?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "carnet-template/configs/2026-12-24-marais.json",
+    "carnet-template/configs/2026-12-24-marais-cover.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1730652316009-f32c4110929d": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1730652316009-f32c4110929d?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1724101962554-c4d33460a11e": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1724101962554-c4d33460a11e?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1716125561153-cfea3837dcd2": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1716125561153-cfea3837dcd2?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1724101962514-6a9e3bbf77e2": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1724101962514-6a9e3bbf77e2?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "carnet-template/configs/2026-12-24-marais.json",
+    "carnet-template/configs/2026-12-24-marais-cover.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1656228458637-d8a9a86e87e7": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1656228458637-d8a9a86e87e7?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1622194318618-92c4a0aa9640": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1622194318618-92c4a0aa9640?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-0600.json",
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json",
+    "carnet-template/configs/2026-12-24-marais-cover.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1741980597454-54f338cea614": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1741980597454-54f338cea614?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1592823549535-53c18393f1c9": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1592823549535-53c18393f1c9?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1788795567489-22430aa94402": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1788795567489-22430aa94402?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1672772994067-70ca0ef9f6b8": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1672772994067-70ca0ef9f6b8?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1672772992738-91448e15890e": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1672772992738-91448e15890e?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1678712562686-5be534812ab6": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1678712562686-5be534812ab6?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1800.json",
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1716125561210-bb3a1ec5e79f": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1716125561210-bb3a1ec5e79f?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1400.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1588694450397-f0e42f4a2ea4": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1588694450397-f0e42f4a2ea4?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1611333388444-044f48767eec": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1611333388444-044f48767eec?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1617358586245-e5b5f07c13eb": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1617358586245-e5b5f07c13eb?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1549737371-de8c9c554a25": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1549737371-de8c9c554a25?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-24-1400.json",
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1768812910769-d037b90aee77": {
+   "date": "2026-12-24",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1768812910769-d037b90aee77",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-24-marais.json"
+   ]
   }
  }
 }

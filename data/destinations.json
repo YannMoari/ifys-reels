@@ -773,6 +773,59 @@
      "note": "seule photo trouvée en CC BY-SA : non utilisée"
     }
    ]
+  },
+  {
+   "id": "marais",
+   "dest": "Le Marais & place des Vosges",
+   "dept": "Paris 4e (75)",
+   "region": "Île-de-France",
+   "series": "paris",
+   "episode": 2,
+   "date": "2026-12-24",
+   "published": {
+    "lieux": [],
+    "activites": [],
+    "saveurs": [],
+    "carnet": []
+   },
+   "programmed": {
+    "lieux": [
+     "Place des Vosges (1612)",
+     "Les arcades",
+     "Maison de Victor Hugo"
+    ],
+    "activites": [
+     "Arcades de la place des Vosges",
+     "Maison de Victor Hugo",
+     "Rue des Rosiers / le Pletzl",
+     "Lumières de Noël du BHV Marais"
+    ],
+    "saveurs": [
+     "Falafel de la rue des Rosiers",
+     "Le réveillon",
+     "La bûche de Noël"
+    ],
+    "carnet": [
+     "Carnet Le Marais (16 cartes)"
+    ]
+   },
+   "identified": [
+    {
+     "cat": "saveurs",
+     "name": "Marché des Enfants Rouges",
+     "note": "aucune photo libre vérifiée : texte du Carnet seulement"
+    },
+    {
+     "cat": "activites",
+     "name": "Musée Carnavalet",
+     "note": "aucune photo libre vérifiée : texte du Carnet seulement"
+    },
+    {
+     "cat": "lieux",
+     "name": "Hôtel de Sully",
+     "note": "aucune photo libre trouvée"
+    }
+   ]
   }
  ]
 }
