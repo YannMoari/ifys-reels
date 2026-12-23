@@ -722,7 +722,12 @@
    "series": "departement",
    "date": "2026-12-23",
    "published": {
-    "lieux": [],
+    "lieux": [
+     {
+      "name": "La chouette de Notre-Dame / Palais des ducs / Hôtel-Dieu de Beaune (1443)",
+      "proof": "https://www.instagram.com/reel/DhRuJ4OhBhH/"
+     }
+    ],
     "activites": [],
     "saveurs": [],
     "carnet": []

@@ -353,6 +353,26 @@
    "id": "1536695892840860_122109397287579472",
    "url": "https://www.facebook.com/reel/1755695919517297",
    "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "06:00",
+   "dest": "dijon",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "17949622221089661",
+   "url": "https://www.instagram.com/reel/DhRuJ4OhBhH/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "06:00",
+   "dest": "dijon",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122109548565579472",
+   "url": "https://www.facebook.com/reel/1857018802213475",
+   "status": "published"
   }
  ]
 }
