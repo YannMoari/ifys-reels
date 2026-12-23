@@ -413,6 +413,26 @@
    "id": "1536695892840860_122109670245579472",
    "url": "https://www.facebook.com/reel/1487912650126590",
    "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "18:00",
+   "dest": "dijon",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18022790885961388",
+   "url": "https://www.instagram.com/reel/DhTAjYesNKd/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "18:00",
+   "dest": "dijon",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122109745887579472",
+   "url": "https://www.facebook.com/reel/2569265000270687",
+   "status": "published"
   }
  ]
 }
