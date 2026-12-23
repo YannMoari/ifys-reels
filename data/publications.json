@@ -433,6 +433,24 @@
    "id": "1536695892840860_122109745887579472",
    "url": "https://www.facebook.com/reel/2569265000270687",
    "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "20:00",
+   "dest": "dijon",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18136164040705323",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-23",
+   "slot": "20:00",
+   "dest": "dijon",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "1660527655063807",
+   "status": "published"
   }
  ]
 }
