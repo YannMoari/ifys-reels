@@ -730,7 +730,12 @@
     ],
     "activites": [],
     "saveurs": [],
-    "carnet": []
+    "carnet": [
+     {
+      "name": "Carnet Dijon & Beaune (16 cartes)",
+      "proof": "https://www.instagram.com/p/DhSC46cm7Yz/"
+     }
+    ]
    },
    "programmed": {
     "lieux": [
@@ -749,9 +754,7 @@
      "Moutarderie Fallot (meule de pierre)",
      "Bœuf bourguignon"
     ],
-    "carnet": [
-     "Carnet Dijon & Beaune (16 cartes)"
-    ]
+    "carnet": []
    },
    "identified": [
     {
