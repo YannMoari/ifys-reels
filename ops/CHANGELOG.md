@@ -2,6 +2,9 @@
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
 ## 24/12/2026
+- ✅ Horaire définitif approuvé : 06:00 · 09:00 · 14:00 · 18:00 · 20:00 Story · **20:30 promo** (au lieu de 21:00, dimanche 21:15) · **21:00 musique**
+  (lun/mer/sam), toujours en dernier. Documents, qc.py et tâches mis à jour ; publications passées inchangées.
+- ⏳ Dimanche : nouvelle heure du « Carnet de la semaine » à confirmer par Stephanie (20:30 est pris par la promo).
 - ✅ Couvertures v2 (approuvées par Stephanie le 24/12, fusionnées dans `main`) : moteur commun `cover-template/tile.py`, épisodes,
   Grand Carnet et Story de couverture, quatre séries, Rendez-vous musical. Contrôles ajoutés à `tools/qc.py` ; règles et README mis à jour.
   S'applique aux futures couvertures, à partir de L’INSOLITE du 25/12 (ocre). Les couvertures publiées ou programmées restent telles quelles.

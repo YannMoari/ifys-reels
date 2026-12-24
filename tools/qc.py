@@ -98,9 +98,11 @@ def check_captions(date):
             if w in low: E(f'Légende {head}: mot interdit « {w} »')
         if '?' not in lines[-1] and not any('?' in l for l in lines[-6:]): W(f'Légende {head}: pas de question finale')
 
+PROMO = lambda date: '2030' if date >= '2026-12-25' else '2100'   # promo moved to 20:30 on 24/12 (older files keep their names)
+
 def check_urls(commit, date, carnet_dir):
     import urllib.request
-    paths = [f'{date}-{s}.mp4' for s in ('0600', '1400', '1800', '2100-promo')] + [f'covers/{date}-{s}.jpg' for s in ('0600', '1400', '1800', '2100')]
+    paths = [f'{date}-{s}.mp4' for s in ('0600', '1400', '1800', PROMO(date) + '-promo')] + [f'covers/{date}-{s}.jpg' for s in ('0600', '1400', '1800', PROMO(date))]
     if carnet_dir: paths += [f'stories/{date}/{os.path.basename(f)}' for f in glob.glob(os.path.join(carnet_dir, 'carousel-0900-*.jpg'))] + [f'stories/{date}/cover-2000.jpg']
     for p in paths:
         u = f'https://raw.githubusercontent.com/YannMoari/ifys-reels/{commit}/{p}'
@@ -115,7 +117,7 @@ def check_covers(date):
     p = os.path.join(ROOT, f'covers/{date}-covers.json')
     if not os.path.exists(p): E(f'covers/{date}-covers.json absent : impossible de vérifier la carte sur les couvertures'); return
     specs = json.load(open(p)); slots = {os.path.basename(c['out'])[11:15] for c in specs}
-    for need in ('0600', '1400', '1800', '2100'):
+    for need in ('0600', '1400', '1800', PROMO(date)):
         if need not in slots: E(f'couverture {date}-{need} absente (toutes les couvertures de Reels, promo comprise, ont la carte)')
     for c in specs:
         miss = [k for k in ('lat', 'lon', 'dept_code') if c.get(k) in (None, '')]

@@ -77,7 +77,7 @@ Daily activities — Keep unchanged
 
 * 09:00 — Carnet pratique, generally 16–18 cards.
 * 20:00 — Story featuring the Carnet cover.
-* 21:00 — Promotional Reel (21:15 on Sunday).
+* 20:30 — Promotional Reel, every day including Sunday (updated 24/12/2026, was 21:00).
 * Add the destination/location to the IFYS interactive map.
 * Send the email: “Programme de demain”.
 * Send the “Publié ✅” confirmation after each publication.
@@ -86,7 +86,7 @@ Musical Reels
 
 On Sunday, Tuesday and Friday, I receive an email reminder at 14:19.
 
-I prepare and publish the musical Reel manually, normally around 12:30.
+I prepare and publish the musical Reel manually, at 21:00, always the last publication of the day (updated 24/12/2026, was around 12:30).
 
 Do not automate musical Reel production or publication.
 

@@ -3,7 +3,7 @@
 A separate, additional format. It does NOT replace or change the PLACES / ACTIVITIES / FLAVOURS Reels,
 the Carnet card design, the covers or the map. It reuses them.
 
-When: every day from Saturday 19/12/2026, 21:00 Cyprus time (Sunday 21:15, after the 20:30 « Carnet de la semaine »).
+When: every day from Saturday 19/12/2026, 20:30 Cyprus time since 24/12/2026, Sunday included (before: 21:00). Always after the 20:00 Story and before the 21:00 music Reel.
 Where: Instagram @ifys_nicosia as a Reel in the REELS TAB ONLY (instagram_create_video_post with share_to_feed=false,
 so the grid stays the day's 3 Reels + the Carnet) and the Facebook Page as a Reel (facebook_organic_create_reel).
 If share_to_feed=false is refused, publish to the Reels tab with share_to_feed=true and warn Stephanie.
@@ -18,7 +18,7 @@ Length 16.4 s, 1080×1920, 30 fps. Six beats, built only from the day's real fil
 5. 11.4–13.2 s ON THE MAP – the Carnet's existing map card.
 6. 13.2–16.4 s GO FIND IT – mini profile grid with the Carnet tile glowing + red box « Le Carnet complet → sur notre profil ».
 
-Build:  python3 promo-template/promo.py spec.json "OUT/2026-12-19-2100-promo.mp4"   (≈ 20 s, Pillow + ffmpeg)
+Build:  python3 promo-template/promo.py spec.json "OUT/{date}-2030-promo.mp4"   (≈ 20 s, Pillow + ffmpeg)
 Spec:   example-2026-12-17.json. Fields: loc (pill text), title_l1 (place, short), title_l2 (« & ses merveilles »),
         carnet_label (top-right of the cream page), hero (the day's best photo WITHOUT text, URL or path),
         hero_focus_y (0–1), cards {lieux[2], activites[1–2], saveurs[2], conseils, carte, grid_cover}

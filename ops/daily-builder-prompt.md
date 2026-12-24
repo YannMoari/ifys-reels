@@ -25,7 +25,7 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
 3. **Plan éditorial** dans `ops/plans/{date}-{destination}.md` : pour LIEUX, ACTIVITÉS, SAVEURS → titre, idée,
    accroche, script scène par scène (texte FR + EN + GR), faits + sources, visuels choisis (id + licence) ou
    manquants, mots FR, appel final ; angle SAVEURS choisi explicitement ; plan du Carnet (mini-guide pratique,
-   16–18 cartes, sans répéter les Reels) ; Story 20:00 et promo 21:00.
+   16–18 cartes, sans répéter les Reels) ; Story 20:00 et promo 20:30.
 3 bis. **Accroches** : pour chaque Reel, 3 accroches (curiosité, surprise visuelle, humaine/interactive) ; noter la
    retenue. Sam/dim : relire les 12 publications précédentes de la série (anti-répétition, RULES § 0 bis).
 4. **Revue interne** (checklist § 3 bis + les 10 points de `ops/strategy/MASTER-STRATEGY-2026-12-22.md` § 11) notée en fin de plan, avec les limites et les manques.
@@ -33,16 +33,21 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
 
 ### Temps B – production (enchaîner sans attendre)
 6. Produire UNE version selon le plan : 3 Reels en mode histoire (`reel-template/reel.py`, spec `"mode":"story"`
-   + `tools/coverfirst.sh`), couvertures (`cover-template`, specs dans `covers/{date}-covers.json` avec lat/lon/dept_code – carte obligatoire, promo 21:00 comprise avec slot "carnet"), Carnet (`carnet_cover.py candidates` → regarder →
-   `build_carnet.py`), Story 20:00, promo 21:00, légendes `captions/{date}.md` + `captions/{date}/cap-*.txt`.
+   + `tools/coverfirst.sh`), couvertures (`cover-template`, specs dans `covers/{date}-covers.json` avec lat/lon/dept_code – carte obligatoire, promo 20:30 comprise avec slot "carnet"), Carnet (`carnet_cover.py candidates` → regarder →
+   `build_carnet.py`), Story 20:00, promo 20:30, légendes `captions/{date}.md` + `captions/{date}/cap-*.txt`.
    Regarder chaque planche-contact.
 6 bis. `python3 tools/image_log.py {date}` (journal interne des images ; aucune banque d'images dans les légendes).
 7. Pousser (retirer d'abord les mp4 publiés), puis `python3 tools/qc.py --date … --carnet-config … --carnet …
    --urls {commit}`. Échec → corriger ou ne pas programmer l'élément + e-mail « ⚠️ IFYS – échec contrôle qualité ».
 8. **Programmer** (send_later, contenus validés seulement) : 06:00 Reel LIEUX (+ carte IFYS le jour même),
    09:00 Carnet (IG 10 premières / FB toutes, pas de Story 09:02), 14:00 ACTIVITÉS, 18:00 SAVEURS, 20:00 Story
-   couverture (IG + FB), 21:00 promo (share_to_feed=false, cover_url = covers/{date}-2100.jpg ; dimanche 21:15). Chaque rappel : « Publié ✅ »
+   couverture (IG + FB), 20:30 promo (share_to_feed=false, cover_url = covers/{date}-2030.jpg, vidéo {date}-2030-promo.mp4 ; dimanche aussi à 20:30).
+   Ne RIEN programmer à 21:00 ni après : 21:00 est réservé à la musique, dernière publication du jour. Dimanche, ne pas programmer
+   le « Carnet de la semaine » tant que Stephanie n'a pas confirmé sa nouvelle heure (RULES § 2). Chaque rappel : « Publié ✅ »
    message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec.
+8 bis. **Contrôle avant échéance** : list_triggers → exactement un rappel par créneau (06:00, 09:00, 14:00, 18:00, 20:00, 20:30), aucun doublon,
+   rien à 21:00 ; chaque fichier répond 200 ; légendes, traductions EN/GR et visuels vérifiés. Chaque rappel revérifie ses fichiers
+   (200) juste avant de publier ; sinon e-mail URGENT, jamais de remplacement silencieux.
 9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information ; y signaler toute image retirée faute de
    photo vérifiée – jamais de substitution silencieuse) dès que tout est programmé.
 10. **Musique** : ne rien faire (Rendez-vous musical manuel, rappel e-mail séparé dim/mar/ven 14:19).

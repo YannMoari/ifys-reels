@@ -49,19 +49,23 @@ Points qui s'ajoutent ou précisent ce fichier :
 | Jeu | QUARTIER DE FRANCE – un quartier de Paris, Lyon ou Marseille (vie de rue, ambiance, architecture, habitants, surprises). Le 24/12 = Paris ép. 2 (place des Vosges), déjà annoncé |
 | Ven | La France insolite + grand quiz |
 | Sam | Samedi au marché |
-| Dim | Dimanche en famille. À 20:30, « Le Carnet de la semaine » |
+| Dim | Dimanche en famille + « Le Carnet de la semaine » (heure à confirmer par Stephanie, voir ci-dessous) |
 
-**Journée (heure de Chypre)**
+**Journée (heure de Chypre) – horaire définitif approuvé le 24/12/2026, identique tous les jours**
 | Heure | Publication |
 |---|---|
 | 06:00 | Reel LIEUX |
 | 09:00 | UN Carnet en carrousel (Instagram : 10 premières cartes · Facebook : toutes) |
-| 12:30 | Rendez-vous musical (lun/mer/sam) : Reel UNIQUEMENT, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
 | 14:00 | Reel ACTIVITÉS |
 | 18:00 | Reel SAVEURS |
-| **20:00** | **Story de couverture du Carnet, Instagram + Facebook Stories (NOUVEAU)** |
-| 21:00 | Reel promo « Le Carnet s'ouvre » (dimanche 21:15). Instagram : share_to_feed=false |
+| 20:00 | Story de couverture du Grand Carnet, Instagram + Facebook Stories |
+| 20:30 | Reel promo « Le Carnet s'ouvre », tous les jours, dimanche compris. Instagram : share_to_feed=false |
+| 21:00 | Rendez-vous musical (lun/mer/sam) : TOUJOURS la dernière publication du jour. Reel uniquement, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
 
+- Rien n'est publié après 21:00. La promo du Carnet passe toujours avant la musique.
+- « Carnet de la semaine » (dimanche) : son ancienne heure, 20:30, est désormais celle de la promo. Ne pas le programmer avant que
+  Stephanie ait confirmé sa nouvelle heure ; le lui rappeler dans l'e-mail du samedi.
+- Heure de préparation ≠ heure de publication : préparation J+1 à 10:00 ; musique la veille à 14:19 ; carte à 21:47.
 - La Story automatique de 09:02 est SUPPRIMÉE. Le Carnet de 09:00 reste un post distinct.
 - Musique : la préparation quotidienne ne touche jamais au Rendez-vous musical.
 - Préparation quotidienne à **10:00** : elle construit le jour J+1. Les publications 06:00/09:00 du jour sont
@@ -170,7 +174,7 @@ toute la stratégie sur une semaine.
 - Construction : `python3 carnet-template/build_carnet.py configs/{date}-{dest}.json OUT`.
 
 ## 4 bis. Stories et promo
-- La Story de 20:00 et le Reel promo de 21:00 mettent en valeur la destination, invitent à interagir et renvoient
+- La Story de 20:00 et le Reel promo de 20:30 mettent en valeur la destination, invitent à interagir et renvoient
   vers le Carnet. Ils complètent les Reels sans les dupliquer.
 
 ## 5. Couverture (qualité magazine)
@@ -179,7 +183,7 @@ toute la stratégie sur une semaine.
 - Le choix est noté dans la config (`"chosen"`). La couverture approuvée sert à trois endroits :
   - la carte 1 du Carnet ;
   - la Story de 20:00 (`cover-2000.jpg`) ;
-  - le Reel promo de 21:00.
+  - le Reel promo de 20:30.
 
 ## 5 bis. Design des couvertures v2 (24/12) – référence : `cover-template/README.md`
 - **Textes** : titre français très lisible + une courte ligne anglaise. Ni grec ni prononciation sur les couvertures ;
