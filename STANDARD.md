@@ -31,11 +31,16 @@ Never: Eleni (or any AI character), share requests (« partage… »), hard sell
 - [ ] Never publish the same content twice (Reel + identical carousel with the same caption).
 - [ ] Every cover uses the same template (cover-template/): same font, same position, same IFYS badge.
 
-## 2. Covers (« rêve » covers)
-- [ ] One full-bleed iconic photo, the most beautiful one of the day, no collage.
-- [ ] Place name big (≤3 words) + number badge « 1/3 LIEUX », « 2/3 ACTIVITÉS », « 3/3 SAVEURS ».
-- [ ] All text inside the central 1080×1350 safe zone (the grid crops 9:16 to 4:5; centre square must read).
-- [ ] Readable at thumbnail size (check at 200 px wide): high contrast, no small EN/ΕΛ text on the cover.
+## 2. Covers (v2, 24/12 – see cover-template/README.md)
+- [ ] One authentic, high-resolution photo of the exact subject; it stays the main attraction. No collage.
+- [ ] Destination name big, same place, same wording on the 3 episodes and the Grand Carnet.
+- [ ] Solid navy map disc top-right on every geographical cover. None on ordinary music covers.
+- [ ] Mon–Wed: LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3 + progress bar. Grand Carnet = cream band, no number.
+- [ ] Thursday: red tag QUARTIER DE FRANCE, city name big, no number, no progress bar.
+- [ ] Fri–Sun: red tag L’INSOLITE / AU MARCHÉ / EN FAMILLE + « RENDEZ-VOUS HEBDOMADAIRE ». Never 1/3, 2/3, 3/3.
+- [ ] Day accent right (Mon–Wed blue, Thu burgundy, Fri ochre, Sat green, Sun purple), on shapes only, never on text.
+- [ ] French title + one short English line. No Greek, no pronunciation, no photo credit.
+- [ ] Readable at real grid size: `python3 cover-template/tile.py grid OUT.jpg …` (3 columns, 130 px, 3:4).
 
 ## 3. Reels
 - [ ] 0.0 s: moving iconic image + place name. No title card, no logo intro, no riddle.

@@ -10,7 +10,8 @@ LIC = [('unsplash.com', 'Unsplash', 'Unsplash License – https://unsplash.com/l
        ('wikimedia.org', 'Wikimedia Commons', 'voir la page du fichier (CC0 / CC BY / domaine public uniquement)')]
 def entries(date):
     files = glob.glob(os.path.join(ROOT, f'reel-template/specs/{date}*.json')) + glob.glob(os.path.join(ROOT, f'carnet-template/configs/{date}*.json')) \
-          + glob.glob(os.path.join(ROOT, f'promo-template/specs/{date}*.json'))
+          + glob.glob(os.path.join(ROOT, f'promo-template/specs/{date}*.json')) \
+          + glob.glob(os.path.join(ROOT, f'covers/{date}-covers.json'))
     out = {}
     for f in files:
         for u in re.findall(r'https://[^"\s]+', open(f).read()):

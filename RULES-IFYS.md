@@ -80,7 +80,8 @@ Points qui s'ajoutent ou précisent ce fichier :
 - Le Reel commence par sa couverture (`tools/coverfirst.sh`). Sinon, les vignettes Facebook sont noires.
 - Les mots ne se coupent jamais en deux. reel.py groupe chaque mot (correctif du 21/12). Un élément FR
   fait ≤ 14 caractères par mot long, sinon qc.py le signale.
-- Photos libres uniquement : Unsplash, Pexels, Pixabay, Wikimedia. Pas de photos d'artistes. Jamais de paroles.
+- Photos libres uniquement : Unsplash, Pexels, Pixabay, Wikimedia. Jamais de paroles.
+  Photos d'artistes : uniquement sur la couverture du Rendez-vous musical, avec identité et licence vérifiées (§ 5 bis).
 - **Règle définitive (22/12) : JAMAIS le nom d'une banque d'images (Unsplash, Pexels, Pixabay, Wikimedia, etc.) ni de
   ligne « 📷 … » dans une légende Instagram ou Facebook.** Source, lien, licence et vérification de chaque image vont
   dans le journal interne `data/image-sources.json` (`python3 tools/image_log.py {date}`). `tools/qc.py` échoue si
@@ -180,15 +181,22 @@ toute la stratégie sur une semaine.
   - la Story de 20:00 (`cover-2000.jpg`) ;
   - le Reel promo de 21:00.
 
-## 5 bis. Carte obligatoire sur TOUTES les couvertures de Reels (règle permanente, 22/12)
-- Chaque couverture de Reel (LIEUX, ACTIVITÉS, SAVEURS, CULTURE, promo « Le Carnet s'ouvre », toute catégorie)
-  porte une mini-carte en haut à droite : même taille (260 px), même position (790, 250), même style (contour de
-  la France blanc, département présenté en rouge, repère exact du lieu).
-- Imposé par le code : `cover-template/cover.py` refuse de produire une couverture sans `lat`, `lon` et
-  `dept_code` valides, et réduit (ou refuse) la pastille de lieu si elle risquait de toucher la carte.
-- `covers/{date}-covers.json` garde les specs du jour ; `tools/qc.py` échoue si une couverture (06:00, 14:00, 18:00,
-  21:00) manque ou n'a pas ses champs carte. Le Reel promo de 21:00 reçoit donc sa propre couverture
-  (`slot: "carnet"`) passée en `cover_url`.
+## 5 bis. Design des couvertures v2 (24/12) – référence : `cover-template/README.md`
+- **Textes** : titre français très lisible + une courte ligne anglaise. Ni grec ni prononciation sur les couvertures ;
+  ils restent obligatoires dans les Reels et les légendes.
+- **Destination** : nom en grand, toujours au même endroit et identique sur les trois Reels du jour et le
+  GRAND CARNET DE VOYAGE (bande crème, sans numéro : guide général, pas un 4e épisode).
+- **Carte obligatoire** (règle permanente du 22/12, nouveau style) : disque marine plein en haut à droite, 260 px à
+  (790, 250), sur TOUTES les couvertures géographiques, Grands Carnets et promo compris. Jamais déplacée ni remplacée.
+- **Numéros 1/3, 2/3, 3/3 et barre de progression : destinations lun–mer uniquement**, sans étiquette rouge.
+- **Séries** (étiquette rouge, jamais de numéro) : jeudi QUARTIER DE FRANCE, ville en grand et quartier dessous ; vendredi
+  L’INSOLITE, samedi AU MARCHÉ, dimanche EN FAMILLE avec « RENDEZ-VOUS HEBDOMADAIRE », sans LIEUX / ACTIVITÉS / SAVEURS.
+- **Accent du jour**, sur les éléments secondaires seulement : lun–mer bleu #397FAE · jeu bordeaux #A8325E · ven ocre #E8A32B ·
+  sam vert #39866F · dim violet #8069A8 · musique or champagne. Le marine IFYS reste la couleur principale.
+- **RENDEZ-VOUS MUSICAL** : gabarit séparé (`music_cover.py`) : artiste, titre exact, photo authentique. Pas de carte.
+- **Imposé par le code** : `cover.py` refuse une couverture sans destination, carte, titre lisible ou photo ;
+  `music_cover.py` refuse une photo d'artiste sans identité et licence vérifiées. `covers/{date}-covers.json` garde les
+  specs du jour, avec `photo_url` et `licence` ; `tools/qc.py` les contrôle.
 
 ## 6. Légendes (bibliothèque de profil)
 - 1re ligne : « 📍 {Lieu} · {Dept} — {LIEUX|ACTIVITÉS|SAVEURS} n/3 », ou « … — LE GRAND CARNET DE VOYAGE ».

@@ -8,3 +8,7 @@ Build: copy spec-2026-12-17.json, change every text (all facts verified with a w
 `python3 music.py spec-YYYY-MM-DD.json OUT` → OUT/reel-1200.mp4 + OUT/12h05-01…05.jpg.
 Put the jpgs in stories/YYYY-MM-DD/12h05-0N.jpg, commit, push, use commit-pinned jsDelivr URLs.
 Fonts: DM Serif Display (SIL OFL) in fonts/, Inter from the system.
+
+## Couverture (24/12/2026)
+La couverture du Rendez-vous musical a son propre gabarit : `cover-template/music_cover.py` (voir `cover-template/README.md`).
+Photo de l'artiste seulement si son identité et sa licence sont vérifiées. Le contenu du Reel ne change pas.

@@ -1,6 +1,15 @@
 # Journal des changements IFYS
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
+## 24/12/2026
+- ✅ Couvertures v2 (approuvées par Stephanie le 24/12, fusionnées dans `main`) : moteur commun `cover-template/tile.py`, épisodes,
+  Grand Carnet et Story de couverture, quatre séries, Rendez-vous musical. Contrôles ajoutés à `tools/qc.py` ; règles et README mis à jour.
+  S'applique aux futures couvertures, à partir de L’INSOLITE du 25/12 (ocre). Les couvertures publiées ou programmées restent telles quelles.
+- ✅ Ajustements demandés (24/12) : ven–dim jamais numérotés, mention « RENDEZ-VOUS HEBDOMADAIRE » ; région et ligne anglaise agrandies.
+- ✅ Ligne or champagne sur la couverture musicale.
+- ✅ Accents par jour (24/12), renforcés le même jour (ligne d'environ 7 px sur téléphone, bordeaux et ocre ajustés) : bleu, bordeaux, ocre, vert, violet ; jeudi sans numéro ni barre de progression.
+- Rien de changé : horaires, contenu des Reels, publications programmées, automatisations.
+
 ## 22/12/2026
 - ✅ Règle permanente : mini-carte obligatoire sur toutes les couvertures (cover.py la refuse sans lat/lon/dept_code ; qc.py contrôle).
 - ✅ (accord 07:13) Couverture avec carte pour le promo 21:00 de Colmar ; vidéo, légende, heure inchangées.

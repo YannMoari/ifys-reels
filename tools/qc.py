@@ -121,6 +121,19 @@ def check_covers(date):
         miss = [k for k in ('lat', 'lon', 'dept_code') if c.get(k) in (None, '')]
         if miss: E(f'{c["out"]}: champs carte manquants {miss}')
         if not os.path.exists(os.path.join(ROOT, c['out'])): E(f'{c["out"]}: fichier absent')
+        if c.get('dest'):   # covers v2 (24/12): source + licence kept internally, one identity per day
+            for k in ('sub', 'fr', 'en', 'photo_url', 'licence'):
+                if not c.get(k): E(f'{c["out"]}: champ manquant « {k} »')
+            if c.get('series') and c.get('part'):
+                E(f'{c["out"]}: une série (jeu–dim) n\'est jamais numérotée {c["part"]}')
+            if not c.get('series') and c.get('slot') != 'carnet' and c.get('part') not in ('1/3', '2/3', '3/3'):
+                E(f'{c["out"]}: épisode de destination sans numéro 1/3, 2/3 ou 3/3')
+            if c.get('licence') and not c['licence'].startswith(OK_LIC): E(f'{c["out"]}: licence non acceptée « {c["licence"]} »')
+            if re.match(r'CC[ -]BY', c.get('licence') or ''): E(f'{c["out"]}: licence avec crédit public obligatoire, incompatible avec les couvertures IFYS')
+    v2 = [c for c in specs if c.get('dest')]
+    if len({(c['dest'], c.get('sub'), c.get('series')) for c in v2}) > 1: W('couvertures : plusieurs destinations/séries le même jour – normal seulement pour L’INSOLITE')
+    ph = [c.get('photo_url') for c in v2 if c.get('photo_url')]
+    if len(ph) != len(set(ph)): E('couvertures : la même photo est utilisée deux fois le même jour')
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--date', required=True); a.add_argument('--carnet-config'); a.add_argument('--carnet')
