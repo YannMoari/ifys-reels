@@ -1,6 +1,11 @@
 # Journal des changements IFYS
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
+## 24/12/2026 (13:50) — Vendredi 25/12 : Strasbourg remplace les santons
+- Décision de Stephanie (12:47) : santons mis en réserve (visuels non vérifiables). Épisode « Strasbourg, le vent du diable » produit, contrôle qualité PASS, version e6dfdd61.
+- 6 rappels créés pour le 25/12 : 06:00 trig_017XqcJMz8iJUgxWjDLMDtpj · 09:00 trig_019KrAUH2KCFxJ4S8nVjmXAJ · 14:00 trig_019R2RQFCMzE9HN6x6BRtGAD · 18:00 trig_016XkAvDyFe7QPNMQE3oqGgv · 20:00 trig_014TLFk8GmuxHGGv8CSwenph · 20:30 trig_01PVPb4doggLzkkiy8t6Qg6G. Ne pas en créer d'autres.
+- La tâche de 17:05 garde un ancien texte (santons ; dimanche 20:30/21:15) qui ne peut pas être modifié à distance : ce sont RULES § 2 et ops/plans/2026-12-25-santons.md qui font foi (dimanche : Carnet de la semaine 12:00, promo 20:30). Contrôle à 17:35.
+
 ## 24/12/2026
 - ✅ Horaire définitif approuvé : 06:00 · 09:00 · 14:00 · 18:00 · 20:00 Story · **20:30 promo** (au lieu de 21:00, dimanche 21:15) · **21:00 musique**
   (lun/mer/sam), toujours en dernier. Documents, qc.py et tâches mis à jour ; publications passées inchangées.
