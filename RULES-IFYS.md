@@ -191,7 +191,7 @@ toute la stratégie sur une semaine.
 - **Numéros 1/3, 2/3, 3/3 et barre de progression : destinations lun–mer uniquement**, sans étiquette rouge.
 - **Séries** (étiquette rouge, jamais de numéro) : jeudi QUARTIER DE FRANCE, ville en grand et quartier dessous ; vendredi
   L’INSOLITE, samedi AU MARCHÉ, dimanche EN FAMILLE avec « RENDEZ-VOUS HEBDOMADAIRE », sans LIEUX / ACTIVITÉS / SAVEURS.
-- **Accent du jour**, sur les éléments secondaires seulement : lun–mer bleu #397FAE · jeu bordeaux #B94742 · ven ocre #D49A42 ·
+- **Accent du jour**, sur les éléments secondaires seulement : lun–mer bleu #397FAE · jeu bordeaux #A8325E · ven ocre #E8A32B ·
   sam vert #39866F · dim violet #8069A8 · musique or champagne. Le marine IFYS reste la couleur principale.
 - **RENDEZ-VOUS MUSICAL** : gabarit séparé (`music_cover.py`) : artiste, titre exact, photo authentique. Pas de carte.
 - **Imposé par le code** : `cover.py` refuse une couverture sans destination, carte, titre lisible ou photo ;

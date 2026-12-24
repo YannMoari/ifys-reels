@@ -14,7 +14,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageOps
 NAVY = (18, 33, 59); CREAM = (246, 239, 227); WHITE = (255, 255, 255); GOLD = (224, 180, 90)
 RED = tuple(int(v * 255) for v in M.RED)
 TW, TH = 1080, 1440
-PANEL = 940                       # photo above, navy title panel below: the photo keeps 65 % of the tile
+PANEL = 940                       # photo above, navy title panel below: the photo keeps 62 % of the tile
 PLATE = (30, 18, 768, 200)        # destination plate, fixed
 MAP_BOX = (790, 10, 260)          # x, y, size – fixed (= 790, 250 on a Reel cover, as before)
 FR_BOUNDS = (-5.2, 9.6, 41.3, 51.1)
@@ -22,10 +22,11 @@ SLOTS = {'lieux': 'LIEUX', 'activites': 'ACTIVITÉS', 'saveurs': 'SAVEURS', 'cul
          'marche': 'LE MARCHÉ', 'famille': 'EN FAMILLE', 'insolite': 'INSOLITE', 'carnet': 'GRAND CARNET DE VOYAGE'}
 SERIES = {'quartier': 'QUARTIER DE FRANCE', 'insolite': 'L’INSOLITE', 'marche': 'AU MARCHÉ', 'famille': 'EN FAMILLE'}
 # Day accents (24/12): secondary shapes only (rule above the title panel, plate divider, progress bar, underline). Never text.
-ACCENTS = {None: (0x39, 0x7F, 0xAE), 'quartier': (0xB9, 0x47, 0x42), 'insolite': (0xD4, 0x9A, 0x42),
+ACCENTS = {None: (0x39, 0x7F, 0xAE), 'quartier': (0xA8, 0x32, 0x5E), 'insolite': (0xE8, 0xA3, 0x2B),
            'marche': (0x39, 0x86, 0x6F), 'famille': (0x80, 0x69, 0xA8)}
 def accent(s): return ACCENTS[s.get('series') or None]
-RULE = 26                         # height of the accent rule, full width, at the top of the navy panel
+RULE = (896, 952)                 # accent line, full width: 56 units = about 7 px on a phone grid (130 px tiles). Same on every cover
+BAR = 14                          # progress bar and underline: one thickness everywhere
 WEEKLY = ('insolite', 'marche', 'famille')      # Fri–Sun: recurring rendez-vous
 WEEKLY_LABEL = 'RENDEZ-VOUS HEBDOMADAIRE'
 MIN_TITLE = 92                    # below this the title is not readable in the grid
@@ -66,7 +67,7 @@ def ifys(d, x, y, size=50):
 def plate(d, s):
     x, y, x2, y2 = PLATE
     d.rounded_rectangle(PLATE, radius=16, fill=NAVY); ifys(d, x + 24, y + 91, 46)
-    d.rectangle((x + 150, y + 28, x + 156, y2 - 28), fill=accent(s))
+    d.rectangle((x + 149, y + 20, x + 162, y2 - 20), fill=accent(s))
     n = fit(d, s['dest'], SERIF, 92, 544, 46)
     if not n: refuse(s, f"destination « {s['dest']} » too long for the plate")
     d.text((x + 176, y + 66), s['dest'], font=SERIF(n), fill=WHITE, anchor='lm')
@@ -116,9 +117,9 @@ def title(d, s, top, bottom):
     d.text((TW / 2, 1378), s['en'], font=F('Montserrat', m, 'Bold'), fill=WHITE, anchor='mm')
 
 def panel(img, d, fade=True):
-    if fade:
+    if fade:                                                      # soft shade just above the accent line
         a = Image.new('L', (1, 110)); [a.putpixel((0, i), int(255 * (i / 109) ** 1.5)) for i in range(110)]
-        img.paste(Image.new('RGBA', (TW, 110), NAVY + (255,)), (0, PANEL - 110), a.resize((TW, 110)))
+        img.paste(Image.new('RGBA', (TW, 110), NAVY + (255,)), (0, RULE[0] - 110), a.resize((TW, 110)))
     d.rectangle((0, PANEL, TW, TH), fill=NAVY)
 
 # ---------------------------------------------------------------- tiles
@@ -127,22 +128,22 @@ def geo_tile(s):
     carnet = s.get('slot') == 'carnet'; panel(img, d, fade=not carnet)
     if s.get('series') and s.get('part'):
         refuse(s, f"{SERIES[s['series']]} is never numbered: 1/3, 2/3, 3/3 belong to Monday–Wednesday destinations (remove « part »)")
-    d.rectangle((0, PANEL - RULE, TW, PANEL), fill=accent(s))
+    d.rectangle((0, RULE[0], TW, RULE[1] - 1), fill=accent(s))
     if carnet:                                                    # cream band = Grand Carnet only
-        d.rectangle((0, PANEL, TW, PANEL + 112), fill=CREAM)
-        d.text((TW / 2, PANEL + 56), SLOTS['carnet'], font=XB(60), fill=NAVY, anchor='mm'); title(d, s, 1062, 1306)
+        d.rectangle((0, RULE[1], TW, PANEL + 112), fill=CREAM)
+        d.text((TW / 2, 1002), SLOTS['carnet'], font=XB(60), fill=NAVY, anchor='mm'); title(d, s, 1062, 1306)
     elif s.get('series') in WEEKLY:                               # weekly rendez-vous: no number, no progress bar, no category
-        d.text((TW / 2, 992), WEEKLY_LABEL, font=F('Montserrat', 42, 'Bold'), fill=CREAM, anchor='mm')
-        d.rectangle((TW / 2 - 60, 1032, TW / 2 + 60, 1041), fill=accent(s)); title(d, s, 1062, 1306)
+        d.text((TW / 2, 995), WEEKLY_LABEL, font=F('Montserrat', 42, 'Bold'), fill=CREAM, anchor='mm')
+        d.rectangle((TW / 2 - 70, 1032, TW / 2 + 70, 1032 + BAR), fill=accent(s)); title(d, s, 1062, 1306)
     else:
         if s.get('slot') not in SLOTS: refuse(s, f"unknown slot {s.get('slot')}")
         part = str(s.get('part') or ''); lab = SLOTS[s['slot']] + (f'  {part}' if part else '')
         if part and part not in ('1/3', '2/3', '3/3'): refuse(s, f'part must be 1/3, 2/3 or 3/3, not {part}')
-        d.text((TW / 2, 990), lab, font=XB(58), fill=WHITE, anchor='mm')
+        d.text((TW / 2, 993), lab, font=XB(58), fill=WHITE, anchor='mm')
         for i in range(3 if part else 0):
             a = TW / 2 - 159 + i * 110
-            d.rounded_rectangle((a, 1034, a + 98, 1047), radius=6, fill=accent(s) if i < int(part[0]) else (80, 93, 117))
-        if not part: d.rectangle((TW / 2 - 60, 1034, TW / 2 + 60, 1043), fill=accent(s))     # Thursday: category, no number
+            d.rounded_rectangle((a, 1032, a + 98, 1032 + BAR), radius=6, fill=accent(s) if i < int(part[0]) else (80, 93, 117))
+        if not part: d.rectangle((TW / 2 - 70, 1032, TW / 2 + 70, 1032 + BAR), fill=accent(s))     # Thursday: category, no number
         title(d, s, 1062, 1306)
     plate(d, s); minimap(img, s); return img
 

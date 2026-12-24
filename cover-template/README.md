@@ -26,7 +26,7 @@ ni publications programmées, ni automatisations.
 Même place, même taille, même style partout (dans la grille, la tuile du Carnet est alignée sur celle des Reels) :
 - plaque marine en haut à gauche : IFYS, nom de la destination, département · région ;
 - **carte ronde marine en haut à droite**, 260 px à (790, 250) : France crème, département rouge, repère exact ;
-- photo dominante (65 % de la tuile), puis bandeau marine ;
+- photo dominante (62 % de la tuile), puis bandeau marine ;
 - LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3, avec la barre de progression 1-2-3 ;
 - **GRAND CARNET DE VOYAGE** : même plaque, même carte, bande crème, photo panoramique, aucun numéro.
   C'est le guide général, pas un 4e épisode.
@@ -37,8 +37,8 @@ Le nom de la destination est identique sur les quatre couvertures (« Colmar »,
 | Jour | `series` | Étiquette rouge | Sous la photo | Accent |
 |---|---|---|---|---|
 | Lun–Mer | aucune | aucune | LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3 + barre 1-2-3 | bleu français `#397FAE` |
-| Jeudi | `quartier` | QUARTIER DE FRANCE | LIEUX · ACTIVITÉS · SAVEURS, sans numéro ni barre | bordeaux `#B94742` |
-| Vendredi | `insolite` | L’INSOLITE | RENDEZ-VOUS HEBDOMADAIRE | ocre `#D49A42` |
+| Jeudi | `quartier` | QUARTIER DE FRANCE | LIEUX · ACTIVITÉS · SAVEURS, sans numéro ni barre | bordeaux `#A8325E` |
+| Vendredi | `insolite` | L’INSOLITE | RENDEZ-VOUS HEBDOMADAIRE | ocre `#E8A32B` |
 | Samedi | `marche` | AU MARCHÉ | RENDEZ-VOUS HEBDOMADAIRE | vert `#39866F` |
 | Dimanche | `famille` | EN FAMILLE | RENDEZ-VOUS HEBDOMADAIRE | violet `#8069A8` |
 | Musique | gabarit séparé | bande rouge RENDEZ-VOUS MUSICAL | artiste + titre exact | or champagne |
@@ -46,7 +46,9 @@ Le nom de la destination est identique sur les quatre couvertures (« Colmar »,
 - **Numéros et barre de progression : lundi à mercredi seulement.** `cover.py` et `tools/qc.py` refusent `part` du jeudi au dimanche.
 - **Vendredi à dimanche** : pas de LIEUX / ACTIVITÉS / SAVEURS ; ne pas mettre `part`, et `slot` sert seulement pour `carnet`.
 - **Plaque** : le lieu réel en grand. Le jeudi, `dest` = la ville (Paris, Lyon, Marseille) et `sub` = le quartier.
-- **Accents** : seulement le filet au-dessus du bandeau, le trait de la plaque, la barre de progression et le soulignement.
+- **Reconnaître le jour sans lire** : la ligne d'accent fait environ 7 px sur la grille d'un téléphone (56 unités de la tuile),
+  à la même place et de la même épaisseur sur tous les Reels et Grands Carnets.
+- **Accents** : seulement la ligne sous la photo, le trait de la plaque, la barre de progression et le soulignement.
   Jamais sur le texte. Le marine IFYS reste la couleur principale ; le logo, la carte et les étiquettes rouges ne changent pas.
 - Le Grand Carnet prend l'accent de son jour et garde sa bande crème.
 - La couleur est choisie par le code à partir de `series` : rien à écrire dans la spec.
