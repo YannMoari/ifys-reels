@@ -188,8 +188,9 @@ toute la stratégie sur une semaine.
   GRAND CARNET DE VOYAGE (bande crème, sans numéro : guide général, pas un 4e épisode). Barre de progression 1-2-3.
 - **Carte obligatoire** (règle permanente du 22/12, nouveau style) : disque marine plein en haut à droite, 260 px à
   (790, 250), sur TOUTES les couvertures géographiques, Grands Carnets et promo compris. Jamais déplacée ni remplacée.
-- **Séries** (étiquette rouge) : jeudi QUARTIER DE FRANCE avec le nom de la ville bien visible · vendredi L’INSOLITE ·
-  samedi AU MARCHÉ · dimanche EN FAMILLE.
+- **Séries, distinctes des destinations lun–mer** (étiquette rouge) : jeudi QUARTIER DE FRANCE avec le nom de la ville bien
+  visible ; vendredi L’INSOLITE, samedi AU MARCHÉ, dimanche EN FAMILLE avec la mention « RENDEZ-VOUS HEBDOMADAIRE ».
+  Du vendredi au dimanche, **jamais** de 1/3, 2/3, 3/3 ni de barre de progression sur la couverture.
 - **RENDEZ-VOUS MUSICAL** : gabarit séparé (`music_cover.py`) : artiste, titre exact, photo authentique. Pas de carte.
 - **Imposé par le code** : `cover.py` refuse une couverture sans destination, carte, titre lisible ou photo ;
   `music_cover.py` refuse une photo d'artiste sans identité et licence vérifiées. `covers/{date}-covers.json` garde les

@@ -5,6 +5,7 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - ⏳ Couvertures v2 (demande de Stephanie, 24/12) sur la branche `covers-v2` : moteur commun `cover-template/tile.py`, épisodes,
   Grand Carnet et Story de couverture, quatre séries, Rendez-vous musical. Contrôles ajoutés à `tools/qc.py` ; règles et README mis à jour.
   À fusionner dans `main` seulement après son accord sur les visuels.
+- ⏳ Ajustements demandés (24/12) : ven–dim jamais numérotés, mention « RENDEZ-VOUS HEBDOMADAIRE » ; région et ligne anglaise agrandies.
 - Rien de changé : horaires, contenu des Reels, publications programmées, automatisations.
 
 ## 22/12/2026

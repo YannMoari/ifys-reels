@@ -15,12 +15,14 @@ NAVY = (18, 33, 59); CREAM = (246, 239, 227); WHITE = (255, 255, 255); GOLD = (2
 RED = tuple(int(v * 255) for v in M.RED)
 TW, TH = 1080, 1440
 PANEL = 940                       # photo above, navy title panel below: the photo keeps 65 % of the tile
-PLATE = (40, 22, 752, 192)        # destination plate, fixed
+PLATE = (30, 18, 768, 200)        # destination plate, fixed
 MAP_BOX = (790, 10, 260)          # x, y, size – fixed (= 790, 250 on a Reel cover, as before)
 FR_BOUNDS = (-5.2, 9.6, 41.3, 51.1)
 SLOTS = {'lieux': 'LIEUX', 'activites': 'ACTIVITÉS', 'saveurs': 'SAVEURS', 'culture': 'CULTURE',
          'marche': 'LE MARCHÉ', 'famille': 'EN FAMILLE', 'insolite': 'INSOLITE', 'carnet': 'GRAND CARNET DE VOYAGE'}
 SERIES = {'quartier': 'QUARTIER DE FRANCE', 'insolite': 'L’INSOLITE', 'marche': 'AU MARCHÉ', 'famille': 'EN FAMILLE'}
+WEEKLY = ('insolite', 'marche', 'famille')      # Fri–Sun: recurring rendez-vous, NEVER numbered 1/3, 2/3, 3/3
+WEEKLY_LABEL = 'RENDEZ-VOUS HEBDOMADAIRE'
 MIN_TITLE = 92                    # below this the title is not readable in the grid
 
 def refuse(s, why): raise SystemExit(f"COVER REFUSED ({s.get('out', s.get('dest', '?'))}): {why}")
@@ -58,15 +60,15 @@ def ifys(d, x, y, size=50):
 
 def plate(d, s):
     x, y, x2, y2 = PLATE
-    d.rounded_rectangle(PLATE, radius=16, fill=NAVY); ifys(d, x + 26, y + 85)
-    d.rectangle((x + 170, y + 30, x + 173, y2 - 30), fill=RED)
-    n = fit(d, s['dest'], SERIF, 90, 492, 46)
+    d.rounded_rectangle(PLATE, radius=16, fill=NAVY); ifys(d, x + 24, y + 91, 46)
+    d.rectangle((x + 152, y + 30, x + 155, y2 - 30), fill=RED)
+    n = fit(d, s['dest'], SERIF, 92, 544, 46)
     if not n: refuse(s, f"destination « {s['dest']} » too long for the plate")
-    d.text((x + 200, y + 64), s['dest'], font=SERIF(n), fill=WHITE, anchor='lm')
-    big = 44 if s.get('series') == 'quartier' else 34          # Thursday: city on line 1, neighbourhood on line 2
-    n = fit(d, s['sub'].upper(), XB, big, 490, 26)
+    d.text((x + 176, y + 66), s['dest'], font=SERIF(n), fill=WHITE, anchor='lm')
+    big = 50 if s.get('series') == 'quartier' else 40          # Thursday: city on line 1, neighbourhood on line 2
+    n = fit(d, s['sub'].upper(), XB, big, 548, 32)
     if not n: refuse(s, f"« {s['sub']} » too long for the plate")
-    d.text((x + 202, y + 133), s['sub'].upper(), font=XB(n), fill=CREAM, anchor='lm')
+    d.text((x + 178, y + 141), s['sub'].upper(), font=XB(n), fill=CREAM, anchor='lm')
     if s.get('series'):
         t = SERIES[s['series']]; f = XB(42); w = d.textlength(t, font=f)
         d.rounded_rectangle((x, y2 + 14, x + w + 52, y2 + 90), radius=12, fill=RED)
@@ -104,9 +106,9 @@ def title(d, s, top, bottom):
     if not n: refuse(s, f'title « {t} » too long: shorten it (unreadable in the grid)')
     ys = [mid] if len(ls) == 1 else [mid - n * .53, mid + n * .53]
     for l, y in zip(ls, ys): d.text((TW / 2, y), l, font=SERIF(n), fill=CREAM, anchor='mm')
-    m = fit(d, s['en'], lambda k: F('Montserrat', k, 'SemiBold'), 50, 960, 40)
+    m = fit(d, s['en'], lambda k: F('Montserrat', k, 'Bold'), 56, 980, 44)
     if not m: refuse(s, f"English line « {s['en']} » too long: shorten it")
-    d.text((TW / 2, 1378), s['en'], font=F('Montserrat', m, 'SemiBold'), fill=WHITE, anchor='mm')
+    d.text((TW / 2, 1378), s['en'], font=F('Montserrat', m, 'Bold'), fill=WHITE, anchor='mm')
 
 def panel(img, d, fade=True):
     if fade:
@@ -121,6 +123,10 @@ def geo_tile(s):
     if carnet:                                                    # cream band = Grand Carnet only
         d.rectangle((0, PANEL, TW, PANEL + 112), fill=CREAM)
         d.text((TW / 2, PANEL + 56), SLOTS['carnet'], font=XB(60), fill=NAVY, anchor='mm'); title(d, s, 1062, 1306)
+    elif s.get('series') in WEEKLY:                               # weekly rendez-vous: no number, no progress bar, no category
+        if s.get('part'): refuse(s, f"{SERIES[s['series']]} is a weekly rendez-vous: it is never numbered (remove « part »)")
+        d.text((TW / 2, 992), WEEKLY_LABEL, font=F('Montserrat', 42, 'Bold'), fill=CREAM, anchor='mm')
+        d.rectangle((TW / 2 - 45, 1034, TW / 2 + 45, 1039), fill=RED); title(d, s, 1062, 1306)
     else:
         if s.get('slot') not in SLOTS: refuse(s, f"unknown slot {s.get('slot')}")
         part = str(s.get('part') or ''); lab = SLOTS[s['slot']] + (f'  {part}' if part else '')
@@ -153,7 +159,7 @@ def music_tile(s):
     t = f"« {s['song']} »"; n = fit(d, t, it, 96, 980, 60)
     if not n: refuse(s, f"song « {s['song']} » too long")
     d.text((TW / 2, 1310), t, font=it(n), fill=GOLD, anchor='mm')
-    d.rounded_rectangle((40, 22, 226, 122), radius=16, fill=NAVY); ifys(d, 66, 73)
+    d.rounded_rectangle((30, 18, 216, 118), radius=16, fill=NAVY); ifys(d, 54, 69, 46)
     return img
 
 # ---------------------------------------------------------------- placement
