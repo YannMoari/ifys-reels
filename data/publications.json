@@ -471,6 +471,26 @@
    "id": "1536695892840860_122109798969579472",
    "url": "https://www.facebook.com/reel/1993419125013789",
    "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "06:00",
+   "dest": "marais",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18112291424645135",
+   "url": "https://www.instagram.com/reel/DhUS7mXhuO6/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "06:00",
+   "dest": "marais",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122109946143579472",
+   "url": "https://www.facebook.com/reel/3359084787609810",
+   "status": "published"
   }
  ]
 }

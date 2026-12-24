@@ -793,7 +793,12 @@
    "episode": 2,
    "date": "2026-12-24",
    "published": {
-    "lieux": [],
+    "lieux": [
+     {
+      "name": "Place des Vosges (1612) / Les arcades / Maison de Victor Hugo",
+      "proof": "https://www.instagram.com/reel/DhUS7mXhuO6/"
+     }
+    ],
     "activites": [],
     "saveurs": [],
     "carnet": []
