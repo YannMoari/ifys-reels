@@ -2,11 +2,12 @@
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
 ## 24/12/2026
-- ⏳ Couvertures v2 (demande de Stephanie, 24/12) sur la branche `covers-v2` : moteur commun `cover-template/tile.py`, épisodes,
+- ✅ Couvertures v2 (approuvées par Stephanie le 24/12, fusionnées dans `main`) : moteur commun `cover-template/tile.py`, épisodes,
   Grand Carnet et Story de couverture, quatre séries, Rendez-vous musical. Contrôles ajoutés à `tools/qc.py` ; règles et README mis à jour.
-  À fusionner dans `main` seulement après son accord sur les visuels.
-- ⏳ Ajustements demandés (24/12) : ven–dim jamais numérotés, mention « RENDEZ-VOUS HEBDOMADAIRE » ; région et ligne anglaise agrandies.
-- ⏳ Accents par jour (24/12), renforcés le même jour (ligne d'environ 7 px sur téléphone, bordeaux et ocre ajustés) : bleu, bordeaux, ocre, vert, violet ; jeudi sans numéro ni barre de progression.
+  S'applique aux futures couvertures, à partir de L’INSOLITE du 25/12 (ocre). Les couvertures publiées ou programmées restent telles quelles.
+- ✅ Ajustements demandés (24/12) : ven–dim jamais numérotés, mention « RENDEZ-VOUS HEBDOMADAIRE » ; région et ligne anglaise agrandies.
+- ✅ Ligne or champagne sur la couverture musicale.
+- ✅ Accents par jour (24/12), renforcés le même jour (ligne d'environ 7 px sur téléphone, bordeaux et ocre ajustés) : bleu, bordeaux, ocre, vert, violet ; jeudi sans numéro ni barre de progression.
 - Rien de changé : horaires, contenu des Reels, publications programmées, automatisations.
 
 ## 22/12/2026

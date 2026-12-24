@@ -41,7 +41,7 @@ Le nom de la destination est identique sur les quatre couvertures (« Colmar »,
 | Vendredi | `insolite` | L’INSOLITE | RENDEZ-VOUS HEBDOMADAIRE | ocre `#E8A32B` |
 | Samedi | `marche` | AU MARCHÉ | RENDEZ-VOUS HEBDOMADAIRE | vert `#39866F` |
 | Dimanche | `famille` | EN FAMILLE | RENDEZ-VOUS HEBDOMADAIRE | violet `#8069A8` |
-| Musique | gabarit séparé | bande rouge RENDEZ-VOUS MUSICAL | artiste + titre exact | or champagne |
+| Musique | gabarit séparé | bande rouge RENDEZ-VOUS MUSICAL | artiste + titre exact | or champagne `#E6CB8F` (ligne) |
 
 - **Numéros et barre de progression : lundi à mercredi seulement.** `cover.py` et `tools/qc.py` refusent `part` du jeudi au dimanche.
 - **Vendredi à dimanche** : pas de LIEUX / ACTIVITÉS / SAVEURS ; ne pas mettre `part`, et `slot` sert seulement pour `carnet`.

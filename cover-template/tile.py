@@ -11,7 +11,7 @@ import mapcard as M
 import cairocffi as cairo
 from PIL import Image, ImageChops, ImageDraw, ImageOps
 
-NAVY = (18, 33, 59); CREAM = (246, 239, 227); WHITE = (255, 255, 255); GOLD = (224, 180, 90)
+NAVY = (18, 33, 59); CREAM = (246, 239, 227); WHITE = (255, 255, 255); GOLD = (224, 180, 90); CHAMPAGNE = (230, 203, 143)
 RED = tuple(int(v * 255) for v in M.RED)
 TW, TH = 1080, 1440
 PANEL = 940                       # photo above, navy title panel below: the photo keeps 62 % of the tile
@@ -159,8 +159,9 @@ def music_tile(s):
     k = Image.new('L', (1, 500)); [k.putpixel((0, i), max(0, 255 - int(255 * i / 470))) for i in range(500)]
     img.paste(Image.new('RGBA', (TW, 500), GOLD + (255,)), (0, PANEL), ImageChops.multiply(g, k.resize((TW, 500))))
     d = ImageDraw.Draw(img)
-    d.rectangle((0, PANEL, TW, PANEL + 112), fill=RED)
-    d.text((TW / 2, PANEL + 56), 'RENDEZ-VOUS MUSICAL', font=XB(66), fill=WHITE, anchor='mm')
+    d.rectangle((0, RULE[0], TW, RULE[1] - 1), fill=CHAMPAGNE)     # music accent: paler than Friday's ochre
+    d.rectangle((0, RULE[1], TW, PANEL + 112), fill=RED)
+    d.text((TW / 2, 1002), 'RENDEZ-VOUS MUSICAL', font=XB(66), fill=WHITE, anchor='mm')
     n = fit(d, s['artist'], SERIF, 128, 980, 80)
     if not n: refuse(s, f"artist « {s['artist']} » too long")
     d.text((TW / 2, 1158), s['artist'], font=SERIF(n), fill=CREAM, anchor='mm')
