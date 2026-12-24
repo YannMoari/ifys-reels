@@ -33,25 +33,23 @@ Même place, même taille, même style partout (dans la grille, la tuile du Carn
 
 Le nom de la destination est identique sur les quatre couvertures (« Colmar », jamais « Choucroute · Alsace »).
 
-## Trois familles à ne jamais confondre
-| Jours | Famille | Identité |
-|---|---|---|
-| Lun–Mer | **Collection de destination** : LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3 + Grand Carnet | plaque destination, numéro, barre 1-2-3 ; aucune étiquette rouge |
-| Jeudi | **QUARTIER DE FRANCE** : série récurrente à part | étiquette rouge ; la ville en grand, le quartier dessous |
-| Ven–Dim | **Rendez-vous hebdomadaires** : L’INSOLITE, AU MARCHÉ, EN FAMILLE | étiquette rouge + mention discrète « RENDEZ-VOUS HEBDOMADAIRE » |
+## Une couleur par jour, trois familles
+| Jour | `series` | Étiquette rouge | Sous la photo | Accent |
+|---|---|---|---|---|
+| Lun–Mer | aucune | aucune | LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3 + barre 1-2-3 | bleu français `#397FAE` |
+| Jeudi | `quartier` | QUARTIER DE FRANCE | LIEUX · ACTIVITÉS · SAVEURS, sans numéro ni barre | bordeaux `#B94742` |
+| Vendredi | `insolite` | L’INSOLITE | RENDEZ-VOUS HEBDOMADAIRE | ocre `#D49A42` |
+| Samedi | `marche` | AU MARCHÉ | RENDEZ-VOUS HEBDOMADAIRE | vert `#39866F` |
+| Dimanche | `famille` | EN FAMILLE | RENDEZ-VOUS HEBDOMADAIRE | violet `#8069A8` |
+| Musique | gabarit séparé | bande rouge RENDEZ-VOUS MUSICAL | artiste + titre exact | or champagne |
 
-**Du vendredi au dimanche : jamais de 1/3, 2/3, 3/3, ni barre de progression, ni LIEUX / ACTIVITÉS / SAVEURS.**
-`cover.py` et `tools/qc.py` refusent un numéro. Les trois couvertures du jour se distinguent par la photo et le titre.
-
-| Jour | `series` | Plaque |
-|---|---|---|
-| Jeudi | `quartier` | `dest` = la ville (Paris, Lyon, Marseille), `sub` = le quartier |
-| Vendredi | `insolite` | le lieu du sujet |
-| Samedi | `marche` | la ville du marché |
-| Dimanche | `famille` | le lieu |
-
-Sur toutes : le lieu réel dans la plaque et la carte en haut à droite. Le jeudi garde `slot` et `part`, car ses trois Reels
-présentent un même quartier. Du vendredi au dimanche, ne pas mettre `part` ; `slot` sert seulement pour `carnet`.
+- **Numéros et barre de progression : lundi à mercredi seulement.** `cover.py` et `tools/qc.py` refusent `part` du jeudi au dimanche.
+- **Vendredi à dimanche** : pas de LIEUX / ACTIVITÉS / SAVEURS ; ne pas mettre `part`, et `slot` sert seulement pour `carnet`.
+- **Plaque** : le lieu réel en grand. Le jeudi, `dest` = la ville (Paris, Lyon, Marseille) et `sub` = le quartier.
+- **Accents** : seulement le filet au-dessus du bandeau, le trait de la plaque, la barre de progression et le soulignement.
+  Jamais sur le texte. Le marine IFYS reste la couleur principale ; le logo, la carte et les étiquettes rouges ne changent pas.
+- Le Grand Carnet prend l'accent de son jour et garde sa bande crème.
+- La couleur est choisie par le code à partir de `series` : rien à écrire dans la spec.
 
 ## Spec d'une couverture de Reel
 ```json

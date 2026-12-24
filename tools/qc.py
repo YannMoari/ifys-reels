@@ -124,8 +124,8 @@ def check_covers(date):
         if c.get('dest'):   # covers v2 (24/12): source + licence kept internally, one identity per day
             for k in ('sub', 'fr', 'en', 'photo_url', 'licence'):
                 if not c.get(k): E(f'{c["out"]}: champ manquant « {k} »')
-            if c.get('series') in ('insolite', 'marche', 'famille') and c.get('part'):
-                E(f'{c["out"]}: un rendez-vous hebdomadaire (ven–dim) n\'est jamais numéroté {c["part"]}')
+            if c.get('series') and c.get('part'):
+                E(f'{c["out"]}: une série (jeu–dim) n\'est jamais numérotée {c["part"]}')
             if not c.get('series') and c.get('slot') != 'carnet' and c.get('part') not in ('1/3', '2/3', '3/3'):
                 E(f'{c["out"]}: épisode de destination sans numéro 1/3, 2/3 ou 3/3')
             if c.get('licence') and not c['licence'].startswith(OK_LIC): E(f'{c["out"]}: licence non acceptée « {c["licence"]} »')

@@ -184,13 +184,15 @@ toute la stratégie sur une semaine.
 ## 5 bis. Design des couvertures v2 (24/12) – référence : `cover-template/README.md`
 - **Textes** : titre français très lisible + une courte ligne anglaise. Ni grec ni prononciation sur les couvertures ;
   ils restent obligatoires dans les Reels et les légendes.
-- **Destination** : nom en grand, toujours au même endroit et identique sur LIEUX 1/3, ACTIVITÉS 2/3, SAVEURS 3/3 et le
-  GRAND CARNET DE VOYAGE (bande crème, sans numéro : guide général, pas un 4e épisode). Barre de progression 1-2-3.
+- **Destination** : nom en grand, toujours au même endroit et identique sur les trois Reels du jour et le
+  GRAND CARNET DE VOYAGE (bande crème, sans numéro : guide général, pas un 4e épisode).
 - **Carte obligatoire** (règle permanente du 22/12, nouveau style) : disque marine plein en haut à droite, 260 px à
   (790, 250), sur TOUTES les couvertures géographiques, Grands Carnets et promo compris. Jamais déplacée ni remplacée.
-- **Séries, distinctes des destinations lun–mer** (étiquette rouge) : jeudi QUARTIER DE FRANCE avec le nom de la ville bien
-  visible ; vendredi L’INSOLITE, samedi AU MARCHÉ, dimanche EN FAMILLE avec la mention « RENDEZ-VOUS HEBDOMADAIRE ».
-  Du vendredi au dimanche, **jamais** de 1/3, 2/3, 3/3 ni de barre de progression sur la couverture.
+- **Numéros 1/3, 2/3, 3/3 et barre de progression : destinations lun–mer uniquement**, sans étiquette rouge.
+- **Séries** (étiquette rouge, jamais de numéro) : jeudi QUARTIER DE FRANCE, ville en grand et quartier dessous ; vendredi
+  L’INSOLITE, samedi AU MARCHÉ, dimanche EN FAMILLE avec « RENDEZ-VOUS HEBDOMADAIRE », sans LIEUX / ACTIVITÉS / SAVEURS.
+- **Accent du jour**, sur les éléments secondaires seulement : lun–mer bleu #397FAE · jeu bordeaux #B94742 · ven ocre #D49A42 ·
+  sam vert #39866F · dim violet #8069A8 · musique or champagne. Le marine IFYS reste la couleur principale.
 - **RENDEZ-VOUS MUSICAL** : gabarit séparé (`music_cover.py`) : artiste, titre exact, photo authentique. Pas de carte.
 - **Imposé par le code** : `cover.py` refuse une couverture sans destination, carte, titre lisible ou photo ;
   `music_cover.py` refuse une photo d'artiste sans identité et licence vérifiées. `covers/{date}-covers.json` garde les

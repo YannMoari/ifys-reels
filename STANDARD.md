@@ -36,8 +36,9 @@ Never: Eleni (or any AI character), share requests (« partage… »), hard sell
 - [ ] Destination name big, same place, same wording on the 3 episodes and the Grand Carnet.
 - [ ] Solid navy map disc top-right on every geographical cover. None on ordinary music covers.
 - [ ] Mon–Wed: LIEUX 1/3 · ACTIVITÉS 2/3 · SAVEURS 3/3 + progress bar. Grand Carnet = cream band, no number.
-- [ ] Thursday: red tag QUARTIER DE FRANCE, city name big.
+- [ ] Thursday: red tag QUARTIER DE FRANCE, city name big, no number, no progress bar.
 - [ ] Fri–Sun: red tag L’INSOLITE / AU MARCHÉ / EN FAMILLE + « RENDEZ-VOUS HEBDOMADAIRE ». Never 1/3, 2/3, 3/3.
+- [ ] Day accent right (Mon–Wed blue, Thu burgundy, Fri ochre, Sat green, Sun purple), on shapes only, never on text.
 - [ ] French title + one short English line. No Greek, no pronunciation, no photo credit.
 - [ ] Readable at real grid size: `python3 cover-template/tile.py grid OUT.jpg …` (3 columns, 130 px, 3:4).
 
