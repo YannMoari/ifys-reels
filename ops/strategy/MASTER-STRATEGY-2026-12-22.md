@@ -77,6 +77,7 @@ Daily activities — Keep unchanged
 
 * 09:00 — Carnet pratique, generally 16–18 cards.
 * 20:00 — Story featuring the Carnet cover.
+* 12:00 — Sunday only: Carnet de la semaine (updated 24/12/2026).
 * 20:30 — Promotional Reel, every day including Sunday (updated 24/12/2026, was 21:00).
 * Add the destination/location to the IFYS interactive map.
 * Send the email: “Programme de demain”.

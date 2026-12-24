@@ -6,8 +6,8 @@ B. enchaîner directement : production, contrôle qualité, programmation (RULES
 
 **Heure : 10:00 (Asia/Nicosia).**
 - 10:00 tombe après les publications de 06:00 et 09:00, et avant 12:00.
-- Aucune tâche concurrente : les tâches cloud récurrentes tournent à 09:47 le lundi (stats), à 14:19 dim/mar/ven
-  (musique) et à 21:47 (carte).
+- Aucune tâche concurrente : les tâches cloud récurrentes tournent à 09:47 le lundi (stats), à 12:10 (contrôle du programme J+1, lecture seule
+  du dépôt), à 14:19 dim/mar/ven (musique) et à 21:47 (carte).
 - Si la construction dépasse 11:50, on s'arrête : on programme ce qui a passé le contrôle qualité, sinon on envoie
   l'e-mail d'échec. Il ne faut pas retarder les rappels de 14:00, qui partagent la même session.
 
@@ -42,10 +42,10 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
 8. **Programmer** (send_later, contenus validés seulement) : 06:00 Reel LIEUX (+ carte IFYS le jour même),
    09:00 Carnet (IG 10 premières / FB toutes, pas de Story 09:02), 14:00 ACTIVITÉS, 18:00 SAVEURS, 20:00 Story
    couverture (IG + FB), 20:30 promo (share_to_feed=false, cover_url = covers/{date}-2030.jpg, vidéo {date}-2030-promo.mp4 ; dimanche aussi à 20:30).
-   Ne RIEN programmer à 21:00 ni après : 21:00 est réservé à la musique, dernière publication du jour. Dimanche, ne pas programmer
-   le « Carnet de la semaine » tant que Stephanie n'a pas confirmé sa nouvelle heure (RULES § 2). Chaque rappel : « Publié ✅ »
-   message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec.
-8 bis. **Contrôle avant échéance** : list_triggers → exactement un rappel par créneau (06:00, 09:00, 14:00, 18:00, 20:00, 20:30), aucun doublon,
+   Ne RIEN programmer à 21:00 ni après : 21:00 est réservé à la musique, dernière publication du jour.
+   Dimanche : ajouter le « Carnet de la semaine » à 12:00. Chaque rappel : « Publié ✅ »
+   message + e-mail, `tools/log_pub.py`, e-mail URGENT si échec, toujours avec l'heure réelle du rappel (RULES § 2).
+8 bis. **Contrôle avant échéance** : list_triggers → exactement un rappel par créneau (06:00, 09:00, 14:00, 18:00, 20:00, 20:30 ; dimanche aussi 12:00), aucun doublon,
    rien à 21:00 ; chaque fichier répond 200 ; légendes, traductions EN/GR et visuels vérifiés. Chaque rappel revérifie ses fichiers
    (200) juste avant de publier ; sinon e-mail URGENT, jamais de remplacement silencieux.
 9. E-mail « IFYS – Programme de demain {jour dd/mm} » (information ; y signaler toute image retirée faute de
@@ -56,7 +56,7 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
     Le lundi : mettre à jour `data/portfolio.json` avec les vraies statistiques Windsor (get_data Instagram et
     Facebook séparément) de la semaine écoulée.
 12. **Préparation suivante** : send_later {demain}T10:00:00[Asia/Nicosia] « DAILY BUILDER {date}: follow
-    ops/daily-builder-prompt.md » avec le thème du jour suivant.
+    ops/daily-builder-prompt.md » avec le thème du jour suivant et l'horaire de RULES § 2 (jamais une ancienne heure).
 
 Garder des tours courts : si un travail tourne encore 10 min avant un rappel de publication (14:00, 18:00…),
 faire une pause pour ne pas le retarder, puis reprendre.

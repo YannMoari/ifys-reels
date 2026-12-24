@@ -10,6 +10,8 @@ a.add_argument('--id'); a.add_argument('--url'); a.add_argument('--error'); a.ad
 o = a.parse_args()
 if o.status not in ('published', 'failed', 'deleted'): sys.exit('status invalide')
 if o.status == 'published' and not (o.id or o.url): sys.exit('refusé : une publication « published » doit avoir l\'id ou l\'URL renvoyé par l\'outil')
+if o.cat == 'promo' and o.date >= '2026-12-24' and o.slot in ('21:00', '21:15'):   # promo is at 20:30 since 24/12: never log the old time
+    print(f'heure corrigée : {o.slot} -> 20:30 (RULES § 2)'); o.slot = '20:30'
 P = os.path.join(ROOT, 'data/publications.json'); pub = json.load(open(P))
 item = {k: v for k, v in dict(date=o.date, slot=o.slot, dest=o.dest, cat=o.cat, platform=o.platform, id=o.id, url=o.url, status=o.status, error=o.error).items() if v}
 if any(all(x.get(k) == item.get(k) for k in ('date', 'slot', 'platform', 'id')) for x in pub['items']): print('déjà enregistré'); sys.exit(0)

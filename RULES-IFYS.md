@@ -49,7 +49,7 @@ Points qui s'ajoutent ou précisent ce fichier :
 | Jeu | QUARTIER DE FRANCE – un quartier de Paris, Lyon ou Marseille (vie de rue, ambiance, architecture, habitants, surprises). Le 24/12 = Paris ép. 2 (place des Vosges), déjà annoncé |
 | Ven | La France insolite + grand quiz |
 | Sam | Samedi au marché |
-| Dim | Dimanche en famille + « Le Carnet de la semaine » (heure à confirmer par Stephanie, voir ci-dessous) |
+| Dim | Dimanche en famille + « Le Carnet de la semaine » à 12:00 |
 
 **Journée (heure de Chypre) – horaire définitif approuvé le 24/12/2026, identique tous les jours**
 | Heure | Publication |
@@ -63,9 +63,11 @@ Points qui s'ajoutent ou précisent ce fichier :
 | 21:00 | Rendez-vous musical (lun/mer/sam) : TOUJOURS la dernière publication du jour. Reel uniquement, préparé et publié À LA MAIN par Stephanie. La veille (dim/mar/ven 14:19), un e-mail de rappel avec la vidéo. Aucune Story, aucune programmation ni publication automatique (21/12) |
 
 - Rien n'est publié après 21:00. La promo du Carnet passe toujours avant la musique.
-- « Carnet de la semaine » (dimanche) : son ancienne heure, 20:30, est désormais celle de la promo. Ne pas le programmer avant que
-  Stephanie ait confirmé sa nouvelle heure ; le lui rappeler dans l'e-mail du samedi.
-- Heure de préparation ≠ heure de publication : préparation J+1 à 10:00 ; musique la veille à 14:19 ; carte à 21:47.
+- Dimanche seulement : « Le Carnet de la semaine » à **12:00** (approuvé le 24/12). Ce jour-là : 06:00, 09:00, 12:00, 14:00, 18:00, 20:00, 20:30.
+- **L'heure affichée est toujours l'heure réelle** (demande de Stephanie, 24/12) : e-mails « Publié ✅ », légendes, registre
+  (`log_pub.py`) et rappels utilisent l'heure à laquelle la tâche est réellement programmée. Si le texte d'une tâche ou le nom d'un
+  fichier porte une ancienne heure (ex. « 21:00 » ou « 2100 » pour la promo), écrire l'heure réelle : promo = 20:30.
+- Heure de préparation ≠ heure de publication : préparation J+1 à 10:00 ; contrôle du programme J+1 à 12:10 ; musique la veille à 14:19 ; carte à 21:47.
 - La Story automatique de 09:02 est SUPPRIMÉE. Le Carnet de 09:00 reste un post distinct.
 - Musique : la préparation quotidienne ne touche jamais au Rendez-vous musical.
 - Préparation quotidienne à **10:00** : elle construit le jour J+1. Les publications 06:00/09:00 du jour sont
@@ -229,7 +231,7 @@ toute la stratégie sur une semaine.
 
 ## 9. Communication avec Stephanie (pas de validation depuis le 21/12)
 - Avant 17:00 : e-mail « IFYS – Programme de demain {jour dd/mm} », pour information.
-- Après chaque publication confirmée : message et e-mail « Publié ✅ » avec le permalien.
+- Après chaque publication confirmée : message et e-mail « Publié ✅ » avec le permalien et l'heure réelle de publication (§ 2).
 - Si une connexion Windsor est invalide : envoyer immédiatement par e-mail les liens de reconnexion.
 
 ## 10. Données
