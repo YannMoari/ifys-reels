@@ -551,6 +551,24 @@
    "id": "1536695892840860_122110175055579472",
    "url": "https://www.facebook.com/reel/1486260257911709",
    "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "20:00",
+   "dest": "marais",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18034207100858737",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "20:00",
+   "dest": "marais",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "1890466975422937",
+   "status": "published"
   }
  ]
 }
