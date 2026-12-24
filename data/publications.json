@@ -569,6 +569,26 @@
    "platform": "facebook",
    "id": "1890466975422937",
    "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "20:30",
+   "dest": "marais",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18087497177727809",
+   "url": "https://www.instagram.com/reel/DhV2i91NJUc/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-24",
+   "slot": "20:30",
+   "dest": "marais",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122110219047579472",
+   "url": "https://www.facebook.com/reel/1180726874653568",
+   "status": "published"
   }
  ]
 }
