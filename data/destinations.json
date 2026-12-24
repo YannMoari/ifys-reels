@@ -844,6 +844,47 @@
      "note": "aucune photo libre trouvée"
     }
    ]
+  },
+  {
+   "id": "strasbourg",
+   "dest": "Strasbourg",
+   "dept": "Bas-Rhin (67)",
+   "region": "Grand Est",
+   "series": "insolite",
+   "episode": 2,
+   "date": "2026-12-25",
+   "published": {
+    "lieux": [],
+    "activites": [],
+    "saveurs": [],
+    "carnet": []
+   },
+   "programmed": {
+    "lieux": [
+     "La cathédrale et le vent du diable (légende)"
+    ],
+    "activites": [
+     "Strasbourg après le marché de Noël : lumières, Petite France, Ponts Couverts"
+    ],
+    "saveurs": [
+     "Le sapin de 1605 et les bredele"
+    ],
+    "carnet": [
+     "Carnet Strasbourg (17 cartes)"
+    ]
+   },
+   "identified": [
+    {
+     "cat": "lieux",
+     "name": "Horloge astronomique",
+     "note": "aucune photo libre vérifiée : texte du Carnet seulement"
+    },
+    {
+     "cat": "activites",
+     "name": "Grand Sapin de la place Kléber",
+     "note": "aucune photo libre vérifiée : texte seulement"
+    }
+   ]
   }
  ]
 }

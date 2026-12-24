@@ -205,7 +205,7 @@ toute la stratégie sur une semaine.
   specs du jour, avec `photo_url` et `licence` ; `tools/qc.py` les contrôle.
 
 ## 6. Légendes (bibliothèque de profil)
-- 1re ligne : « 📍 {Lieu} · {Dept} — {LIEUX|ACTIVITÉS|SAVEURS} n/3 », ou « … — LE GRAND CARNET DE VOYAGE ».
+- 1re ligne : « 📍 {Lieu} · {Dept} — {LIEUX|ACTIVITÉS|SAVEURS} n/3 » (lun–mer ; jeudi sans numéro ; ven–dim : « — L’INSOLITE / AU MARCHÉ / EN FAMILLE · {titre} »), ou « … — LE GRAND CARNET DE VOYAGE ».
 - ≤ 5 hashtags, toujours #IFYS{Lieu} + #IFYS{Lieux|Activites|Saveurs|Carnet}.
 - Ordre de fin : une question, puis la ligne Carnet, puis la ligne carte.
 - Crédit musique : « 🎵 Music: Kevin MacLeod – {titre} (CC BY 4.0) ». Les fichiers et licences sont dans

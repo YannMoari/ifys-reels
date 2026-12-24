@@ -183,9 +183,10 @@ def feed45(photo, tile, focus=(.5, .5), H=1350, y0=0):
     k = 1350 / TH; w = round(TW * k); x = (1080 - w) // 2; ph = y0 + round(PANEL * k)
     out = Image.new('RGB', (1080, H), NAVY); out.paste(ImageOps.fit(photo, (1080, ph), Image.LANCZOS, centering=focus), (0, 0))
     t = tile.resize((w, 1350), Image.LANCZOS)
-    for side, sx in ((0, 1), (x + w, w - 2)):                       # carry the panel colours to the edges
-        strip = t.crop((sx, ph - y0, sx + 1, 1350)).resize((x if side == 0 else 1080 - x - w, 1350 - (ph - y0)))
-        out.paste(strip.convert('RGB'), (side, ph))
+    top = round(RULE[0] * k) + 1                                    # carry the accent line and the panel colours to the edges
+    for side, sx in ((0, 1), (x + w, w - 2)):
+        strip = t.crop((sx, top, sx + 1, 1350)).resize((x if side == 0 else 1080 - x - w, 1350 - top))
+        out.paste(strip.convert('RGB'), (side, y0 + top))
     out.paste(t, (x, y0), t); return out
 
 def grid(paths, out, cols=3, cw=130, gap=2):

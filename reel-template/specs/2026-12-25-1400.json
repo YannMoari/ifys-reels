@@ -1,0 +1,79 @@
+{
+ "mode": "story",
+ "location": "Strasbourg · Bas-Rhin",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1722936264550-c5df87e34afb?fm=jpg&q=88&w=2000",
+  "l1": "Le marché est fermé…",
+  "l2": "mais Noël continue !",
+  "sub": "The market is closed… but Christmas goes on! · Η αγορά έκλεισε… αλλά τα Χριστούγεννα συνεχίζονται!",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-25-strasbourg.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1750544948491-a0e9a5157f64?fm=jpg&q=88&w=2000",
+   "place": "Strasbourg",
+   "text": "Les chalets ont fermé hier soir, le 24 décembre",
+   "sub": "The stalls closed last night, 24 December · Τα περίπτερα έκλεισαν χθες βράδυ"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1701943513802-a8938a33c3a5?fm=jpg&q=88&w=2000",
+   "place": "Dans les rues",
+   "text": "Mais la ville garde ses lumières",
+   "sub": "But the city keeps its lights · Αλλά η πόλη κρατά τα φώτα της",
+   "zone": "top",
+   "expr": {
+    "fr": "les lumières",
+    "say": "lay lew-MYEHR",
+    "en": "the lights",
+    "gr": "τα φώτα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1762961444523-891e4e9cecbd?fm=jpg&q=88&w=2000",
+   "place": "Vieille ville",
+   "text": "On met un manteau et on part se promener",
+   "sub": "Put on a coat and go for a walk · Φόρα παλτό και πάμε βόλτα",
+   "expr": {
+    "fr": "se promener",
+    "say": "suh proh-muh-NAY",
+    "en": "to go for a walk",
+    "gr": "κάνω βόλτα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1782925938310-e41a7ab5f0a4?fm=jpg&q=88&w=2000",
+   "place": "La Petite France",
+   "text": "Des maisons à colombages au bord de l'eau",
+   "sub": "Half-timbered houses along the water · Παλιά σπίτια με ξύλινα δοκάρια δίπλα στο νερό"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1665955090454-010d10a5a136?fm=jpg&q=88&w=2000",
+   "place": "Les Ponts Couverts",
+   "text": "Des tours du Moyen Âge gardent la rivière",
+   "sub": "Medieval towers guard the river · Μεσαιωνικοί πύργοι φυλάνε το ποτάμι"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1609013104802-5c48a4781007?fm=jpg&q=88&w=2000",
+   "place": "Fin de journée",
+   "text": "Et le soir, la flèche se dessine sur le ciel",
+   "sub": "And in the evening, the spire stands out against the sky · Το βράδυ, το βέλος ξεχωρίζει στον ουρανό"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1598710859838-d6b630235c56?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Strasbourg · Alsace",
+  "carnet": "Le Carnet de Strasbourg · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

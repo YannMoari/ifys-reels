@@ -1,0 +1,19 @@
+{
+ "dest": "Strasbourg",
+ "region": "Bas-Rhin · Alsace",
+ "lat": 48.5818,
+ "lon": 7.751,
+ "dept_code": "67",
+ "series": "insolite",
+ "fr": "Tout Strasbourg",
+ "en": "The complete Strasbourg guide",
+ "focus_x": 0.45,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1745058185953-bc569d88e7b0",
+  "https://images.unsplash.com/photo-1609013104802-5c48a4781007",
+  "https://images.unsplash.com/photo-1665955090454-010d10a5a136"
+ ],
+ "photo": "https://images.unsplash.com/photo-1745058185953-bc569d88e7b0",
+ "chosen": "1 – vue aérienne : la flèche unique et toute la vieille ville, reconnaissable en miniature, meilleur score"
+}

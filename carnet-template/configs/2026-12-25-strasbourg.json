@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-25",
+ "dest": "Strasbourg",
+ "cover_spec": "carnet-template/configs/2026-12-25-strasbourg-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1778783668111-e73830c1417b",
+   "license": "Unsplash License",
+   "place": "Venir",
+   "title": "Arriver à Strasbourg",
+   "fr": "« la gare » /lah GAR/",
+   "en": "Paris–Strasbourg takes 1h46 by TGV; the cathedral is about a 15-minute walk from the station",
+   "gr": "Παρίσι–Στρασβούργο 1 ώρα 46΄ με TGV· ο καθεδρικός είναι περίπου 15΄ με τα πόδια από τον σταθμό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/en/venir-a-strasbourg",
+   "sources": [
+    "https://noel.strasbourg.eu/en/venir-a-strasbourg",
+    "https://www.strasbourg.eu/fr/web/ete/venir-se-garer-et-se-deplacer"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1722936264550-c5df87e34afb",
+   "license": "Unsplash License",
+   "place": "25 décembre",
+   "title": "Le jour de Noël",
+   "fr": "« fermé » /fer-MAY/",
+   "en": "the market stalls and the cathedral are closed on 25 Dec; the 30 m tree on place Kléber stays lit until 3 January (music 4–9 pm)",
+   "gr": "25/12: η αγορά και ο καθεδρικός είναι κλειστά· το μεγάλο δέντρο στην place Kléber φωτίζεται έως 3/1",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/bienvenue-dans-la-feerie",
+   "sources": [
+    "https://noel.strasbourg.eu/bienvenue-dans-la-feerie",
+    "https://www.strasbourg.eu/lieu/-/entity/id/686020/la-cathedrale-notre-dame"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1762961444523-891e4e9cecbd",
+   "license": "Unsplash License",
+   "place": "Une journée",
+   "title": "La vieille ville à pied",
+   "fr": "« à pied » /ah PYAY/",
+   "en": "cathedral → Petite France → Ponts Couverts → Vauban Dam terrace → back to place Kléber for the lights",
+   "gr": "καθεδρικός → Petite France → Ponts Couverts → φράγμα Vauban → place Kléber για τα φώτα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visitstrasbourg.fr",
+   "info_url": "https://www.visitstrasbourg.fr/",
+   "sources": [
+    "https://www.visitstrasbourg.fr/",
+    "https://www.strasbourg.eu/lieu/-/entity/id/685998/la-petite-france"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1674422295673-9e6e6b4af1f3",
+   "license": "Unsplash License",
+   "place": "La cathédrale",
+   "title": "Une seule flèche",
+   "fr": "« la flèche » /lah FLESH/",
+   "en": "142 m high, finished in 1439; the tallest building in the world from 1647 to 1874",
+   "gr": "ύψος 142 μ., ολοκληρώθηκε το 1439· το ψηλότερο κτίριο στον κόσμο από το 1647 έως το 1874",
+   "cx": 0.5,
+   "cy": 0.3,
+   "angle": -1,
+   "info_domain": "strasbourg.eu",
+   "info_url": "https://www.strasbourg.eu/lieu/-/entity/id/686020/la-cathedrale-notre-dame",
+   "sources": [
+    "https://www.strasbourg.eu/lieu/-/entity/id/686020/la-cathedrale-notre-dame",
+    "https://en.wikipedia.org/wiki/Strasbourg_Cathedral"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1662898121436-c9dcdb69fba2",
+   "license": "Unsplash License",
+   "place": "La légende",
+   "title": "Le vent du diable",
+   "fr": "« le vent » /luh VAHN/",
+   "en": "legend: the devil rode in on the wind, entered the cathedral and never came out; the wind still waits for him outside",
+   "gr": "θρύλος: ο διάβολος μπήκε στον καθεδρικό και δεν βγήκε ποτέ· ο άνεμος ακόμα τον περιμένει",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "spokus.eu",
+   "info_url": "https://spokus.eu/en/devil-wind-strasbourg-cathedral/",
+   "sources": [
+    "https://spokus.eu/en/devil-wind-strasbourg-cathedral/",
+    "https://www.strasbourg.eu/evenement/-/entity/id/612070451/legendes-traditions-et-croyances-populaires-alsaciennes"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1782925938310-e41a7ab5f0a4",
+   "license": "Unsplash License",
+   "place": "La Petite France",
+   "title": "Au bord de l’eau",
+   "fr": "« le quartier » /luh kar-TYAY/",
+   "en": "the most picturesque district: half-timbered houses, bridges and lanes along the four arms of the river Ill",
+   "gr": "η πιο γραφική συνοικία: παλιά σπίτια, γέφυρες και σοκάκια δίπλα στον ποταμό Ill",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "strasbourg.eu",
+   "info_url": "https://www.strasbourg.eu/lieu/-/entity/id/685998/la-petite-france",
+   "sources": [
+    "https://www.strasbourg.eu/lieu/-/entity/id/685998/la-petite-france"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1665955090454-010d10a5a136",
+   "license": "Unsplash License",
+   "place": "Les Ponts Couverts",
+   "title": "La vue du barrage Vauban",
+   "fr": "« la vue » /lah VEW/",
+   "en": "free rooftop terrace facing the towers; in winter go before 4 pm; tram B or C, stop Musée d’art moderne",
+   "gr": "δωρεάν ταράτσα με θέα στους πύργους· τον χειμώνα πήγαινε πριν τις 16:00",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "strasbourg.eu",
+   "info_url": "https://www.strasbourg.eu/lieu/-/entity/id/685990/grande-ecluse-de-fortification-barrage-vauban",
+   "sources": [
+    "https://www.strasbourg.eu/lieu/-/entity/id/685990/grande-ecluse-de-fortification-barrage-vauban",
+    "https://www.lonelyplanet.fr/poi/strasbourg-petitfrancegrandrueestrasbourgeqj-barrage-vauban"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1509897870075-2479e2a8a668",
+   "license": "Unsplash License",
+   "place": "Dans la cathédrale",
+   "title": "La grande rosace",
+   "fr": "« le vitrail » /luh vee-TRY/",
+   "en": "look up at the rose window; the astronomical clock has its show at 12.30 (film at 12 noon, 2 €), except when the cathedral is closed",
+   "gr": "η μεγάλη ροζέτα· το αστρονομικό ρολόι έχει παράσταση στις 12:30 (2 €), όταν ο ναός είναι ανοιχτός",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "strasbourg.eu",
+   "info_url": "https://www.strasbourg.eu/lieu/-/entity/id/686020",
+   "sources": [
+    "https://www.strasbourg.eu/lieu/-/entity/id/686020",
+    "https://www.strasbourg.eu/lieu/-/entity/id/686020/la-cathedrale-notre-dame"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-25-strasbourg-feed.png",
+   "map_config": "configs/2026-12-25-strasbourg.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1595790599447-887a1d910ba5",
+   "license": "Unsplash License",
+   "place": "La plateforme",
+   "title": "Strasbourg vu d’en haut",
+   "fr": "« en haut » /ahn OH/",
+   "en": "the viewing platform is 66 m up: the Vosges on one side, the Black Forest on the other; 10 €, reduced 6 €; check the hours",
+   "gr": "η πλατφόρμα είναι στα 66 μ.: Βόσγια και Μέλας Δρυμός· 10 €, μειωμένο 6 €",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "strasbourg.eu",
+   "info_url": "https://www.strasbourg.eu/web/strasbourg-int/place/-/entity/sig/983_CUL_134",
+   "sources": [
+    "https://www.strasbourg.eu/web/strasbourg-int/place/-/entity/sig/983_CUL_134"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1580112613591-a4be59e156a5",
+   "license": "Unsplash License",
+   "place": "Place Broglie",
+   "title": "Le Christkindelsmärik",
+   "fr": "« le marché de Noël » /luh mar-SHAY duh noh-EL/",
+   "en": "a Christmas market since 1570; the 2026 edition ran from 27 November to 24 December: plan ahead for next year",
+   "gr": "χριστουγεννιάτικη αγορά από το 1570· το 2026: 27/11–24/12",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/en/dates-et-horaires",
+   "sources": [
+    "https://noel.strasbourg.eu/en/dates-et-horaires",
+    "https://www.festivalenfrance.com/festival/marche-de-noel-de-strasbourg-christkindelsmarik"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1596036978267-c56635f573c9",
+   "license": "Unsplash License",
+   "place": "Église Saint-Paul",
+   "title": "Deux fois UNESCO",
+   "fr": "« le patrimoine » /luh pah-tree-MWAN/",
+   "en": "the old town (Grande-Île) joined the World Heritage list in 1988, the Neustadt district in 2017",
+   "gr": "η παλιά πόλη στην UNESCO από το 1988, η Neustadt από το 2017",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visitstrasbourg.fr",
+   "info_url": "https://www.visitstrasbourg.fr/wp-content/uploads/2022/01/DP03-Strasbourg-nulle-part-ailleurs.pdf",
+   "sources": [
+    "https://www.visitstrasbourg.fr/wp-content/uploads/2022/01/DP03-Strasbourg-nulle-part-ailleurs.pdf"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1638217335700-d39d4753de51",
+   "license": "Unsplash License",
+   "place": "À Noël",
+   "title": "Les bredele",
+   "fr": "« les bredele » /lay BRAY-duh-luh/",
+   "en": "small Alsatian Christmas biscuits in many shapes and flavours, baked at home and given to neighbours",
+   "gr": "μικρά χριστουγεννιάτικα μπισκότα της Αλσατίας, σπιτικά, δώρο στους γείτονες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Bredele",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bredele"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1576665503489-065390b2f490",
+   "license": "Unsplash License",
+   "place": "À la maison",
+   "title": "Les étoiles à la cannelle",
+   "fr": "« la cannelle » /lah kah-NEL/",
+   "en": "for cinnamon stars, bake at 150 °C for 12–15 minutes: they should stay pale; full recipe on the city’s Christmas site",
+   "gr": "αστέρια κανέλας: 150 °C για 12–15΄, να μείνουν ανοιχτόχρωμα· όλη η συνταγή στο site της πόλης",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/en/w/christmas-recipe-zimsterne",
+   "sources": [
+    "https://noel.strasbourg.eu/en/w/christmas-recipe-zimsterne"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1513806562344-c75007ad303f",
+   "license": "Unsplash License",
+   "place": "À rapporter",
+   "title": "Le pain d’épices",
+   "fr": "« le pain d’épices » /luh pan day-PEES/",
+   "en": "spiced honey gingerbread, an Alsatian speciality that travels well: the easiest treat to take home",
+   "gr": "μελόψωμο με μπαχαρικά, σπεσιαλιτέ της Αλσατίας· το πιο εύκολο δώρο για το σπίτι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/en/article/taste-of-christmas-in-alsace/",
+   "sources": [
+    "https://www.france.fr/en/article/taste-of-christmas-in-alsace/",
+    "https://fr.vikidia.org/wiki/Pain_d%27%C3%A9pices"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1609013104802-5c48a4781007",
+   "license": "Unsplash License",
+   "place": "Le conseil IFYS",
+   "title": "En hiver",
+   "fr": "« la nuit tombe tôt » /lah nwee tohm TOH/",
+   "en": "night falls early: see the river and the terrace first, then keep the lights for the evening",
+   "gr": "νυχτώνει νωρίς: πρώτα το ποτάμι και η θέα, μετά τα φώτα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "noel.strasbourg.eu",
+   "info_url": "https://noel.strasbourg.eu/w/lumieres-et-feerie",
+   "sources": [
+    "https://noel.strasbourg.eu/w/lumieres-et-feerie"
+   ]
+  }
+ ]
+}

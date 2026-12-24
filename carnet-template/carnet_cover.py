@@ -35,8 +35,8 @@ def draw(s, photo, W, H, story=False):
     t = T.geo_tile(c); ph = Image.open(photo).convert('RGB'); foc = (s.get('focus_x', .5), s.get('focus_y', .5))
     if min(ph.size) < 1080: T.refuse(c, f'photo too small {ph.size}')
     if not story: return T.feed45(ph, t, foc), 1300
-    im = T.feed45(ph, t, foc, H=H, y0=130); d = ImageDraw.Draw(im); y = 1430
-    y0 = H - 470; d.rounded_rectangle((60, y0, W - 60, H - 90), 36, fill=RED); yy = y0 + 44
+    im = T.feed45(ph, t, foc, H=H, y0=130); d = ImageDraw.Draw(im); y = 1450
+    y0 = H - 436; d.rounded_rectangle((60, y0, W - 60, H - 66), 36, fill=RED); yy = y0 + 44
     for tx, f, col in [("Envie d'en découvrir plus ?", ImageFont.truetype(DMS, 64), 'white'),
                        ("Retrouvez le Carnet complet sur notre profil", M.font('Montserrat.ttf', 34, 'Bold'), 'white'),
                        ("Want more? The full Carnet is on our profile", M.font('Montserrat.ttf', 28, 'SemiBold'), (255, 230, 222)),

@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Strasbourg · Bas-Rhin",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1592842042877-0ef1ed6e11c7?fm=jpg&q=88&w=2000",
+  "l1": "À Strasbourg,",
+  "l2": "le diable a oublié son vent",
+  "sub": "In Strasbourg, the devil forgot his wind · Ο διάβολος ξέχασε τον άνεμό του",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-25-strasbourg.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1745058185953-bc569d88e7b0?fm=jpg&q=88&w=2000",
+   "place": "Strasbourg",
+   "text": "Une cathédrale, une seule flèche : 142 mètres",
+   "sub": "One cathedral, a single spire: 142 metres · Ένας καθεδρικός, ένα μόνο βέλος: 142 μέτρα",
+   "expr": {
+    "fr": "la flèche",
+    "say": "lah FLESH",
+    "en": "the spire",
+    "gr": "το βέλος (του ναού)"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1662898121463-7aaa9c8deda6?fm=jpg&q=88&w=2000",
+   "place": "1647 – 1874",
+   "text": "Pendant 227 ans, c'est l'édifice le plus haut du monde",
+   "sub": "For 227 years, the tallest building in the world · Για 227 χρόνια, το ψηλότερο κτίριο στον κόσμο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1674422295673-9e6e6b4af1f3?fm=jpg&q=88&w=2000",
+   "place": "La légende",
+   "text": "La légende : le diable arrive, à cheval sur le vent",
+   "sub": "The legend: the devil arrives, riding the wind · Ο θρύλος: ο διάβολος φτάνει καβάλα στον άνεμο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1509897870075-2479e2a8a668?fm=jpg&q=88&w=2000",
+   "place": "À l'intérieur",
+   "text": "Curieux, il entre… et ne ressort jamais",
+   "sub": "Curious, he goes in… and never comes out · Μπαίνει μέσα… και δεν ξαναβγαίνει ποτέ"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1662898121436-c9dcdb69fba2?fm=jpg&q=88&w=2000",
+   "place": "Au pied de la façade",
+   "text": "Dehors, le vent l'attend et tourne encore",
+   "sub": "Outside, the wind still waits for him, going round and round · Έξω, ο άνεμος ακόμα τον περιμένει",
+   "expr": {
+    "fr": "il y a du vent",
+    "say": "eel-ee-ah dew VAHN",
+    "en": "it's windy",
+    "gr": "έχει αέρα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1762961444523-891e4e9cecbd?fm=jpg&q=88&w=2000",
+   "place": "Vieille ville",
+   "text": "Ça, c'est vrai : près d'elle, il y a souvent du vent",
+   "sub": "This part is true: it is often windy around it · Αυτό είναι αλήθεια: εδώ φυσάει συχνά"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1722936264550-c5df87e34afb?fm=jpg&q=88&w=2000",
+  "title": "Tu y crois ?",
+  "sub": "Do you believe it? · Το πιστεύεις;",
+  "chip": "Strasbourg · Alsace",
+  "carnet": "Le Carnet de Strasbourg · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

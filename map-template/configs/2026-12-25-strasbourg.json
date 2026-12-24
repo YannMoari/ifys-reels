@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Strasbourg",
+ "lat": 48.5818,
+ "lon": 7.751,
+ "dept_code": "67",
+ "dept_name": "Bas-Rhin",
+ "region": "Grand Est",
+ "facts": [
+  "1h46 from Paris by high-speed train",
+  "On the Rhine, next to Germany"
+ ],
+ "out": "out/2026-12-25-strasbourg"
+}

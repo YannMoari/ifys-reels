@@ -1,0 +1,62 @@
+[
+ {
+  "dest": "Strasbourg",
+  "sub": "Bas-Rhin · Alsace",
+  "lat": 48.5818,
+  "lon": 7.751,
+  "dept_code": "67",
+  "series": "insolite",
+  "fr": "Le vent du diable",
+  "en": "The devil's wind",
+  "photo": "/tmp/s/F-b12.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1592842042877-0ef1ed6e11c7",
+  "licence": "Unsplash License",
+  "out": "covers/2026-12-25-0600.jpg",
+  "focus_y": 0.12
+ },
+ {
+  "dest": "Strasbourg",
+  "sub": "Bas-Rhin · Alsace",
+  "lat": 48.5818,
+  "lon": 7.751,
+  "dept_code": "67",
+  "series": "insolite",
+  "fr": "Noël continue !",
+  "en": "Christmas goes on!",
+  "photo": "/tmp/s/F-a01.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1722936264550-c5df87e34afb",
+  "licence": "Unsplash License",
+  "out": "covers/2026-12-25-1400.jpg",
+  "focus_y": 0.35
+ },
+ {
+  "dest": "Strasbourg",
+  "sub": "Bas-Rhin · Alsace",
+  "lat": 48.5818,
+  "lon": 7.751,
+  "dept_code": "67",
+  "series": "insolite",
+  "fr": "Un sapin|à croquer ?",
+  "en": "A tree you can eat?",
+  "photo": "/tmp/s/F-c11.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1576665503489-065390b2f490",
+  "licence": "Unsplash License",
+  "out": "covers/2026-12-25-1800.jpg",
+  "focus_y": 0.6
+ },
+ {
+  "dest": "Strasbourg",
+  "sub": "Bas-Rhin · Alsace",
+  "lat": 48.5818,
+  "lon": 7.751,
+  "dept_code": "67",
+  "series": "insolite",
+  "slot": "carnet",
+  "fr": "Tout Strasbourg",
+  "en": "The complete Strasbourg guide",
+  "photo": "/tmp/s/F-a02.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1609013104802-5c48a4781007",
+  "licence": "Unsplash License",
+  "out": "covers/2026-12-25-2030.jpg"
+ }
+]

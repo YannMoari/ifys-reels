@@ -1,0 +1,73 @@
+{
+ "mode": "story",
+ "location": "Strasbourg · Bas-Rhin",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1765972085883-5116781753e2?fm=jpg&q=88&w=2000",
+  "l1": "Un sapin…",
+  "l2": "à croquer ?",
+  "sub": "A Christmas tree good enough to eat? · Ένα δέντρο… που τρώγεται;",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2026-12-25-strasbourg.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1701943513802-a8938a33c3a5?fm=jpg&q=88&w=2000",
+   "place": "Strasbourg",
+   "text": "En 1605, on y accroche des pommes et du sucre",
+   "sub": "In 1605, people hang apples and sugar on it · Το 1605 κρεμούν μήλα και ζάχαρη",
+   "zone": "top"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1513806562344-c75007ad303f?fm=jpg&q=88&w=2000",
+   "place": "Plus tard",
+   "text": "Plus tard, on y accroche des biscuits : les bredele",
+   "sub": "Later, biscuits hang on them: bredele · Αργότερα κρεμούν μπισκότα: τα bredele",
+   "expr": {
+    "fr": "les bredele",
+    "say": "lay BRAY-duh-luh",
+    "en": "Alsatian Christmas biscuits",
+    "gr": "χριστουγεννιάτικα μπισκότα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1765451490469-099b47124cdb?fm=jpg&q=88&w=2000",
+   "place": "À la maison",
+   "text": "On étale la pâte et on découpe des formes",
+   "sub": "Roll out the dough and cut out shapes · Ανοίγουμε τη ζύμη και κόβουμε σχήματα",
+   "expr": {
+    "fr": "la pâte",
+    "say": "lah PAHT",
+    "en": "the dough",
+    "gr": "η ζύμη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1576665503489-065390b2f490?fm=jpg&q=88&w=2000",
+   "place": "Au four",
+   "text": "Étoiles, sapins, flocons : ça sent la cannelle",
+   "sub": "Stars, trees, snowflakes: it smells of cinnamon · Αστέρια, δέντρα, νιφάδες: μυρίζει κανέλα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1638217335700-d39d4753de51?fm=jpg&q=88&w=2000",
+   "place": "À partager",
+   "text": "Et on en offre aussi aux voisins",
+   "sub": "And we give some to the neighbours too · Και προσφέρουμε και στους γείτονες"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1607875674501-8ba5e5345910?fm=jpg&q=88&w=2000",
+  "title": "Et chez toi ?",
+  "sub": "What do you bake at home? · Εσύ τι φτιάχνεις;",
+  "chip": "Strasbourg · Alsace",
+  "carnet": "Le Carnet de Strasbourg · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

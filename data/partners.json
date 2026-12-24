@@ -130,6 +130,36 @@
    "ifys_value": "Reel SAVEURS (photos à faire sur place)",
    "status": "identifié",
    "contacted": false
+  },
+  {
+   "name": "Office de tourisme de Strasbourg et sa région",
+   "type": "office de tourisme",
+   "official_site": "https://www.visitstrasbourg.fr",
+   "destination": "strasbourg",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reels patrimoine + Carnet",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Ville de Strasbourg – Strasbourg capitale de Noël",
+   "type": "collectivité",
+   "official_site": "https://noel.strasbourg.eu",
+   "destination": "strasbourg",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Contenus de Noël 2027",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Cathédrale Notre-Dame de Strasbourg",
+   "type": "site culturel",
+   "official_site": "https://www.strasbourg.eu/lieu/-/entity/id/686020/la-cathedrale-notre-dame",
+   "destination": "strasbourg",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel légende + horloge astronomique",
+   "status": "identifié",
+   "contacted": false
   }
  ]
 }

@@ -35,7 +35,7 @@ def check_carnet(cfg_path, outdir=None):
             r = json.load(open(rep))
             for fn, y in r.get('tall', []): E(f'{fn}: texte qui déborde (y={y})')
             c = r.get('cover', {})
-            if c.get('story_text_bottom', 0) > 1920 - 470 - 20: E('Story 20h00: le texte touche le cadre rouge')
+            if c.get('story_text_bottom', 0) > 1920 - 436 - 20: E('Story 20h00: le texte touche le cadre rouge')
         n_files = len(glob.glob(os.path.join(outdir, 'carousel-0900-*.jpg')))
         if n_files != n: E(f'Carnet: {n_files} images rendues pour {n} cartes')
         if not os.path.exists(os.path.join(outdir, 'cover-2000.jpg')): E('Story 20h00: cover-2000.jpg absente')
