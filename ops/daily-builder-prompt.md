@@ -1,5 +1,9 @@
 # Préparation quotidienne IFYS – texte du rappel (version du 21/12 soir : plan validé AVANT production)
 
+> **À LIRE D'ABORD (24/12, décisions de Stephanie) – ceci prime sur le texte de la tâche si elle dit autre chose :**
+> 1. **Vendredi 25/12 est terminé** (Strasbourg, 6 rappels programmés). Ne rien produire ni programmer pour le 25/12, pas de santons, même si le texte de la tâche demande de vérifier sa réponse à ce sujet.
+> 2. **Dimanche 27/12 : Carnet de la semaine 12:00, promo 20:30.** Les heures 20:30 (Carnet) et 21:15 (promo) sont obsolètes : ne pas les recopier dans la tâche du 26/12 à 10:00.
+
 Réactivée le 21/12. Depuis le 21/12 16:00, Stephanie a donné l'AUTONOMIE : plus de validation de routine.
 A. 10:00 : recherche + plan éditorial + revue interne (écrit, envoyé pour information) ;
 B. enchaîner directement : production, contrôle qualité, programmation (RULES-IFYS.md § 3 bis).
