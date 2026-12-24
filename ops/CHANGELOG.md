@@ -1,6 +1,12 @@
 # Journal des changements IFYS
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
+## 24/12/2026
+- ⏳ Couvertures v2 (demande de Stephanie, 24/12) sur la branche `covers-v2` : moteur commun `cover-template/tile.py`, épisodes,
+  Grand Carnet et Story de couverture, quatre séries, Rendez-vous musical. Contrôles ajoutés à `tools/qc.py` ; règles et README mis à jour.
+  À fusionner dans `main` seulement après son accord sur les visuels.
+- Rien de changé : horaires, contenu des Reels, publications programmées, automatisations.
+
 ## 22/12/2026
 - ✅ Règle permanente : mini-carte obligatoire sur toutes les couvertures (cover.py la refuse sans lat/lon/dept_code ; qc.py contrôle).
 - ✅ (accord 07:13) Couverture avec carte pour le promo 21:00 de Colmar ; vidéo, légende, heure inchangées.
