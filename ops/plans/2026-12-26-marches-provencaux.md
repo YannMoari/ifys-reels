@@ -40,3 +40,7 @@ jamais un nom de marché ou de ville (étiquettes « Au marché », « Le mot »
 - La photo d'étal d'Aix et la lavande sont des scènes d'été : le texte ne prétend pas que c'est la saison.
 - Carte : Bouches-du-Rhône (13), épingle sur Aix ; Nice (06) et Moustiers (04) mentionnés comme autres marchés de la région.
 - Les 12 publications précédentes (Dijon, Marais, Strasbourg) : aucun sujet provençal, pas de tapenade/aïoli/savon → pas de répétition.
+
+## Programmé (commit bfcdada, QC PASS)
+06:00 trig_018hz1xzTadSUoQfPjkmGwiz · 09:00 trig_01ETKfwpZPgqkrAK2Ntfik7g · 14:00 trig_01FnDRgrmqVozwbmhZYmd5JJ ·
+18:00 trig_01F1kJW6xCtsVwt31FtTAEqY · 20:00 trig_01LFyyAb8E6orBvctd5bzNkY · 20:30 trig_01NJgERy7M3N83TujkGjdYDs. Ne pas en créer d'autres.
