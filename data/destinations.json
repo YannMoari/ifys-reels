@@ -876,7 +876,12 @@
       "proof": "https://www.instagram.com/reel/DhXuptkAzk8/"
      }
     ],
-    "saveurs": [],
+    "saveurs": [
+     {
+      "name": "Le sapin de 1605 et les bredele",
+      "proof": "https://www.instagram.com/reel/DhYKJ38NcLU/"
+     }
+    ],
     "carnet": [
      {
       "name": "Carnet Strasbourg (17 cartes)",
@@ -887,9 +892,7 @@
    "programmed": {
     "lieux": [],
     "activites": [],
-    "saveurs": [
-     "Le sapin de 1605 et les bredele"
-    ],
+    "saveurs": [],
     "carnet": []
    },
    "identified": [
