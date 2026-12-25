@@ -864,15 +864,18 @@
    "episode": 2,
    "date": "2026-12-25",
    "published": {
-    "lieux": [],
+    "lieux": [
+     {
+      "name": "La cathédrale et le vent du diable (légende)",
+      "proof": "https://www.instagram.com/reel/DhW3vL1TaOh/"
+     }
+    ],
     "activites": [],
     "saveurs": [],
     "carnet": []
    },
    "programmed": {
-    "lieux": [
-     "La cathédrale et le vent du diable (légende)"
-    ],
+    "lieux": [],
     "activites": [
      "Strasbourg après le marché de Noël : lumières, Petite France, Ponts Couverts"
     ],
