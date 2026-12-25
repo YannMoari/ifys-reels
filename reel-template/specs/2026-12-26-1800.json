@@ -1,0 +1,72 @@
+{
+ "mode": "story",
+ "location": "Provence",
+ "series": "AU MARCHÉ",
+ "cards": [
+  {
+   "img": "maps/2026-12-26-provence.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34?fm=jpg&q=88&w=2000",
+  "l1": "La tapenade…",
+  "l2": "ne doit pas son nom à l'olive",
+  "sub": "Tapenade isn't named after the olive · Η ταπενάντ δεν πήρε το όνομά της από την ελιά",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34?fm=jpg&q=88&w=2000",
+   "place": "Le mot",
+   "text": "« Tapéno », en provençal : la câpre",
+   "sub": "“Tapéno” is Provençal for caper · «Tapéno» στα προβηγκιανά: η κάπαρη",
+   "expr": {
+    "fr": "la câpre",
+    "say": "lah KAPR",
+    "en": "the caper",
+    "gr": "η κάπαρη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1692119438718-3166dfaa78af?fm=jpg&q=88&w=2000",
+   "place": "Marseille · 1880",
+   "text": "Selon les chefs provençaux, elle naît à Marseille en 1880",
+   "sub": "According to Provençal chefs, it was born in Marseille in 1880 · Γεννήθηκε στη Μασσαλία το 1880"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?fm=jpg&q=88&w=2000",
+   "place": "L'aïoli",
+   "text": "Aïoli = « ail » + « òli », l'huile en provençal",
+   "sub": "Aioli = garlic + “òli”, Provençal for oil · Αϊολί = σκόρδο + λάδι",
+   "expr": {
+    "fr": "l'ail",
+    "say": "LIE",
+    "en": "garlic",
+    "gr": "το σκόρδο"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1688367258643-62ec6956992e?fm=jpg&q=88&w=2000",
+   "place": "Au marché",
+   "text": "Fromage de chèvre, huile d'olive, miel de lavande…",
+   "sub": "Goat's cheese, olive oil, lavender honey… · Κατσικίσιο τυρί, ελαιόλαδο, μέλι λεβάντας…"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1604200657090-ae45994b2451?fm=jpg&q=88&w=2000",
+   "place": "Aix-en-Provence",
+   "text": "Tomates, aubergines, poivrons : les stars de l'été",
+   "sub": "Tomatoes, aubergines, peppers: the stars of summer · Ντομάτες, μελιτζάνες, πιπεριές: τα αστέρια του καλοκαιριού"
+  }
+ ],
+ "end": {
+  "chip": "Provence",
+  "carnet": "Le Carnet des marchés provençaux · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34?fm=jpg&q=88&w=2000",
+  "title": "Tapenade ou aïoli ?",
+  "sub": "Tapenade or aioli? · Ταπενάντ ή αϊολί;"
+ }
+}

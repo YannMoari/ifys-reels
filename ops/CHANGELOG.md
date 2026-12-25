@@ -1,6 +1,10 @@
 # Journal des changements IFYS
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
+## 25/12/2026 (10:59) — Samedi 26/12 : « Les secrets des marchés provençaux »
+- ✅ Décision de Stephanie : épisode Au marché sur la culture des marchés provençaux, Uzès reste en réserve. 3 Reels, Carnet 16 cartes, Story, promo ; photos libres vérifiées, photos sans lieu vérifié seulement illustratives (jamais étiquetées comme un marché précis). Aucune autre publication modifiée.
+- ✅ promo.py : texte de l'encadré « Conseils pratiques » paramétrable (cons_fr/cons_en) ; par défaut inchangé.
+
 ## 25/12/2026 (10:52) — Samedi 26/12 : Uzès mis en réserve
 - ✅ Décision de Stephanie : pas d'épisode le 26/12. Uzès (recherche, faits, sources, 3 concepts) gardé dans ops/plans/2026-12-26-uzes.md, statut « reserve » dans data/destinations.json, pour un futur samedi avec photos authentiques vérifiées uniquement. Aucune autre publication modifiée.
 

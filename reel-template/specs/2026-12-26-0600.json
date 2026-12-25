@@ -1,0 +1,72 @@
+{
+ "mode": "story",
+ "location": "Provence",
+ "series": "AU MARCHÉ",
+ "cards": [
+  {
+   "img": "maps/2026-12-26-provence.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1604200657090-ae45994b2451?fm=jpg&q=88&w=2000",
+  "l1": "Au marché provençal,",
+  "l2": "tout se passe le matin",
+  "sub": "At a Provençal market, it all happens in the morning · Στην αγορά της Προβηγκίας, όλα γίνονται το πρωί",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1604200657090-ae45994b2451?fm=jpg&q=88&w=2000",
+   "place": "Aix-en-Provence",
+   "text": "Place Richelme : des producteurs tous les matins",
+   "sub": "Place Richelme: local producers every morning · Παραγωγοί κάθε πρωί στην place Richelme",
+   "expr": {
+    "fr": "un étal",
+    "say": "uhn ay-TAL",
+    "en": "a market stall",
+    "gr": "ο πάγκος"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1692119438718-3166dfaa78af?fm=jpg&q=88&w=2000",
+   "place": "Marseille · Vieux-Port",
+   "text": "Au Vieux-Port, le poisson du jour, de 8 h à 13 h",
+   "sub": "At the Old Port, the catch of the day, 8 am to 1 pm · Στο Παλιό Λιμάνι, το ψάρι της ημέρας, 8:00–13:00"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a?fm=jpg&q=88&w=2000",
+   "place": "Nice",
+   "text": "Des savons de toutes les couleurs…",
+   "sub": "Soaps in every colour… · Σαπούνια σε όλα τα χρώματα…"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a?fm=jpg&q=88&w=2000",
+   "place": "Le secret",
+   "text": "Le vrai savon de Marseille : sans colorant ni parfum",
+   "sub": "Real Marseille soap: no colouring, no perfume · Το αληθινό σαπούνι Μασσαλίας: χωρίς χρώμα και άρωμα",
+   "expr": {
+    "fr": "le savon",
+    "say": "luh sa-VOHN",
+    "en": "soap",
+    "gr": "το σαπούνι"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1643790381733-3e7f1265f0b5?fm=jpg&q=88&w=2000",
+   "place": "Moustiers-Sainte-Marie",
+   "text": "La lavande séchée : un bouquet qui sent l'été",
+   "sub": "Dried lavender: a bunch that smells of summer · Αποξηραμένη λεβάντα: μυρίζει καλοκαίρι"
+  }
+ ],
+ "end": {
+  "chip": "Provence",
+  "carnet": "Le Carnet des marchés provençaux · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1735653279088-c906bb6dc362?fm=jpg&q=88&w=2000",
+  "title": "Ton marché préféré ?",
+  "sub": "Your favourite market? · Η αγαπημένη σου αγορά;"
+ }
+}

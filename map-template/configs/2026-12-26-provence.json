@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Provence",
+ "lat": 43.5263,
+ "lon": 5.4454,
+ "dept_code": "13",
+ "dept_name": "Bouches-du-Rhône",
+ "region": "Provence-Alpes-Côte d'Azur",
+ "facts": [
+  "Aix-en-Provence, Marseille, Nice: markets every morning",
+  "Olives, lavender, garlic, goat's cheese"
+ ],
+ "out": "out/2026-12-26-provence"
+}

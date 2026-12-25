@@ -214,8 +214,8 @@ def main(spec_path, out):
     cons_box = Image.new("RGBA", (960, 250), (0, 0, 0, 0))
     ImageDraw.Draw(cons_box).rounded_rectangle((0, 0, 959, 249), 36, fill=NAVY + (245,))
     cons_box.alpha_composite(text_layer([("CONSEILS PRATIQUES", XB(40), GOLD, 12),
-                                         ("Adresses · accès · prix · horaires · balade en 1 jour", SEMI(36), "white", 8),
-                                         ("Addresses, access, prices · Διευθύνσεις, πρόσβαση, τιμές", MED(30), (207, 201, 191), 0)], 880), (40, 36))
+                                         (spec.get("cons_fr", "Adresses · accès · prix · horaires · balade en 1 jour"), SEMI(36), "white", 8),
+                                         (spec.get("cons_en", "Addresses, access, prices · Διευθύνσεις, πρόσβαση, τιμές"), MED(30), (207, 201, 191), 0)], 880), (40, 36))
 
     map_full = cover(carte, W, H, 0.3) if carte.width / carte.height < 0.7 else None
     map_card = None if map_full else card_shadow(carte.resize((940, int(940 * carte.height / carte.width)), Image.LANCZOS), 0)

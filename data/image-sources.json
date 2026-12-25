@@ -1178,6 +1178,109 @@
    "used_in": [
     "carnet-template/configs/2026-12-25-strasbourg.json"
    ]
+  },
+  "https://images.unsplash.com/photo-1688367258643-62ec6956992e": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1688367258643-62ec6956992e?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-1800.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json",
+    "covers/2026-12-26-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1604200657090-ae45994b2451": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1604200657090-ae45994b2451?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-1800.json",
+    "reel-template/specs/2026-12-26-0600.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux-cover.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json",
+    "covers/2026-12-26-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-1800.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1692119438718-3166dfaa78af": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1692119438718-3166dfaa78af?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-1800.json",
+    "reel-template/specs/2026-12-26-0600.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1736248991844-41a19c74e01a": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-0600.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux-cover.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json",
+    "covers/2026-12-26-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1643790381733-3e7f1265f0b5": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1643790381733-3e7f1265f0b5?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1400.json",
+    "reel-template/specs/2026-12-26-0600.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux-cover.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1759480830490-8d04304c2c34": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-1800.json",
+    "carnet-template/configs/2026-12-26-marches-provencaux.json",
+    "covers/2026-12-26-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1735653279088-c906bb6dc362": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1735653279088-c906bb6dc362?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-26-0600.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1739280581982-927c7854e2f1": {
+   "date": "2026-12-26",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1739280581982-927c7854e2f1",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-26-marches-provencaux.json"
+   ]
   }
  }
 }

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-26",
+ "loc": "Provence · Les marchés",
+ "title_l1": "Les marchés",
+ "title_l2": "provençaux",
+ "carnet_label": "Marchés provençaux",
+ "hero": "/tmp/d26/a2.jpg",
+ "hero_focus_y": 0.55,
+ "cards": {
+  "lieux": [
+   "../stories/2026-12-26/carousel-0900-04.jpg",
+   "../stories/2026-12-26/carousel-0900-06.jpg"
+  ],
+  "activites": [
+   "../stories/2026-12-26/carousel-0900-09.jpg",
+   "../stories/2026-12-26/carousel-0900-10.jpg"
+  ],
+  "saveurs": [
+   "../stories/2026-12-26/carousel-0900-11.jpg",
+   "../stories/2026-12-26/carousel-0900-12.jpg"
+  ],
+  "conseils": "../stories/2026-12-26/carousel-0900-02.jpg",
+  "carte": "../stories/2026-12-26/carousel-0900-08.jpg",
+  "grid_cover": "../stories/2026-12-26/carousel-0900-01.jpg"
+ },
+ "cons_fr": "Horaires · lieux · 5 phrases · produits",
+ "cons_en": "Opening times, places, phrases · Ωράρια, μέρη, φράσεις"
+}

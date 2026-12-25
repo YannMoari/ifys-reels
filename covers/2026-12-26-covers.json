@@ -1,0 +1,62 @@
+[
+ {
+  "dest": "Provence",
+  "sub": "Les marchés provençaux",
+  "lat": 43.5263,
+  "lon": 5.4454,
+  "dept_code": "13",
+  "series": "marche",
+  "licence": "Unsplash License",
+  "fr": "Les secrets|du marché",
+  "en": "Secrets of a Provençal market",
+  "photo": "/tmp/d26/a2.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1604200657090-ae45994b2451",
+  "out": "covers/2026-12-26-0600.jpg",
+  "focus_y": 0.55
+ },
+ {
+  "dest": "Provence",
+  "sub": "Les marchés provençaux",
+  "lat": 43.5263,
+  "lon": 5.4454,
+  "dept_code": "13",
+  "series": "marche",
+  "licence": "Unsplash License",
+  "fr": "5 phrases|au marché",
+  "en": "5 phrases for the market",
+  "photo": "/tmp/d26/a1.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1688367258643-62ec6956992e",
+  "out": "covers/2026-12-26-1400.jpg",
+  "focus_y": 0.5
+ },
+ {
+  "dest": "Provence",
+  "sub": "Les marchés provençaux",
+  "lat": 43.5263,
+  "lon": 5.4454,
+  "dept_code": "13",
+  "series": "marche",
+  "licence": "Unsplash License",
+  "fr": "Le secret de|la tapenade",
+  "en": "The secret of tapenade",
+  "photo": "/tmp/d26/a5.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34",
+  "out": "covers/2026-12-26-1800.jpg",
+  "focus_y": 0.5
+ },
+ {
+  "dest": "Provence",
+  "sub": "Les marchés provençaux",
+  "lat": 43.5263,
+  "lon": 5.4454,
+  "dept_code": "13",
+  "series": "marche",
+  "licence": "Unsplash License",
+  "slot": "carnet",
+  "fr": "Les marchés|provençaux",
+  "en": "The complete Provençal market guide",
+  "photo": "/tmp/d26/a3.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a",
+  "out": "covers/2026-12-26-2030.jpg"
+ }
+]

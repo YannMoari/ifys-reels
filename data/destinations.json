@@ -910,6 +910,17 @@
    "series": "marche",
    "status": "reserve",
    "note": "Réservé (Stephanie 25/12 10:52) : pas le 26/12 ; futur samedi seulement avec photos authentiques vérifiées. Plan : ops/plans/2026-12-26-uzes.md"
+  },
+  {
+   "id": "marches-provencaux",
+   "dest": "Les marchés provençaux (Aix, Marseille, Nice)",
+   "dept": "Bouches-du-Rhône (13)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "series": "marche",
+   "episode": 1,
+   "date": "2026-12-26",
+   "status": "programme",
+   "note": "Remplace Uzès (réserve). Plan : ops/plans/2026-12-26-marches-provencaux.md"
   }
  ]
 }

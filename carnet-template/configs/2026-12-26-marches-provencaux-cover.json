@@ -1,0 +1,19 @@
+{
+ "dest": "Provence",
+ "region": "Les marchés provençaux",
+ "lat": 43.5263,
+ "lon": 5.4454,
+ "dept_code": "13",
+ "series": "marche",
+ "fr": "Les marchés provençaux",
+ "en": "The complete Provençal market guide",
+ "focus_x": 0.5,
+ "focus_y": 0.55,
+ "candidates": [
+  "https://images.unsplash.com/photo-1604200657090-ae45994b2451",
+  "https://images.unsplash.com/photo-1736248991844-41a19c74e01a",
+  "https://images.unsplash.com/photo-1643790381733-3e7f1265f0b5"
+ ],
+ "photo": "https://images.unsplash.com/photo-1604200657090-ae45994b2451",
+ "chosen": "1 – étal d'Aix-en-Provence (lieu vérifié), le plus lisible et le plus « marché provençal » ; savons et lavande gardés pour l'intérieur"
+}

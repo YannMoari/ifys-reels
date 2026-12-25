@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-26",
+ "dest": "Les marchés provençaux",
+ "cover_spec": "carnet-template/configs/2026-12-26-marches-provencaux-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1604200657090-ae45994b2451",
+   "license": "Unsplash License",
+   "place": "Le matin",
+   "title": "Venir tôt",
+   "fr": "« le matin » /luh ma-TAN/",
+   "en": "Provençal food markets are morning affairs: most stalls pack up around 1 pm",
+   "gr": "Οι αγορές της Προβηγκίας είναι πρωινές: οι περισσότεροι πάγκοι μαζεύουν γύρω στη 13:00",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "provence-alpes-cotedazur.com",
+   "info_url": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/place-richelme-aix-en-provence-fr-5374086/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/place-richelme-aix-en-provence-fr-5374086/",
+    "https://marseille-tourisme.com/en/discover-marseille/traditions/fish-market-marseille",
+    "https://www.explorenicecotedazur.com/en/info/marche-aux-fruits-legumes-et-maree-du-cours-saleya-en"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1688367258643-62ec6956992e",
+   "license": "Unsplash License",
+   "place": "Au marché",
+   "title": "Les mots du marché",
+   "fr": "« un étal » /uhn ay-TAL/",
+   "en": "un étal = a stall · le marchand = the seller · goûter = to taste · une botte = a bunch",
+   "gr": "un étal = πάγκος · le marchand = πωλητής · goûter = δοκιμάζω · une botte = ματσάκι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://fr.wiktionary.org/wiki/étal",
+    "https://fr.wiktionary.org/wiki/goûter"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1604200657090-ae45994b2451",
+   "license": "Unsplash License",
+   "place": "Aix-en-Provence",
+   "title": "Place Richelme",
+   "fr": "« le producteur » /luh pro-dük-TUR/",
+   "en": "local producers every day, 8 am–12:30 pm; on Tue, Thu and Sat a bigger market fills other squares too",
+   "gr": "Τοπικοί παραγωγοί κάθε μέρα, 8:00–12:30· Τρίτη, Πέμπτη, Σάββατο μεγαλύτερη αγορά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "provence-alpes-cotedazur.com",
+   "info_url": "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/place-richelme-aix-en-provence-fr-5374086/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/place-richelme-aix-en-provence-fr-5374086/",
+    "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1696764817457-3e3bc6a842f8",
+   "license": "Unsplash License",
+   "place": "Aix-en-Provence",
+   "title": "Le grand jour : le samedi",
+   "fr": "« le samedi » /luh sam-DEE/",
+   "en": "besides the daily place Richelme market, a bigger market fills more squares on Tuesday, Thursday and Saturday mornings",
+   "gr": "Εκτός από την καθημερινή αγορά, Τρίτη, Πέμπτη και Σάββατο πρωί η αγορά απλώνεται σε περισσότερες πλατείες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "provence-alpes-cotedazur.com",
+   "info_url": "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/le-marche-aux-fruits-et-legumes-daix-en-provence-aix-en-provence-fr-2877271/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/que-faire/sortir/toutes-les-sorties/le-marche-aux-fruits-et-legumes-daix-en-provence-aix-en-provence-fr-2877271/",
+    "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1692119438718-3166dfaa78af",
+   "license": "Unsplash License",
+   "place": "Marseille",
+   "title": "Le marché aux poissons",
+   "fr": "« le poisson » /luh pwa-SOHN/",
+   "en": "Vieux-Port, quai de la Fraternité: about ten stalls every morning, 8 am–1 pm, fish sold straight from the boats",
+   "gr": "Παλιό Λιμάνι: περίπου δέκα πάγκοι κάθε πρωί, 8:00–13:00, ψάρια κατευθείαν από τις βάρκες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "marseille-tourisme.com",
+   "info_url": "https://marseille-tourisme.com/en/discover-marseille/traditions/fish-market-marseille",
+   "sources": [
+    "https://marseille-tourisme.com/en/discover-marseille/traditions/fish-market-marseille"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1739280581982-927c7854e2f1",
+   "license": "Unsplash License",
+   "place": "Nice",
+   "title": "Le cours Saleya",
+   "fr": "« les fleurs » /lay FLUR/",
+   "en": "fruit, vegetables and fish Tue–Sun, 6 am–1:30 pm; flower market Tue–Sun; antiques on Mondays",
+   "gr": "Φρούτα, λαχανικά, ψάρια Τρίτη–Κυριακή 6:00–13:30· λουλούδια· παλιά πράγματα τη Δευτέρα",
+   "cx": 0.5,
+   "cy": 0.4,
+   "angle": 1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/en/info/marche-aux-fruits-legumes-et-maree-du-cours-saleya-en",
+   "sources": [
+    "https://www.explorenicecotedazur.com/en/info/marche-aux-fruits-legumes-et-maree-du-cours-saleya-en",
+    "https://explorenicecotedazur.com/en/news/nocturnal-market-on-cours-saleya"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-26-provence-feed.png",
+   "map_config": "configs/2026-12-26-provence.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383",
+   "license": "Unsplash License",
+   "place": "Le défi",
+   "title": "5 phrases à oser",
+   "fr": "« C'est combien ? » /say kohm-BYAN/",
+   "en": "Qu'est-ce que je vous mets ? · Je peux goûter ? · Une tête d'ail, s'il vous plaît · C'est combien, le kilo ? · C'est tout, merci !",
+   "gr": "Τι να σας βάλω; · Μπορώ να δοκιμάσω; · Ένα κεφάλι σκόρδο · Πόσο το κιλό; · Αυτά, ευχαριστώ!",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://fr.wiktionary.org/wiki/goûter",
+    "https://fr.wiktionary.org/wiki/tête_d’ail"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a",
+   "license": "Unsplash License",
+   "place": "Le quiz",
+   "title": "« Et avec ceci ? »",
+   "fr": "« Et avec ceci ? » /ay a-vek suh-SEE/",
+   "en": "the seller's classic question – literally “and with this?”: it means “anything else?”",
+   "gr": "Η κλασική ερώτηση του πωλητή: «και με αυτό;» = «κάτι άλλο;»",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://fr.wiktionary.org/wiki/ceci"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1759480830490-8d04304c2c34",
+   "license": "Unsplash License",
+   "place": "La tapenade",
+   "title": "Un nom de câpre",
+   "fr": "« la câpre » /lah KAPR/",
+   "en": "the name comes from Provençal “tapéno”, the caper; Provençal chefs date it to 1880, at La Maison Dorée in Marseille",
+   "gr": "Το όνομα από το προβηγκιανό «tapéno», η κάπαρη· Μασσαλία, 1880, κατά τους Προβηγκιανούς σεφ",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Tapenade",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tapenade",
+    "https://www.etymonline.com/fr/word/tapenade"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383",
+   "license": "Unsplash License",
+   "place": "L'aïoli",
+   "title": "Ail + huile",
+   "fr": "« l'ail » /LIE/",
+   "en": "aïoli = “ail” + “òli” (oil): for purists, just garlic and olive oil pounded in a mortar",
+   "gr": "αϊολί = σκόρδο + λάδι: για τους αυστηρούς, μόνο σκόρδο και ελαιόλαδο στο γουδί",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "marseille-tourisme.com",
+   "info_url": "https://www.marseille-tourisme.com/decouvrez-marseille/specialitees-culinaires-marseillaises/laioli/",
+   "sources": [
+    "https://www.marseille-tourisme.com/decouvrez-marseille/specialitees-culinaires-marseillaises/laioli/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1688367258643-62ec6956992e",
+   "license": "Unsplash License",
+   "place": "Les produits",
+   "title": "Les trésors des producteurs",
+   "fr": "« le fromage de chèvre » /fro-MAZH duh SHEVR/",
+   "en": "goat's cheese from the Luberon or Haute-Provence, olive oil from the Alpilles, lavender honey, garlic braids",
+   "gr": "Κατσικίσιο τυρί, ελαιόλαδο των Alpilles, μέλι λεβάντας, πλεξούδες σκόρδου",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "provence-alpes-cotedazur.com",
+   "info_url": "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1735653279088-c906bb6dc362",
+   "license": "Unsplash License",
+   "place": "Les produits",
+   "title": "Le miel de lavande",
+   "fr": "« le miel » /luh MYEL/",
+   "en": "lavender and garrigue honey: among the producers' treasures on the markets of Aix",
+   "gr": "Μέλι λεβάντας και θυμαριού: ανάμεσα στους θησαυρούς των παραγωγών στο Αιξ",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "provence-alpes-cotedazur.com",
+   "info_url": "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/",
+   "sources": [
+    "https://provence-alpes-cotedazur.com/decouvrir/villes/bouches-du-rhone/aix-en-provence/marches/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1736248991844-41a19c74e01a",
+   "license": "Unsplash License",
+   "place": "Savon de Marseille",
+   "title": "Le vrai ou le faux ?",
+   "fr": "« le savon » /luh sa-VOHN/",
+   "en": "the name is not protected: look for the logo of the Union des Professionnels du Savon de Marseille; coloured, perfumed soaps are not the real thing",
+   "gr": "Το όνομα δεν προστατεύεται: ψάξε το λογότυπο της ένωσης παραγωγών· τα χρωματιστά, αρωματικά δεν είναι γνήσια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "marseille-tourisme.com",
+   "info_url": "https://marseille-tourisme.com/en/discover/marseille-soap",
+   "sources": [
+    "https://marseille-tourisme.com/en/discover/marseille-soap"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1643790381733-3e7f1265f0b5",
+   "license": "Unsplash License",
+   "place": "Moustiers-Sainte-Marie",
+   "title": "La lavande séchée",
+   "fr": "« la lavande » /lah la-VAHND/",
+   "en": "dried lavender bunches for sale – the scent of summer all year round",
+   "gr": "Μάτσα αποξηραμένης λεβάντας: το άρωμα του καλοκαιριού όλο τον χρόνο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://unsplash.com/photos/a-display-of-dried-lavenders-on-a-wooden-shelf-9e3tkN7ajOk"
+   ]
+  }
+ ]
+}
