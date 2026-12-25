@@ -669,6 +669,24 @@
    "id": "1536695892840860_122110558245579472",
    "url": "https://www.facebook.com/reel/3565773783600954",
    "status": "published"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "20:00",
+   "dest": "strasbourg",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18114489158635565",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "20:00",
+   "dest": "strasbourg",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "1438488301448285",
+   "status": "published"
   }
  ]
 }
