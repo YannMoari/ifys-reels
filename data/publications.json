@@ -687,6 +687,26 @@
    "platform": "facebook",
    "id": "1438488301448285",
    "status": "published"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "20:30",
+   "dest": "strasbourg",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18126502690988388",
+   "url": "https://www.instagram.com/reel/DhYbUjEAIVU/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-25",
+   "slot": "20:30",
+   "dest": "strasbourg",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122110600203579472",
+   "url": "https://www.facebook.com/reel/1735960924899075",
+   "status": "published"
   }
  ]
 }
