@@ -870,7 +870,12 @@
       "proof": "https://www.instagram.com/reel/DhW3vL1TaOh/"
      }
     ],
-    "activites": [],
+    "activites": [
+     {
+      "name": "Strasbourg après le marché de Noël : lumières, Petite France, Ponts Couverts",
+      "proof": "https://www.instagram.com/reel/DhXuptkAzk8/"
+     }
+    ],
     "saveurs": [],
     "carnet": [
      {
@@ -881,9 +886,7 @@
    },
    "programmed": {
     "lieux": [],
-    "activites": [
-     "Strasbourg après le marché de Noël : lumières, Petite France, Ponts Couverts"
-    ],
+    "activites": [],
     "saveurs": [
      "Le sapin de 1605 et les bredele"
     ],
