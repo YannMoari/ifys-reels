@@ -901,6 +901,15 @@
      "note": "aucune photo libre vérifiée : texte seulement"
     }
    ]
+  },
+  {
+   "id": "uzes",
+   "dest": "Uzès – place aux Herbes",
+   "dept": "Gard (30)",
+   "region": "Occitanie",
+   "series": "marche",
+   "status": "reserve",
+   "note": "Réservé (Stephanie 25/12 10:52) : pas le 26/12 ; futur samedi seulement avec photos authentiques vérifiées. Plan : ops/plans/2026-12-26-uzes.md"
   }
  ]
 }

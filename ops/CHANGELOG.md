@@ -1,6 +1,9 @@
 # Journal des changements IFYS
 Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
+## 25/12/2026 (10:52) — Samedi 26/12 : Uzès mis en réserve
+- ✅ Décision de Stephanie : pas d'épisode le 26/12. Uzès (recherche, faits, sources, 3 concepts) gardé dans ops/plans/2026-12-26-uzes.md, statut « reserve » dans data/destinations.json, pour un futur samedi avec photos authentiques vérifiées uniquement. Aucune autre publication modifiée.
+
 ## 24/12/2026 (13:50) — Vendredi 25/12 : Strasbourg remplace les santons
 - Décision de Stephanie (12:47) : santons mis en réserve (visuels non vérifiables). Épisode « Strasbourg, le vent du diable » produit, contrôle qualité PASS, version e6dfdd61.
 - 6 rappels créés pour le 25/12 : 06:00 trig_017XqcJMz8iJUgxWjDLMDtpj · 09:00 trig_019KrAUH2KCFxJ4S8nVjmXAJ · 14:00 trig_019R2RQFCMzE9HN6x6BRtGAD · 18:00 trig_016XkAvDyFe7QPNMQE3oqGgv · 20:00 trig_014TLFk8GmuxHGGv8CSwenph · 20:30 trig_01PVPb4doggLzkkiy8t6Qg6G. Ne pas en créer d'autres.
