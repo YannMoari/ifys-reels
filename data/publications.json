@@ -787,6 +787,24 @@
    "id": "1536695892840860_122110940757579472",
    "url": "https://www.facebook.com/reel/1959098885075238",
    "status": "published"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "20:00",
+   "dest": "marches-provencaux",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18491655736117260",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "20:00",
+   "dest": "marches-provencaux",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "1710912860816514",
+   "status": "published"
   }
  ]
 }
