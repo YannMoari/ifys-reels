@@ -129,7 +129,7 @@ def header(d, L, fr, en_gr):
     text_c(d, (L['W'] / 2, L['head'] + 58), en_gr, font('NotoSans.ttf', 32, 'Regular'), rgb(GREY))
 
 def footer(d, L):
-    text_c(d, (L['W'] / 2, L['foot']), 'IFYS · French Institute Nicosia · @ifys_nicosia',
+    text_c(d, (L['W'] / 2, L['foot']), '@ifys_nicosia',
            font('Montserrat.ttf', 26, 'SemiBold'), rgb(NAVY, 170))
 
 def bullets(d, L, y, facts, size=36, gap=56):

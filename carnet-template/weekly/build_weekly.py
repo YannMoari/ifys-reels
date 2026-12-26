@@ -37,7 +37,7 @@ def main(spec_path, out):
     ctext(d, 150, 'Le Carnet', ImageFont.truetype(DMS, 104), CREAM)
     ctext(d, 262, 'de la semaine', ImageFont.truetype(DMS, 104), GOLD)
     ctext(d, 390, s['label'], fira('SemiBold', 34), (220, 214, 235))
-    ctext(d, 436, 'This week in France · Η εβδομάδα στη Γαλλία', fira('Regular', 28), (180, 176, 200))
+    ctext(d, 436, 'This week in France', fira('Regular', 28), (180, 176, 200))
     tw, th, gap = 270, 337, 36; x0 = (W - 3 * tw - 2 * gap) // 2; y0 = 505
     for i, dd in enumerate(days[:6]):
         t = Image.open(os.path.join(base, dd['img'])).convert('RGB').resize((tw, th))
@@ -47,7 +47,7 @@ def main(spec_path, out):
         while d.textlength(lab, font=f) > tw and f.size > 16: f = fira('SemiBold', f.size - 1)
         d.text((x + (tw - d.textlength(lab, font=f)) / 2, y + th + 12), lab, font=f, fill=CREAM)
     mm = mini_map([tuple(x['latlon']) for x in days if 'latlon' in x]); im.paste(mm, (W - 230, 22), mm)
-    ctext(d, H - 58, 'Glisse → · Swipe → · Σύρε →', fira('SemiBold', 30), GOLD)
+    ctext(d, H - 58, 'Glisse → · Swipe →', fira('SemiBold', 30), GOLD)
     im.save(os.path.join(out, 'weekly-01.jpg'), quality=92)
     for i, dd in enumerate(days):
         Image.open(os.path.join(base, dd['img'])).convert('RGB').save(os.path.join(out, f'weekly-{i+2:02d}.jpg'), quality=92)

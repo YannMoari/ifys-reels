@@ -70,11 +70,12 @@ def plate(d, s):
     d.rectangle((x + 149, y + 20, x + 162, y2 - 20), fill=accent(s))
     n = fit(d, s['dest'], SERIF, 92, 544, 46)
     if not n: refuse(s, f"destination « {s['dest']} » too long for the plate")
-    d.text((x + 176, y + 66), s['dest'], font=SERIF(n), fill=WHITE, anchor='lm')
+    d.text((x + 176, y + (50 if '|' in s['sub'] else 66)), s['dest'], font=SERIF(n), fill=WHITE, anchor='lm')
     big = 50 if s.get('series') == 'quartier' else 40          # Thursday: city on line 1, neighbourhood on line 2
-    n = fit(d, s['sub'].upper(), XB, big, 548, 32)
-    if not n: refuse(s, f"« {s['sub']} » too long for the plate")
-    d.text((x + 178, y + 141), s['sub'].upper(), font=XB(n), fill=CREAM, anchor='lm')
+    ls = s['sub'].upper().split('|')                            # « | » = second line, for long « département ·|région »
+    n = min(fit(d, l, XB, big if len(ls) == 1 else 34, 548, 32) or 0 for l in ls)
+    if not n or len(ls) > 2: refuse(s, f"« {s['sub']} » too long for the plate")
+    for l, yy in zip(ls, [141] if len(ls) == 1 else [121, 156]): d.text((x + 178, y + yy), l, font=XB(n), fill=CREAM, anchor='lm')
     if s.get('series'):
         t = SERIES[s['series']]; f = XB(42); w = d.textlength(t, font=f)
         d.rounded_rectangle((x, y2 + 14, x + w + 52, y2 + 90), radius=12, fill=RED)
