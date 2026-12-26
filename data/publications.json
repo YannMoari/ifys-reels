@@ -805,6 +805,26 @@
    "platform": "facebook",
    "id": "1710912860816514",
    "status": "published"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "20:30",
+   "dest": "marches-provencaux",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "17919237981484115",
+   "url": "https://www.instagram.com/reel/DhbADUsT3e6/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-26",
+   "slot": "20:30",
+   "dest": "marches-provencaux",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122110991823579472",
+   "url": "https://www.facebook.com/reel/1876364463712571",
+   "status": "published"
   }
  ]
 }
