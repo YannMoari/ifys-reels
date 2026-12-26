@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-27",
+ "label": "Du lundi 21 au samedi 26 décembre",
+ "days": [
+  {
+   "day": "Lun 21",
+   "dest": "Carcassonne",
+   "img": "../../stories/2026-12-21/carousel-0900-01.jpg",
+   "latlon": [
+    43.2066,
+    2.3631
+   ]
+  },
+  {
+   "day": "Mar 22",
+   "dest": "Colmar",
+   "img": "../../stories/2026-12-22/carousel-0900-01.jpg",
+   "latlon": [
+    48.0794,
+    7.3585
+   ]
+  },
+  {
+   "day": "Mer 23",
+   "dest": "Dijon",
+   "img": "../../stories/2026-12-23/carousel-0900-01.jpg",
+   "latlon": [
+    47.322,
+    5.0415
+   ]
+  },
+  {
+   "day": "Jeu 24",
+   "dest": "Le Marais",
+   "img": "../../stories/2026-12-24/carousel-0900-01.jpg",
+   "latlon": [
+    48.8556,
+    2.3655
+   ]
+  },
+  {
+   "day": "Ven 25",
+   "dest": "Strasbourg",
+   "img": "../../stories/2026-12-25/carousel-0900-01.jpg",
+   "latlon": [
+    48.5818,
+    7.751
+   ]
+  },
+  {
+   "day": "Sam 26",
+   "dest": "Provence",
+   "img": "../../stories/2026-12-26/carousel-0900-01.jpg",
+   "latlon": [
+    43.5263,
+    5.4454
+   ]
+  }
+ ]
+}

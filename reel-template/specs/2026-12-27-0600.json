@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Chamonix",
+ "series": "EN FAMILLE",
+ "cards": [
+  {
+   "img": "maps/2026-12-27-chamonix.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2?fm=jpg&q=88&w=2000",
+  "l1": "Un glacier…",
+  "l2": "en petit train ?",
+  "sub": "A glacier… by little train? · Ένας παγετώνας… με τρενάκι;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f?fm=jpg&q=88&w=2000",
+   "place": "Chamonix-Mont-Blanc",
+   "text": "Au pied du mont Blanc, une ville de montagne en hiver",
+   "sub": "At the foot of Mont Blanc, a mountain town in winter · Στους πρόποδες του Λευκού Όρους",
+   "expr": {
+    "fr": "la montagne",
+    "say": "lah mohn-TAN-yuh",
+    "en": "the mountain",
+    "gr": "το βουνό"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2?fm=jpg&q=88&w=2000",
+   "place": "Montenvers",
+   "text": "Le train du Montenvers : 20 minutes pour monter à 1 913 m",
+   "sub": "The Montenvers train: 20 minutes up to 1,913 m · 20 λεπτά ως τα 1.913 μ.",
+   "expr": {
+    "fr": "à crémaillère",
+    "say": "ah kray-ma-YER",
+    "en": "rack-and-pinion",
+    "gr": "οδοντωτός"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299?fm=jpg&q=88&w=2000",
+   "place": "La Mer de Glace",
+   "text": "Le plus grand glacier de France",
+   "sub": "The largest glacier in France · Ο μεγαλύτερος παγετώνας της Γαλλίας",
+   "expr": {
+    "fr": "le glacier",
+    "say": "luh gla-SYAY",
+    "en": "the glacier",
+    "gr": "ο παγετώνας"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22?fm=jpg&q=88&w=2000",
+   "place": "Aiguille du Midi",
+   "text": "À 3 842 m, le monde blanc de la haute montagne",
+   "sub": "At 3,842 m, the white world of the high mountains · Στα 3.842 μ., ο λευκός κόσμος"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1740070097382-739a90189550?fm=jpg&q=88&w=2000",
+   "place": "Chamonix",
+   "text": "Et partout, des chalets dans la neige",
+   "sub": "And everywhere, chalets in the snow · Και παντού σαλέ στο χιόνι"
+  }
+ ],
+ "end": {
+  "chip": "Chamonix",
+  "carnet": "Le Carnet de Chamonix en famille · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1740481527030-8de9883234d4?fm=jpg&q=88&w=2000",
+  "title": "Train, glacier ou sommet ?",
+  "sub": "Train, glacier or summit? · Τρένο, παγετώνας ή κορυφή;"
+ }
+}

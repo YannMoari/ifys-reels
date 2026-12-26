@@ -1281,6 +1281,109 @@
    "used_in": [
     "carnet-template/configs/2026-12-26-marches-provencaux.json"
    ]
+  },
+  "https://images.unsplash.com/photo-1704455675786-c591fc5156a2": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "reel-template/specs/2026-12-27-1400.json",
+    "carnet-template/configs/2026-12-27-chamonix.json",
+    "carnet-template/configs/2026-12-27-chamonix-cover.json",
+    "covers/2026-12-27-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "reel-template/specs/2026-12-27-1400.json",
+    "reel-template/specs/2026-12-27-1800.json",
+    "carnet-template/configs/2026-12-27-chamonix.json",
+    "carnet-template/configs/2026-12-27-chamonix-cover.json",
+    "covers/2026-12-27-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1572247398288-ff1ae9015299": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "reel-template/specs/2026-12-27-1400.json",
+    "carnet-template/configs/2026-12-27-chamonix.json",
+    "carnet-template/configs/2026-12-27-chamonix-cover.json",
+    "covers/2026-12-27-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "reel-template/specs/2026-12-27-1400.json",
+    "carnet-template/configs/2026-12-27-chamonix.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1740070097382-739a90189550": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1740070097382-739a90189550?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "reel-template/specs/2026-12-27-1400.json",
+    "reel-template/specs/2026-12-27-1800.json",
+    "carnet-template/configs/2026-12-27-chamonix.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1740481527030-8de9883234d4": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1740481527030-8de9883234d4?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-0600.json",
+    "carnet-template/configs/2026-12-27-chamonix.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1767798426108-215be29507cc": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1767798426108-215be29507cc?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-1400.json",
+    "carnet-template/configs/2026-12-27-chamonix.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-27-1800.json",
+    "carnet-template/configs/2026-12-27-chamonix.json",
+    "covers/2026-12-27-covers.json"
+   ]
+  },
+  "https://unsplash.com/photos/a-small-wooden-building-sitting-in-the-middle-of-a-snow-covered-field-JpJzc_yO1QQ": {
+   "date": "2026-12-27",
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/a-small-wooden-building-sitting-in-the-middle-of-a-snow-covered-field-JpJzc_yO1QQ",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-27-chamonix.json"
+   ]
   }
  }
 }

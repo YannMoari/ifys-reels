@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Chamonix",
+ "series": "EN FAMILLE",
+ "cards": [
+  {
+   "img": "maps/2026-12-27-chamonix.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1767798426108-215be29507cc?fm=jpg&q=88&w=2000",
+  "l1": "Pas besoin de skier",
+  "l2": "pour s'amuser en famille",
+  "sub": "No need to ski to have fun as a family · Δεν χρειάζεται σκι για να διασκεδάσεις",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2?fm=jpg&q=88&w=2000",
+   "place": "Montenvers",
+   "text": "En hiver, le train monte tous les jours, de 10 h à 16 h 30",
+   "sub": "In winter the train runs daily, 10 am–4:30 pm (weather permitting) · Κάθε μέρα, 10:00–16:30",
+   "expr": {
+    "fr": "le billet",
+    "say": "luh bee-YAY",
+    "en": "the ticket",
+    "gr": "το εισιτήριο"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299?fm=jpg&q=88&w=2000",
+   "place": "La Mer de Glace",
+   "text": "En 1946, on creuse la première grotte dans le glacier",
+   "sub": "In 1946, the first cave was dug into the glacier · Το 1946 σκάβεται η πρώτη σπηλιά στον παγετώνα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1767798426108-215be29507cc?fm=jpg&q=88&w=2000",
+   "place": "La luge",
+   "text": "Une luge, une pente douce… et c'est parti !",
+   "sub": "A sledge, a gentle slope… and off you go! · Ένα έλκηθρο, μια ήπια πλαγιά… πάμε!",
+   "expr": {
+    "fr": "la luge",
+    "say": "lah LÜZH",
+    "en": "the sledge",
+    "gr": "το έλκηθρο"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f?fm=jpg&q=88&w=2000",
+   "place": "Chamonix",
+   "text": "Le soir, balade dans le centre illuminé",
+   "sub": "In the evening, a stroll through the lit-up centre · Το βράδυ, βόλτα στο φωτισμένο κέντρο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22?fm=jpg&q=88&w=2000",
+   "place": "Aiguille du Midi",
+   "text": "Pour les plus grands : le téléphérique jusqu'à 3 842 m",
+   "sub": "For older kids: the cable car up to 3,842 m · Για τους μεγαλύτερους: τελεφερίκ ως τα 3.842 μ.",
+   "expr": {
+    "fr": "le téléphérique",
+    "say": "tay-lay-fay-REEK",
+    "en": "the cable car",
+    "gr": "το τελεφερίκ"
+   }
+  }
+ ],
+ "end": {
+  "chip": "Chamonix",
+  "carnet": "Le Carnet de Chamonix en famille · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1740070097382-739a90189550?fm=jpg&q=88&w=2000",
+  "title": "Et toi, tu choisis quoi ?",
+  "sub": "Sledge, train or cable car? What do you pick? · Έλκηθρο, τρένο ή τελεφερίκ; Τι διαλέγεις;"
+ }
+}

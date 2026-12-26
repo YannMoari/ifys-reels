@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-27",
+ "dest": "Chamonix-Mont-Blanc",
+ "cover_spec": "carnet-template/configs/2026-12-27-chamonix-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22",
+   "license": "Unsplash License",
+   "place": "Sans skis",
+   "title": "Pas besoin de skier",
+   "fr": "« le piéton » /luh pyay-TOHN/",
+   "en": "many lifts are open to pedestrians in winter: Aiguille du Midi, the Montenvers train, Brévent, Flégère",
+   "gr": "Πολλά λιφτ είναι ανοιχτά και για πεζούς: Aiguille du Midi, τρένο Montenvers, Brévent",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "guide-ski.fr",
+   "info_url": "https://guide-ski.fr/?p=10825",
+   "sources": [
+    "https://guide-ski.fr/?p=10825"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f",
+   "license": "Unsplash License",
+   "place": "Chamonix",
+   "title": "En ville",
+   "fr": "« la patinoire » /lah pa-tee-NWAR/",
+   "en": "an outdoor ice rink on place du Mont-Blanc, facing the peaks; a covered Olympic rink (60 × 30 m) at the Richard Bozon centre",
+   "gr": "Υπαίθριο παγοδρόμιο στην place du Mont-Blanc· σκεπαστό ολυμπιακό στο Richard Bozon",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "seechamonix.com",
+   "info_url": "https://www.seechamonix.com/events/event-outdoor-ice-skating-rink-756606",
+   "sources": [
+    "https://www.seechamonix.com/events/event-outdoor-ice-skating-rink-756606",
+    "https://en.chamonix.com/adapted-activities/r-bozon-ice-rink"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2",
+   "license": "Unsplash License",
+   "place": "Montenvers",
+   "title": "Montenvers, 1 913 m",
+   "fr": "« à crémaillère » /ah kray-ma-YER/",
+   "en": "inaugurated in 1910: 5.1 km and about 20 minutes from Chamonix up to 1,913 m",
+   "gr": "Εγκαίνια το 1910: 5,1 χλμ., περίπου 20 λεπτά, ως τα 1.913 μ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chamonix.com",
+   "info_url": "https://en.chamonix.com/chamonix-mont-blanc-valley/key-attractions/montenvers-mer-de-glace",
+   "sources": [
+    "https://en.chamonix.com/chamonix-mont-blanc-valley/key-attractions/montenvers-mer-de-glace",
+    "https://en.chamonix.com/objet_touristique/1596"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299",
+   "license": "Unsplash License",
+   "place": "La Mer de Glace",
+   "title": "Le plus grand glacier de France",
+   "fr": "« le glacier » /luh gla-SYAY/",
+   "en": "its level today is comparable to the Middle Ages; the first ice cave was dug into it in 1946",
+   "gr": "Η στάθμη του σήμερα θυμίζει τον Μεσαίωνα· η πρώτη σπηλιά σκάφτηκε το 1946",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chamonix.com",
+   "info_url": "https://en.chamonix.com/our-inspirations/montenvers-past-present-and-future",
+   "sources": [
+    "https://en.chamonix.com/our-inspirations/montenvers-past-present-and-future"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1740481527030-8de9883234d4",
+   "license": "Unsplash License",
+   "place": "Les Drus",
+   "title": "La vue du Montenvers",
+   "fr": "« le sommet » /luh so-MAY/",
+   "en": "from Montenvers: the Mer de Glace, the Drus and the Grandes Jorasses in one panorama",
+   "gr": "Από το Montenvers: Mer de Glace, Drus και Grandes Jorasses σε ένα πανόραμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chamonix.com",
+   "info_url": "https://en.chamonix.com/objet_touristique/1596",
+   "sources": [
+    "https://en.chamonix.com/objet_touristique/1596"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1516452151280-5aad8c38ec22",
+   "license": "Unsplash License",
+   "place": "Aiguille du Midi",
+   "title": "3 842 m",
+   "fr": "« l'altitude » /lal-tee-TÜD/",
+   "en": "the cable car climbs to 3,842 m; reopening for winter was announced for 19 December",
+   "gr": "Το τελεφερίκ ανεβαίνει στα 3.842 μ.· η χειμερινή επαναλειτουργία ανακοινώθηκε για τις 19/12",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chamonix.net",
+   "info_url": "https://www.chamonix.net/francais/actualite/stations-de-ski-pourraient-ouvrir-des-l28-novembre-2026",
+   "sources": [
+    "https://guide-ski.fr/?p=10825",
+    "https://www.chamonix.net/francais/actualite/stations-de-ski-pourraient-ouvrir-des-l28-novembre-2026"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1740070097382-739a90189550",
+   "license": "Unsplash License",
+   "place": "Chamonix",
+   "title": "Le chalet",
+   "fr": "« le chalet » /luh sha-LAY/",
+   "en": "wooden mountain houses in the snow: the image of the Alps in winter",
+   "gr": "Ξύλινα ορεινά σπίτια στο χιόνι: η εικόνα των Άλπεων τον χειμώνα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://unsplash.com/photos/a-small-wooden-building-sitting-in-the-middle-of-a-snow-covered-field-JpJzc_yO1QQ"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-27-chamonix-feed.png",
+   "map_config": "configs/2026-12-27-chamonix.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2",
+   "license": "Unsplash License",
+   "place": "Montenvers",
+   "title": "Le train en hiver",
+   "fr": "« le billet » /luh bee-YAY/",
+   "en": "from 5 Dec 2026 to 12 Mar 2027, daily 10 am–4:30 pm, weather permitting; allow 2 to 3 hours for the visit",
+   "gr": "5/12/2026–12/3/2027, κάθε μέρα 10:00–16:30, αν το επιτρέπει ο καιρός· 2–3 ώρες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chamonix.com",
+   "info_url": "https://en.chamonix.com/activities/practical-information-about-the-lifts/mer-de-glace-et-train-du-montenvers",
+   "sources": [
+    "https://en.chamonix.com/activities/practical-information-about-the-lifts/mer-de-glace-et-train-du-montenvers",
+    "https://en.chamonix.com/objet_touristique/1596"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1767798426108-215be29507cc",
+   "license": "Unsplash License",
+   "place": "La luge",
+   "title": "Une luge et une pente",
+   "fr": "« la luge » /lah LÜZH/",
+   "en": "the valley's beginner areas are well suited to families; sledges are sold in the town's sports shops",
+   "gr": "Οι περιοχές για αρχάριους ταιριάζουν σε οικογένειες· έλκηθρα πωλούνται στα αθλητικά καταστήματα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chamonix.com",
+   "info_url": "https://en.chamonix.com/node/247",
+   "sources": [
+    "https://en.chamonix.com/node/247",
+    "https://www.chamonix.net/francais/loisirs/activites-pour-enfants/ski"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f",
+   "license": "Unsplash License",
+   "place": "Chamonix",
+   "title": "Le soir",
+   "fr": "« se promener » /suh prom-NAY/",
+   "en": "after a day outdoors, a stroll through the lit-up town centre",
+   "gr": "Μετά από μια μέρα έξω, βόλτα στο φωτισμένο κέντρο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f (Unsplash, lieu indiqué : Chamonix)"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8",
+   "license": "Unsplash License",
+   "place": "La fondue",
+   "title": "Fondre",
+   "fr": "« fondre » /FOHN-druh/",
+   "en": "the name comes from the verb fondre, “to melt”; Savoyard fondue often mixes Comté, Beaufort and a local cheese",
+   "gr": "Από το ρήμα fondre, «λιώνω»· κοντέ, μποφόρ και ένα τοπικό τυρί",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "francetoday.com",
+   "info_url": "https://francetoday.com/food-drink/recipes/fondue_savoyarde/",
+   "sources": [
+    "https://francetoday.com/food-drink/recipes/fondue_savoyarde/",
+    "https://en.wikipedia.org/wiki/Fondue"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8",
+   "license": "Unsplash License",
+   "place": "Le caquelon",
+   "title": "Un pot pour tous",
+   "fr": "« le caquelon » /luh kak-LOHN/",
+   "en": "everyone dips into one communal pot, kept warm on a small burner",
+   "gr": "Όλοι βουτάνε στο ίδιο σκεύος, πάνω σε μικρό γκαζάκι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Fondue",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fondue"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8",
+   "license": "Unsplash License",
+   "place": "La tradition",
+   "title": "Le pain tombé",
+   "fr": "« tremper » /trahm-PAY/",
+   "en": "tradition says that if your bread falls into the pot, you pay a forfeit",
+   "gr": "Η παράδοση λέει: αν σου πέσει το ψωμί, πληρώνεις «πρόστιμο»",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "nationalgeographic.com",
+   "info_url": "https://www.nationalgeographic.com/travel/article/paid-content-swiss-fondue-how-to",
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/paid-content-swiss-fondue-how-to"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f",
+   "license": "Unsplash License",
+   "place": "Au restaurant",
+   "title": "Fondue, raclette, tartiflette",
+   "fr": "« le reblochon » /luh ruh-blo-SHOHN/",
+   "en": "the cheese classics of Savoyard restaurants in Chamonix; tartiflette in its modern form only reached ski-resort menus in the 1980s",
+   "gr": "Τα κλασικά πιάτα με τυρί των σαβοΐκών εστιατορίων· η ταρτιφλέτ μπήκε στα μενού τη δεκαετία του 1980",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "seechamonix.com",
+   "info_url": "https://www.seechamonix.com/produce/guide/cheeses-24016",
+   "sources": [
+    "https://www.seechamonix.com/produce/guide/cheeses-24016",
+    "https://en.wikipedia.org/wiki/Tartiflette",
+    "https://chamonixallyear.com/?p=2173254"
+   ]
+  }
+ ]
+}

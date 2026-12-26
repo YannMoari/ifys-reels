@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Chamonix",
+ "series": "EN FAMILLE",
+ "cards": [
+  {
+   "img": "maps/2026-12-27-chamonix.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+  "l1": "Ton pain tombe",
+  "l2": "dans la fondue ?",
+  "sub": "Your bread falls into the fondue? Tradition says: forfeit! · Έπεσε το ψωμί σου; Πληρώνεις!",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+   "place": "La fondue",
+   "text": "« Fondue » vient du verbe « fondre »",
+   "sub": "“Fondue” comes from “fondre”, to melt · Από το ρήμα «fondre», λιώνω",
+   "expr": {
+    "fr": "fondre",
+    "say": "FOHN-druh",
+    "en": "to melt",
+    "gr": "λιώνω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+   "place": "Les fromages",
+   "text": "Savoyarde : comté, beaufort… et un fromage local",
+   "sub": "Savoyard style: Comté, Beaufort… and a local cheese · Κοντέ, μποφόρ… και ένα τοπικό τυρί",
+   "expr": {
+    "fr": "le fromage",
+    "say": "luh fro-MAZH",
+    "en": "cheese",
+    "gr": "το τυρί"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+   "place": "Le caquelon",
+   "text": "Un seul caquelon, au milieu de la table, pour tout le monde",
+   "sub": "One pot in the middle of the table, for everyone · Ένα σκεύος για όλους",
+   "expr": {
+    "fr": "le caquelon",
+    "say": "luh kak-LOHN",
+    "en": "the fondue pot",
+    "gr": "το σκεύος της φοντί"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1740070097382-739a90189550?fm=jpg&q=88&w=2000",
+   "place": "Chamonix",
+   "text": "Le repas parfait après une journée dans la neige",
+   "sub": "The perfect meal after a day in the snow · Το τέλειο γεύμα μετά το χιόνι"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f?fm=jpg&q=88&w=2000",
+   "place": "Chamonix",
+   "text": "Et la tartiflette ? Elle arrive dans les stations… dans les années 1980",
+   "sub": "And tartiflette? It reached ski-resort menus… in the 1980s · Η ταρτιφλέτ; Στη δεκαετία του 1980"
+  }
+ ],
+ "end": {
+  "chip": "Chamonix",
+  "carnet": "Le Carnet de Chamonix en famille · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8?fm=jpg&q=88&w=2000",
+  "title": "Tu trempes quoi en premier ?",
+  "sub": "What do you dip first? · Τι βουτάς πρώτα;"
+ }
+}

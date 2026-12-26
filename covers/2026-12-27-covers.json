@@ -1,0 +1,62 @@
+[
+ {
+  "dest": "Chamonix",
+  "sub": "Mont-Blanc en famille",
+  "lat": 45.9237,
+  "lon": 6.8694,
+  "dept_code": "74",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "Montenvers|1 913 m",
+  "en": "Up to the glacier viewpoint",
+  "photo": "/tmp/d27/mont.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1704455675786-c591fc5156a2",
+  "out": "covers/2026-12-27-0600.jpg",
+  "focus_y": 0.5
+ },
+ {
+  "dest": "Chamonix",
+  "sub": "Mont-Blanc en famille",
+  "lat": 45.9237,
+  "lon": 6.8694,
+  "dept_code": "74",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "Chamonix|sans skis",
+  "en": "Family fun without skis",
+  "photo": "/tmp/d27/clock.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f",
+  "out": "covers/2026-12-27-1400.jpg",
+  "focus_y": 0.5
+ },
+ {
+  "dest": "Chamonix",
+  "sub": "Mont-Blanc en famille",
+  "lat": 45.9237,
+  "lon": 6.8694,
+  "dept_code": "74",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "Le secret de|la fondue",
+  "en": "The secret of fondue",
+  "photo": "/tmp/d27/food.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1630257574313-9bacc3c521d8",
+  "out": "covers/2026-12-27-1800.jpg",
+  "focus_y": 0.45
+ },
+ {
+  "dest": "Chamonix",
+  "sub": "Mont-Blanc en famille",
+  "lat": 45.9237,
+  "lon": 6.8694,
+  "dept_code": "74",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "slot": "carnet",
+  "fr": "Chamonix|en famille",
+  "en": "The complete family guide",
+  "photo": "/tmp/d27/mdg.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299",
+  "out": "covers/2026-12-27-2030.jpg"
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Chamonix-Mont-Blanc",
+ "lat": 45.9237,
+ "lon": 6.8694,
+ "dept_code": "74",
+ "dept_name": "Haute-Savoie",
+ "region": "Auvergne-Rhône-Alpes",
+ "facts": [
+  "At the foot of Mont Blanc",
+  "Montenvers train: 1,913 m · Aiguille du Midi: 3,842 m"
+ ],
+ "out": "out/2026-12-27-chamonix"
+}

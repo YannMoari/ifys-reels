@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-27",
+ "loc": "Chamonix · Haute-Savoie",
+ "title_l1": "Chamonix",
+ "title_l2": "en famille",
+ "carnet_label": "Chamonix en famille",
+ "hero": "/tmp/d27/mdg.jpg",
+ "hero_focus_y": 0.5,
+ "cards": {
+  "lieux": [
+   "../stories/2026-12-27/carousel-0900-04.jpg",
+   "../stories/2026-12-27/carousel-0900-05.jpg"
+  ],
+  "activites": [
+   "../stories/2026-12-27/carousel-0900-10.jpg",
+   "../stories/2026-12-27/carousel-0900-11.jpg"
+  ],
+  "saveurs": [
+   "../stories/2026-12-27/carousel-0900-13.jpg",
+   "../stories/2026-12-27/carousel-0900-15.jpg"
+  ],
+  "conseils": "../stories/2026-12-27/carousel-0900-02.jpg",
+  "carte": "../stories/2026-12-27/carousel-0900-09.jpg",
+  "grid_cover": "../stories/2026-12-27/carousel-0900-01.jpg"
+ },
+ "cons_fr": "Sans skis · horaires du train · patinoire",
+ "cons_en": "No skis, train times, ice rink · Χωρίς σκι, ωράρια, παγοδρόμιο"
+}

@@ -941,6 +941,17 @@
      }
     ]
    }
+  },
+  {
+   "id": "chamonix",
+   "name": "Chamonix-Mont-Blanc",
+   "dept": "Haute-Savoie (74)",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.9237,
+   "lon": 6.8694,
+   "date": "2026-12-27",
+   "series": "famille",
+   "status": "produit"
   }
  ]
 }

@@ -38,3 +38,7 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - ⏳ Le Reel 06:00 du 22/12 et les publications antérieures gardent « 📷 Unsplash » (déjà publiés ; non modifiés).
 - ✅ Cartes « Où sommes-nous ? » : silhouette de Chypre et comparaisons « Cyprus » retirées pour les prochains contenus (mapcard.py). Rien de déjà publié ou programmé n'est modifié.
 - ✅ 21:00 promo Colmar publié avec la couverture carte (accord 07:13).
+
+## 26/12 (builder) — Dimanche 27/12 produit
+- FAIT : Chamonix-Mont-Blanc EN FAMILLE (3 Reels, Grand Carnet 16 cartes, Story, promo) + premier « Carnet de la semaine » (12:00, 8 slides, nouveau script carnet-template/weekly/build_weekly.py). Plan : ops/plans/2026-12-27-chamonix.md.
+- Horaires RULES § 2 inchangés. Aucune autre publication modifiée.

@@ -1,0 +1,19 @@
+{
+ "dest": "Chamonix",
+ "region": "Mont-Blanc en famille",
+ "lat": 45.9237,
+ "lon": 6.8694,
+ "dept_code": "74",
+ "series": "famille",
+ "fr": "Chamonix en famille",
+ "en": "The complete family guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1572247398288-ff1ae9015299",
+  "https://images.unsplash.com/photo-1689861086072-9a2c8a0edc8f",
+  "https://images.unsplash.com/photo-1704455675786-c591fc5156a2"
+ ],
+ "photo": "https://images.unsplash.com/photo-1572247398288-ff1ae9015299",
+ "chosen": "1 – la Mer de Glace (lieu vérifié), l'image la plus forte ; centre-ville et Drus gardés pour l'intérieur"
+}
