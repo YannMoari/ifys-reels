@@ -46,3 +46,4 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 ## 27/12 (builder) — Lundi 28/12 produit : Bordeaux & alentours
 - FAIT : 3 Reels, Grand Carnet 16 cartes, Story, promo. SAVEURS = vignoble (canelé/huîtres écartés faute de photo vérifiable). Plan : ops/plans/2026-12-28-bordeaux.md.
 - 27/12 : les rappels du dimanche pointaient vers f137d9a (avant les corrections approuvées c592b23) ; 06:00 et 09:00 publiés en ancienne version ; 12:00 publié en version corrigée ; 14:00–20:30 publieront depuis c592b23.
+- ⚠️ ERREUR 27/12 : le « Carnet de la semaine » a été publié vers 10:05 (heure de Chypre) au lieu de 12:00 — j'ai lu l'heure du conteneur comme UTC. Publication non retirée (aucune action sans accord de Stephanie). Le registre porte le créneau 12:00 ; heure réelle ≈ 10:05. Leçon : toujours prendre l'heure via mcp current_time / le champ "now" du serveur, jamais `date` seul.
