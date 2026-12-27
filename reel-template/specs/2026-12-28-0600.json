@@ -21,7 +21,7 @@
   {
    "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31?fm=jpg&q=88&w=2000",
    "place": "Place de la Bourse",
-   "text": "Le miroir d'eau : 3 450 m² et 2 cm d'eau",
+   "text": "Le miroir d'eau : 3 450 m² et 2 cm d'eau",
    "sub": "The water mirror: 3,450 m² and 2 cm of water · 3.450 m² και 2 εκ. νερό",
    "expr": {
     "fr": "le miroir",
@@ -34,13 +34,7 @@
    "img": "https://images.unsplash.com/photo-1632485904512-39fa2b0571e3?fm=jpg&q=88&w=2000",
    "place": "Bordeaux",
    "text": "Le vieux Bordeaux, classé à l'UNESCO depuis 2007",
-   "sub": "Old Bordeaux, UNESCO World Heritage since 2007 · Μνημείο UNESCO από το 2007",
-   "expr": {
-    "fr": "la ville",
-    "say": "lah VEEL",
-    "en": "the city",
-    "gr": "η πόλη"
-   }
+   "sub": "Old Bordeaux, UNESCO World Heritage since 2007 · Μνημείο UNESCO από το 2007"
   },
   {
    "img": "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8?fm=jpg&q=88&w=2000",
