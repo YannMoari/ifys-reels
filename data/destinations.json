@@ -963,7 +963,15 @@
    "lon": 6.8694,
    "date": "2026-12-27",
    "series": "famille",
-   "status": "produit"
+   "status": "produit",
+   "published": {
+    "lieux": [
+     {
+      "name": "Un glacier en petit train",
+      "proof": "https://www.instagram.com/reel/DhcBUJ5umsB/"
+     }
+    ]
+   }
   }
  ]
 }
