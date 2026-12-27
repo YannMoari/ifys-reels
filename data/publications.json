@@ -865,6 +865,26 @@
    "id": "1536695892840860_122111148849579472",
    "url": "https://www.facebook.com/1536695892840860/posts/122111148849579472",
    "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "12:00",
+   "dest": "chamonix",
+   "cat": "carnet-semaine",
+   "platform": "instagram",
+   "id": "17999421285096938",
+   "url": "https://www.instagram.com/p/DhcdbnLG_7N/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "12:00",
+   "dest": "chamonix",
+   "cat": "carnet-semaine",
+   "platform": "facebook",
+   "id": "1536695892840860_122111163555579472",
+   "url": "https://www.facebook.com/1536695892840860/posts/122111163555579472",
+   "status": "published"
   }
  ]
 }
