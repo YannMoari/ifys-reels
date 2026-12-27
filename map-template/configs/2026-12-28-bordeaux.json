@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Bordeaux",
+ "lat": 44.8378,
+ "lon": -0.5792,
+ "dept_code": "33",
+ "dept_name": "Gironde",
+ "region": "Nouvelle-Aquitaine",
+ "facts": [
+  "Port de la Lune: UNESCO since 2007",
+  "Nearby: Saint-Émilion and the Dune du Pilat"
+ ],
+ "out": "out/2026-12-28-bordeaux"
+}

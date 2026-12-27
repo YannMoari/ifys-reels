@@ -1384,6 +1384,174 @@
    "used_in": [
     "carnet-template/configs/2026-12-27-chamonix.json"
    ]
+  },
+  "https://images.unsplash.com/photo-1673117351413-fa67dfd31fd3": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1673117351413-fa67dfd31fd3?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json",
+    "covers/2026-12-28-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "reel-template/specs/2026-12-28-0600.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1699969108966-3fbf68748a31": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "reel-template/specs/2026-12-28-0600.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json",
+    "carnet-template/configs/2026-12-28-bordeaux-cover.json",
+    "covers/2026-12-28-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1478100006428-308e7720aa2f": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1478100006428-308e7720aa2f?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "reel-template/specs/2026-12-28-1800.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "reel-template/specs/2026-12-28-1800.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json",
+    "carnet-template/configs/2026-12-28-bordeaux-cover.json",
+    "covers/2026-12-28-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1511184221395-6e69abb59a6a": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1511184221395-6e69abb59a6a?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1400.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1632485904512-39fa2b0571e3": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1632485904512-39fa2b0571e3?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-0600.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-0600.json",
+    "reel-template/specs/2026-12-28-1800.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1682789175262-332475af66e8": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1682789175262-332475af66e8?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-0600.json",
+    "reel-template/specs/2026-12-28-1800.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-0600.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json",
+    "carnet-template/configs/2026-12-28-bordeaux-cover.json",
+    "covers/2026-12-28-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1682789203881-8582c80007b4": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1682789203881-8582c80007b4?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-28-1800.json",
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1714769889043-71ffadb3f507": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1714769889043-71ffadb3f507",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://unsplash.com/photos/a-tall-building-with-a-clock-on-its-side-JeBdYMXDnjs": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/a-tall-building-with-a-clock-on-its-side-JeBdYMXDnjs",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://unsplash.com/photos/7rNwc1iK0eI": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/7rNwc1iK0eI",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1719410093035-d819dc27dc43": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1719410093035-d819dc27dc43",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
+  },
+  "https://unsplash.com/photos/O7sZKw3e050": {
+   "date": "2026-12-28",
+   "source": "Unsplash",
+   "url": "https://unsplash.com/photos/O7sZKw3e050",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "carnet-template/configs/2026-12-28-bordeaux.json"
+   ]
   }
  }
 }

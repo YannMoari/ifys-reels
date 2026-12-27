@@ -1,0 +1,84 @@
+{
+ "mode": "story",
+ "location": "Bordeaux",
+ "series": "BORDEAUX · GIRONDE",
+ "cards": [
+  {
+   "img": "maps/2026-12-28-bordeaux.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1673117351413-fa67dfd31fd3?fm=jpg&q=88&w=2000",
+  "l1": "Grimper",
+  "l2": "100 m de sable ?",
+  "sub": "Climb 100 m of sand? · Να σκαρφαλώσεις 100 μ. άμμο;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1673117351413-fa67dfd31fd3?fm=jpg&q=88&w=2000",
+   "place": "Dune du Pilat",
+   "text": "L'hiver, pas d'escalier : on monte dans le sable",
+   "sub": "In winter, no stairs: you climb in the sand · Τον χειμώνα, χωρίς σκάλα",
+   "expr": {
+    "fr": "grimper",
+    "say": "gran-PAY",
+    "en": "to climb",
+    "gr": "σκαρφαλώνω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b?fm=jpg&q=88&w=2000",
+   "place": "Dune du Pilat",
+   "text": "Le vent pousse la dune vers la forêt : 1 à 5 m par an",
+   "sub": "The wind pushes the dune towards the forest: 1–5 m a year · 1–5 μ. τον χρόνο",
+   "expr": {
+    "fr": "le vent",
+    "say": "luh VAHN",
+    "en": "the wind",
+    "gr": "ο άνεμος"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31?fm=jpg&q=88&w=2000",
+   "place": "Place de la Bourse",
+   "text": "D'avril à octobre, le miroir d'eau fait du brouillard",
+   "sub": "From April to October, the water mirror makes mist · Από Απρίλιο ως Οκτώβριο, ομίχλη",
+   "expr": {
+    "fr": "le brouillard",
+    "say": "luh broo-YAR",
+    "en": "the mist",
+    "gr": "η ομίχλη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1478100006428-308e7720aa2f?fm=jpg&q=88&w=2000",
+   "place": "La Cité du Vin",
+   "text": "Au belvédère, du jus de raisin pour les enfants",
+   "sub": "At the top, grape juice for the children · Χυμός σταφυλιού για τα παιδιά",
+   "expr": {
+    "fr": "le jus de raisin",
+    "say": "luh zhü duh ray-ZAN",
+    "en": "grape juice",
+    "gr": "ο χυμός σταφυλιού"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55?fm=jpg&q=88&w=2000",
+   "place": "Saint-Émilion",
+   "text": "Et une balade entre les vignes",
+   "sub": "And a walk among the vines · Και μια βόλτα στα αμπέλια"
+  }
+ ],
+ "end": {
+  "chip": "Bordeaux",
+  "carnet": "Le Carnet de Bordeaux · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1511184221395-6e69abb59a6a?fm=jpg&q=88&w=2000",
+  "title": "Et toi, tu choisis quoi ?",
+  "sub": "Dune, museum or vines? · Αμμόλοφος, μουσείο ή αμπέλια;"
+ }
+}

@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-28",
+ "dest": "Bordeaux",
+ "cover_spec": "carnet-template/configs/2026-12-28-bordeaux-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1632485904512-39fa2b0571e3",
+   "license": "Unsplash License",
+   "place": "Bordeaux",
+   "title": "Patrimoine mondial",
+   "fr": "« le patrimoine » /luh pa-tree-MWAN/",
+   "en": "Bordeaux, Port de la Lune, has been on the UNESCO World Heritage List since 2007",
+   "gr": "Το Μπορντό είναι στον κατάλογο της UNESCO από το 2007",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "bordeaux.fr",
+   "info_url": "https://www.bordeaux.fr/bordeaux-port-de-la-lune-patrimoine-mondial-de-lunesco",
+   "sources": [
+    "https://www.bordeaux.fr/bordeaux-port-de-la-lune-patrimoine-mondial-de-lunesco"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31",
+   "license": "Unsplash License",
+   "place": "Le miroir d'eau",
+   "title": "Quelle saison ?",
+   "fr": "« la saison » /lah say-ZOHN/",
+   "en": "the water mirror runs from April to October; in winter, come for the façades at night",
+   "gr": "Ο καθρέφτης νερού λειτουργεί Απρίλιο–Οκτώβριο· τον χειμώνα, οι προσόψεις τη νύχτα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Miroir_d%27eau",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Miroir_d%27eau",
+    "https://artsandculture.google.com/entity/m011x58ly"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31",
+   "license": "Unsplash License",
+   "place": "Place de la Bourse",
+   "title": "1729–1755",
+   "fr": "« la place » /lah PLASS/",
+   "en": "the former place Royale, built from 1729 to 1755 and designed by Ange-Jacques Gabriel",
+   "gr": "Η παλιά βασιλική πλατεία, χτισμένη 1729–1755",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lonelyplanet.fr",
+   "info_url": "https://www.lonelyplanet.fr/destinations/france/bordeaux/que-faire/la-place-de-la-bourse-et-le-miroir-deau",
+   "sources": [
+    "https://www.lonelyplanet.fr/destinations/france/bordeaux/que-faire/la-place-de-la-bourse-et-le-miroir-deau"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8",
+   "license": "Unsplash License",
+   "place": "La Cité du Vin",
+   "title": "Depuis 2016",
+   "fr": "« le musée » /luh mew-ZAY/",
+   "en": "a museum entirely about wine, opened on 1 June 2016 in the Bacalan district",
+   "gr": "Μουσείο αφιερωμένο στο κρασί, από την 1η Ιουνίου 2016",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/en/article/visit-cite-vin-bordeaux/",
+   "sources": [
+    "https://www.france.fr/en/article/visit-cite-vin-bordeaux/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1682789175262-332475af66e8",
+   "license": "Unsplash License",
+   "place": "Saint-Émilion",
+   "title": "Un paysage UNESCO",
+   "fr": "« le paysage » /luh pay-ee-ZAZH/",
+   "en": "the Jurisdiction of Saint-Émilion, 7,847 hectares of vineyards, UNESCO World Heritage since 1999",
+   "gr": "7.847 εκτάρια αμπελώνων, μνημείο UNESCO από το 1999",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/fr/list/932",
+   "sources": [
+    "https://whc.unesco.org/fr/list/932",
+    "https://saint-emilion-tourisme.com/en/explorer/une-terre-de-patrimoines/unesco"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71",
+   "license": "Unsplash License",
+   "place": "Dune du Pilat",
+   "title": "La plus haute d'Europe",
+   "fr": "« la dune » /lah DÜN/",
+   "en": "about 2.9 km long and 600 m wide; its summit was measured at 103.6 m in 2023",
+   "gr": "Περίπου 2,9 χλμ. μήκος· η κορυφή μετρήθηκε 103,6 μ. το 2023",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "ladunedupilat.com",
+   "info_url": "https://ladunedupilat.com/en/grain-of-sand-summit/",
+   "sources": [
+    "https://ladunedupilat.com/en/grain-of-sand-summit/",
+    "https://ladunedupilat.com/wp-content/uploads/2023/07/Dune_Pilat_depliant_HD_FR_2023.pdf"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1714769889043-71ffadb3f507",
+   "license": "Unsplash License",
+   "place": "Bordeaux",
+   "title": "Les clochers",
+   "fr": "« le clocher » /luh klo-SHAY/",
+   "en": "in the old town, Gothic spires rise above the stone façades",
+   "gr": "Στην παλιά πόλη, γοτθικά καμπαναριά πάνω από τις πέτρινες προσόψεις",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://unsplash.com/photos/a-tall-building-with-a-clock-on-its-side-JeBdYMXDnjs"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-28-bordeaux-feed.png",
+   "map_config": "configs/2026-12-28-bordeaux.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1673117351413-fa67dfd31fd3",
+   "license": "Unsplash License",
+   "place": "Dune du Pilat",
+   "title": "Grimper en hiver",
+   "fr": "« grimper » /gran-PAY/",
+   "en": "the stairs are installed from April to November; in winter you climb in the sand",
+   "gr": "Η σκάλα υπάρχει Απρίλιο–Νοέμβριο· τον χειμώνα ανεβαίνεις στην άμμο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "arcachon.com",
+   "info_url": "https://www.arcachon.com/tourisme/je-decouvre/lieux-dexception/dune-du-pilat-the-sand-dune/",
+   "sources": [
+    "https://www.arcachon.com/tourisme/je-decouvre/lieux-dexception/dune-du-pilat-the-sand-dune/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b",
+   "license": "Unsplash License",
+   "place": "Dune du Pilat",
+   "title": "Une dune qui bouge",
+   "fr": "« le vent » /luh VAHN/",
+   "en": "pushed by the wind, the dune moves 1 to 5 m a year towards the forest",
+   "gr": "Ο άνεμος τη σπρώχνει 1–5 μ. τον χρόνο προς το δάσος",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "ladunedupilat.com",
+   "info_url": "https://ladunedupilat.com/wp-content/uploads/2023/07/Dune_Pilat_depliant_HD_FR_2023.pdf",
+   "sources": [
+    "https://ladunedupilat.com/wp-content/uploads/2023/07/Dune_Pilat_depliant_HD_FR_2023.pdf"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1478100006428-308e7720aa2f",
+   "license": "Unsplash License",
+   "place": "La Cité du Vin",
+   "title": "Au belvédère",
+   "fr": "« le jus de raisin » /luh zhü duh ray-ZAN/",
+   "en": "at the top, 35 m high: a 360° view, with a glass of wine or grape juice for children",
+   "gr": "Στα 35 μ.: θέα 360° και χυμός σταφυλιού για τα παιδιά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "citizenkid.com",
+   "info_url": "https://www.citizenkid.com/sortie/la-cite-du-vin-bordeaux-a1054161",
+   "sources": [
+    "https://www.citizenkid.com/sortie/la-cite-du-vin-bordeaux-a1054161"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55",
+   "license": "Unsplash License",
+   "place": "Saint-Émilion",
+   "title": "Entre les vignes",
+   "fr": "« se balader » /suh ba-la-DAY/",
+   "en": "a walk through the vineyards around the village, at Château Canon",
+   "gr": "Βόλτα στα αμπέλια γύρω από το χωριό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "saint-emilion-tourisme.com",
+   "info_url": "https://saint-emilion-tourisme.com/en/explorer/une-terre-de-patrimoines/unesco",
+   "sources": [
+    "https://saint-emilion-tourisme.com/en/explorer/une-terre-de-patrimoines/unesco",
+    "https://unsplash.com/photos/7rNwc1iK0eI"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1719410093035-d819dc27dc43",
+   "license": "Unsplash License",
+   "place": "Bordeaux",
+   "title": "Flâner en ville",
+   "fr": "« flâner » /flah-NAY/",
+   "en": "stroll the stone streets of the old town, part of the UNESCO site",
+   "gr": "Βόλτα στους πέτρινους δρόμους της παλιάς πόλης",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "bordeaux.fr",
+   "info_url": "https://www.bordeaux.fr/bordeaux-port-de-la-lune-patrimoine-mondial-de-lunesco",
+   "sources": [
+    "https://www.bordeaux.fr/bordeaux-port-de-la-lune-patrimoine-mondial-de-lunesco"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1682789203881-8582c80007b4",
+   "license": "Unsplash License",
+   "place": "Saint-Émilion",
+   "title": "Une histoire romaine",
+   "fr": "« la vigne » /lah VEEN-yuh/",
+   "en": "the Romans brought the vine here; it grew even more in the Middle Ages",
+   "gr": "Οι Ρωμαίοι έφεραν το αμπέλι· απλώθηκε τον Μεσαίωνα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/ES/list/932",
+   "sources": [
+    "https://whc.unesco.org/ES/list/932"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1511184221395-6e69abb59a6a",
+   "license": "Unsplash License",
+   "place": "Dune du Pilat",
+   "title": "Le soir",
+   "fr": "« le coucher de soleil » /luh koo-SHAY duh so-LAY/",
+   "en": "from the top, the sun sets over the Atlantic Ocean",
+   "gr": "Από την κορυφή, ο ήλιος δύει στον Ατλαντικό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "@ifys_nicosia",
+   "info_url": "(IFYS)",
+   "sources": [
+    "https://unsplash.com/photos/O7sZKw3e050"
+   ]
+  }
+ ]
+}

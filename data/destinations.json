@@ -970,8 +970,25 @@
       "name": "Un glacier en petit train",
       "proof": "https://www.instagram.com/reel/DhcBUJ5umsB/"
      }
+    ],
+    "carnet-semaine": [
+     {
+      "name": "Le Carnet de la semaine 21–26/12",
+      "proof": "https://www.instagram.com/p/DhcdbnLG_7N/"
+     }
     ]
    }
+  },
+  {
+   "id": "bordeaux",
+   "name": "Bordeaux",
+   "dept": "Gironde (33)",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 44.8378,
+   "lon": -0.5792,
+   "date": "2026-12-28",
+   "series": null,
+   "status": "programmed"
   }
  ]
 }

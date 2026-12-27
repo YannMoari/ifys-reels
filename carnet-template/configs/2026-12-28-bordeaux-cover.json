@@ -1,0 +1,18 @@
+{
+ "dest": "Bordeaux",
+ "region": "Gironde ·|Nouvelle-Aquitaine",
+ "lat": 44.8378,
+ "lon": -0.5792,
+ "dept_code": "33",
+ "fr": "Bordeaux & alentours",
+ "en": "The complete Bordeaux guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71",
+  "https://images.unsplash.com/photo-1699969108966-3fbf68748a31",
+  "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55"
+ ],
+ "photo": "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71",
+ "chosen": "1 – Dune du Pilat (lieu vérifié), image la plus lumineuse ; la Bourse et Saint-Émilion à l'intérieur"
+}

@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Bordeaux",
+ "series": "BORDEAUX · GIRONDE",
+ "cards": [
+  {
+   "img": "maps/2026-12-28-bordeaux.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55?fm=jpg&q=88&w=2000",
+  "l1": "Le 1er vignoble",
+  "l2": "classé à l'UNESCO ?",
+  "sub": "The first vineyard on the UNESCO list? · Ο πρώτος αμπελώνας στην UNESCO;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1682789203881-8582c80007b4?fm=jpg&q=88&w=2000",
+   "place": "Saint-Émilion",
+   "text": "Ce sont les Romains qui ont apporté la vigne ici",
+   "sub": "The Romans brought vines here · Οι Ρωμαίοι έφεραν το αμπέλι εδώ",
+   "expr": {
+    "fr": "la vigne",
+    "say": "lah VEEN-yuh",
+    "en": "the vine",
+    "gr": "το αμπέλι"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1682789175262-332475af66e8?fm=jpg&q=88&w=2000",
+   "place": "Saint-Émilion",
+   "text": "Au Moyen Âge, la vigne s'étend encore plus",
+   "sub": "In the Middle Ages, the vineyards grew even more · Τον Μεσαίωνα απλώθηκε κι άλλο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1603457616812-2ab4f9a4dc55?fm=jpg&q=88&w=2000",
+   "place": "Saint-Émilion",
+   "text": "2 décembre 1999 : premier vignoble inscrit à l'UNESCO",
+   "sub": "2 December 1999: first vineyard on the UNESCO list · Ο πρώτος αμπελώνας στην UNESCO",
+   "expr": {
+    "fr": "le vignoble",
+    "say": "luh veen-YOBL",
+    "en": "the vineyard",
+    "gr": "ο αμπελώνας"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8?fm=jpg&q=88&w=2000",
+   "place": "La Cité du Vin",
+   "text": "À Bordeaux, un musée entier pour le vin",
+   "sub": "In Bordeaux, a whole museum for wine · Ένα ολόκληρο μουσείο για το κρασί"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1478100006428-308e7720aa2f?fm=jpg&q=88&w=2000",
+   "place": "La Cité du Vin",
+   "text": "Au 8e étage, le belvédère voit toute la ville",
+   "sub": "On the 8th floor, the belvedere sees the whole city · Στον 8ο όροφο, θέα σε όλη την πόλη",
+   "expr": {
+    "fr": "le belvédère",
+    "say": "luh bel-vay-DER",
+    "en": "the viewpoint",
+    "gr": "το μπαλκόνι θέας"
+   }
+  }
+ ],
+ "end": {
+  "chip": "Bordeaux",
+  "carnet": "Le Carnet de Bordeaux · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1682789203881-8582c80007b4?fm=jpg&q=88&w=2000",
+  "title": "Vigne, raisin ou vignoble ?",
+  "sub": "Vine, grape or vineyard? · Αμπέλι, σταφύλι ή αμπελώνας;"
+ }
+}

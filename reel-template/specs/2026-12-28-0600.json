@@ -1,0 +1,84 @@
+{
+ "mode": "story",
+ "location": "Bordeaux",
+ "series": "BORDEAUX · GIRONDE",
+ "cards": [
+  {
+   "img": "maps/2026-12-28-bordeaux.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31?fm=jpg&q=88&w=2000",
+  "l1": "Une ville",
+  "l2": "dans un miroir ?",
+  "sub": "A city in a mirror? · Μια πόλη σε καθρέφτη;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1699969108966-3fbf68748a31?fm=jpg&q=88&w=2000",
+   "place": "Place de la Bourse",
+   "text": "Le miroir d'eau : 3 450 m² et 2 cm d'eau",
+   "sub": "The water mirror: 3,450 m² and 2 cm of water · 3.450 m² και 2 εκ. νερό",
+   "expr": {
+    "fr": "le miroir",
+    "say": "luh mee-RWAR",
+    "en": "the mirror",
+    "gr": "ο καθρέφτης"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1632485904512-39fa2b0571e3?fm=jpg&q=88&w=2000",
+   "place": "Bordeaux",
+   "text": "Le vieux Bordeaux, classé à l'UNESCO depuis 2007",
+   "sub": "Old Bordeaux, UNESCO World Heritage since 2007 · Μνημείο UNESCO από το 2007",
+   "expr": {
+    "fr": "la ville",
+    "say": "lah VEEL",
+    "en": "the city",
+    "gr": "η πόλη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1759502608894-6b865f7c6da8?fm=jpg&q=88&w=2000",
+   "place": "La Cité du Vin",
+   "text": "Un musée du vin, ouvert en 2016 au bord de l'eau",
+   "sub": "A wine museum, opened in 2016 by the water · Μουσείο του κρασιού, από το 2016",
+   "expr": {
+    "fr": "le musée",
+    "say": "luh mew-ZAY",
+    "en": "the museum",
+    "gr": "το μουσείο"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1682789175262-332475af66e8?fm=jpg&q=88&w=2000",
+   "place": "Saint-Émilion",
+   "text": "Tout près : Saint-Émilion et ses vignes, à l'UNESCO depuis 1999",
+   "sub": "Nearby: Saint-Émilion and its vineyards, UNESCO since 1999 · Κοντά: το Σεντ-Εμιλιόν, UNESCO από το 1999"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1667666672445-a2c9d1e78d71?fm=jpg&q=88&w=2000",
+   "place": "Dune du Pilat",
+   "text": "Et la plus haute dune d'Europe",
+   "sub": "And the tallest dune in Europe · Και ο ψηλότερος αμμόλοφος της Ευρώπης",
+   "expr": {
+    "fr": "la dune",
+    "say": "lah DÜN",
+    "en": "the dune",
+    "gr": "ο αμμόλοφος"
+   }
+  }
+ ],
+ "end": {
+  "chip": "Bordeaux",
+  "carnet": "Le Carnet de Bordeaux · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1748875926839-2ce7e8d3f74b?fm=jpg&q=88&w=2000",
+  "title": "Ville, vignes ou dune ?",
+  "sub": "City, vineyards or dune? · Πόλη, αμπέλια ή αμμόλοφος;"
+ }
+}
