@@ -925,6 +925,24 @@
    "id": "1536695892840860_122111307957579472",
    "url": "https://www.facebook.com/reel/1737859348043772",
    "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "20:00",
+   "dest": "chamonix",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18125649835974211",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "20:00",
+   "dest": "chamonix",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "3206649119690182",
+   "status": "published"
   }
  ]
 }
