@@ -905,6 +905,26 @@
    "id": "1536695892840860_122111243421579472",
    "url": "https://www.facebook.com/reel/1706132907633313",
    "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "18:00",
+   "dest": "chamonix",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "17913788319329590",
+   "url": "https://www.instagram.com/reel/DhdTtniiaOj/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "18:00",
+   "dest": "chamonix",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122111307957579472",
+   "url": "https://www.facebook.com/reel/1737859348043772",
+   "status": "published"
   }
  ]
 }
