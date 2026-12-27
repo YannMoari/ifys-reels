@@ -943,6 +943,26 @@
    "platform": "facebook",
    "id": "3206649119690182",
    "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "20:30",
+   "dest": "chamonix",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18100923983146680",
+   "url": "https://www.instagram.com/reel/Dhdk2bbvMNv/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-27",
+   "slot": "20:30",
+   "dest": "chamonix",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122111359899579472",
+   "url": "https://www.facebook.com/reel/1001002242833786",
+   "status": "published"
   }
  ]
 }
