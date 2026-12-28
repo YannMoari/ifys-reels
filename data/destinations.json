@@ -1000,7 +1000,15 @@
    "lon": -0.5792,
    "date": "2026-12-28",
    "series": null,
-   "status": "programmed"
+   "status": "programmed",
+   "published": {
+    "lieux": [
+     {
+      "name": "Une ville dans un miroir",
+      "proof": "https://www.instagram.com/reel/DhemIitBaBa/"
+     }
+    ]
+   }
   }
  ]
 }

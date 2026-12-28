@@ -963,6 +963,26 @@
    "id": "1536695892840860_122111359899579472",
    "url": "https://www.facebook.com/reel/1001002242833786",
    "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "06:00",
+   "dest": "bordeaux",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "17914179204672130",
+   "url": "https://www.instagram.com/reel/DhemIitBaBa/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "06:00",
+   "dest": "bordeaux",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122111598693579472",
+   "url": "https://www.facebook.com/reel/1193547159781861",
+   "status": "published"
   }
  ]
 }
