@@ -1061,6 +1061,26 @@
    "platform": "facebook",
    "id": "2078331042731987",
    "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "20:30",
+   "dest": "bordeaux",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18084324470414873",
+   "url": "https://www.instagram.com/reel/DhgJqLsN8-w/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "20:30",
+   "dest": "bordeaux",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122111831385579472",
+   "url": "https://www.facebook.com/reel/1492538943007327",
+   "status": "published"
   }
  ]
 }
