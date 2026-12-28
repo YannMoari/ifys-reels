@@ -1,0 +1,18 @@
+{
+ "dest": "Saint-Malo",
+ "region": "Ille-et-Vilaine ·|Bretagne",
+ "lat": 48.6493,
+ "lon": -2.0257,
+ "dept_code": "35",
+ "fr": "Saint-Malo & Cancale",
+ "en": "The complete Saint-Malo guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f",
+  "https://images.unsplash.com/photo-1440166555759-a4034b01f7af",
+  "https://images.unsplash.com/photo-1616352419135-2daad4fac12a"
+ ],
+ "photo": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f",
+ "chosen": "1 – remparts au soleil couchant (Saint-Malo vérifié), cohérent avec la couverture 20:30"
+}

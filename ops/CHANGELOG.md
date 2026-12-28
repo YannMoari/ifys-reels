@@ -50,3 +50,9 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 
 ## 28/12 (builder) — Mardi 29/12 NON programmé
 - Pas de photos de plats vérifiables (Bretagne, Nice, Lyon, Pays basque). Plan et faits vérifiés pour Saint-Malo : ops/plans/2026-12-29-saint-malo.md. Options A–D envoyées à Stephanie par email. Rien n'a été programmé pour le 29/12.
+
+## 28/12 (builder) — Mardi 29/12 produit : Saint-Malo (option A approuvée 28/12 10:14)
+- FAIT : 06:00 LIEUX 1/3, 09:00 Grand Carnet 16 cartes (cartes SAVEURS remplacées par « LE SAVIEZ-VOUS ? »), 14:00 ACTIVITÉS 2/3, 18:00 « LE SAVIEZ-VOUS ? » 3/3 (remplace SAVEURS, sur accord), 20:00 Story, 20:30 promo. Rien à 21:00. Horaires RULES § 2 inchangés.
+- Technique (pas de règle éditoriale) : ajout du libellé de couverture 'saviez' = « LE SAVIEZ-VOUS ? » dans cover-template/tile.py, et option "cat3_label" dans promo.py (défaut SAVEURS inchangé) pour la pastille de la promo.
+- Images : 9 photos Unsplash, pages vérifiées (lieu Saint-Malo/Cancale indiqué). Le fort sur l'îlot n'est pas nommé sur sa page → légendé « Saint-Malo », jamais « Fort National ». Faits non vérifiés (donjon 1424, musée, 12e s.) retirés des textes avant rendu.
+- ⚠️ Portée de l'accord : l'option A (« LE SAVIEZ-VOUS ? » à la place de SAVEURS) vaut pour mardi 29/12 uniquement. Le builder du 30/12 ne doit pas l'étendre à mercredi sans nouvel accord de Stephanie (à lui demander si SAVEURS reste impossible).

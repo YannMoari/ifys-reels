@@ -1009,6 +1009,18 @@
      }
     ]
    }
+  },
+  {
+   "id": "saint-malo",
+   "name": "Saint-Malo",
+   "dept": "Ille-et-Vilaine (35)",
+   "region": "Bretagne",
+   "lat": 48.6493,
+   "lon": -2.0257,
+   "date": "2026-12-29",
+   "series": null,
+   "status": "programmed",
+   "published": {}
   }
  ]
 }

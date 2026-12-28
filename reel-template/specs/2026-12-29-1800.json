@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Saint-Malo",
+ "series": "SAINT-MALO · ILLE-ET-VILAINE",
+ "cards": [
+  {
+   "img": "maps/2026-12-29-saint-malo.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a?fm=jpg&q=88&w=2000",
+  "l1": "Une ville",
+  "l2": "rebâtie ?",
+  "sub": "A rebuilt city? · Μια πόλη ξαναχτισμένη;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a?fm=jpg&q=88&w=2000",
+   "place": "Intra-Muros",
+   "text": "En 1944, la vieille ville est détruite à 80 %",
+   "sub": "In 1944, 80% of the old town was destroyed · Το 1944 καταστράφηκε το 80% της παλιάς πόλης",
+   "expr": {
+    "fr": "détruire",
+    "say": "day-TRWEER",
+    "en": "to destroy",
+    "gr": "καταστρέφω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "Elle a été reconstruite, fidèle à son histoire",
+   "sub": "It was rebuilt, true to its history · Ξαναχτίστηκε πιστά στην ιστορία της",
+   "expr": {
+    "fr": "reconstruire",
+    "say": "ruh-kohn-STRWEER",
+    "en": "to rebuild",
+    "gr": "ξαναχτίζω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1665395920939-a78e77bada8f?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "Ici, les marées comptent parmi les plus fortes d'Europe",
+   "sub": "Here, tides are among the biggest in Europe · Από τις μεγαλύτερες παλίρροιες της Ευρώπης",
+   "expr": {
+    "fr": "la marée",
+    "say": "lah ma-RAY",
+    "en": "the tide",
+    "gr": "η παλίρροια"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f?fm=jpg&q=88&w=2000",
+   "place": "Les remparts",
+   "text": "Le corsaire Surcouf a vécu près de la porte de Dinan",
+   "sub": "The corsair Surcouf lived near the Porte de Dinan · Ο κουρσάρος Surcouf έζησε εδώ"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1671528770485-32026d840a21?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "Ses remparts font environ 2 km autour de la vieille ville",
+   "sub": "Its ramparts run about 2 km round the old town · Τα τείχη της έχουν μήκος περίπου 2 χλμ."
+  }
+ ],
+ "end": {
+  "chip": "Saint-Malo",
+  "carnet": "Le Carnet de Saint-Malo · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1753435323141-8b0b5220967e?fm=jpg&q=88&w=2000",
+  "title": "Tu le savais ?",
+  "sub": "Did you know? · Το ήξερες;"
+ }
+}

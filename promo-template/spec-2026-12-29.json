@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "loc": "Saint-Malo · Ille-et-Vilaine",
+ "title_l1": "Saint-Malo",
+ "title_l2": "& Cancale",
+ "carnet_label": "Saint-Malo & Cancale",
+ "hero": "/tmp/d29/port.jpg",
+ "hero_focus_y": 0.5,
+ "cat3_label": "SAVIEZ-VOUS ?",
+ "cards": {
+  "lieux": [
+   "../stories/2026-12-29/carousel-0900-04.jpg",
+   "../stories/2026-12-29/carousel-0900-05.jpg"
+  ],
+  "activites": [
+   "../stories/2026-12-29/carousel-0900-11.jpg",
+   "../stories/2026-12-29/carousel-0900-13.jpg"
+  ],
+  "saveurs": [
+   "../stories/2026-12-29/carousel-0900-14.jpg",
+   "../stories/2026-12-29/carousel-0900-15.jpg"
+  ],
+  "conseils": "../stories/2026-12-29/carousel-0900-03.jpg",
+  "carte": "../stories/2026-12-29/carousel-0900-09.jpg",
+  "grid_cover": "../stories/2026-12-29/carousel-0900-01.jpg"
+ },
+ "cons_fr": "Marées · horaires · forts en mer",
+ "cons_en": "Tides, tide times, sea forts · Παλίρροιες, ώρες, φρούρια"
+}

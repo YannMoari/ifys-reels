@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Saint-Malo",
+ "series": "SAINT-MALO · ILLE-ET-VILAINE",
+ "cards": [
+  {
+   "img": "maps/2026-12-29-saint-malo.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9?fm=jpg&q=88&w=2000",
+  "l1": "Marcher vers une île",
+  "l2": "à marée basse ?",
+  "sub": "Walk to an island at low tide? · Περπάτημα ως ένα νησί με την άμπωτη;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f?fm=jpg&q=88&w=2000",
+   "place": "Les remparts",
+   "text": "Le tour des remparts à pied : environ 2 km",
+   "sub": "Walk round the ramparts: about 2 km · Γύρος των τειχών με τα πόδια: περίπου 2 χλμ.",
+   "expr": {
+    "fr": "à pied",
+    "say": "ah PYAY",
+    "en": "on foot",
+    "gr": "με τα πόδια"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "À marée basse, on rejoint certains îlots à pied",
+   "sub": "At low tide, you can walk to some islands · Με την άμπωτη, περπατάς ως κάποια νησάκια",
+   "expr": {
+    "fr": "la marée basse",
+    "say": "lah ma-ray BAHSS",
+    "en": "low tide",
+    "gr": "η άμπωτη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1665395920939-a78e77bada8f?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "Attention : la mer remonte vite, on vérifie l'heure",
+   "sub": "Careful: the sea comes back fast, check the time · Η θάλασσα ανεβαίνει γρήγορα: έλεγξε την ώρα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1753435323141-8b0b5220967e?fm=jpg&q=88&w=2000",
+   "place": "La plage",
+   "text": "Une balade sur la plage, au pied des murs",
+   "sub": "A walk on the beach, below the walls · Βόλτα στην παραλία, κάτω από τα τείχη",
+   "expr": {
+    "fr": "la plage",
+    "say": "lah PLAHZH",
+    "en": "the beach",
+    "gr": "η παραλία"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1478088424970-1509944a4285?fm=jpg&q=88&w=2000",
+   "place": "Cancale",
+   "text": "Et tout près, la côte de Cancale",
+   "sub": "And nearby, the coast of Cancale · Και κοντά, η ακτή του Cancale"
+  }
+ ],
+ "end": {
+  "chip": "Saint-Malo",
+  "carnet": "Le Carnet de Saint-Malo · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af?fm=jpg&q=88&w=2000",
+  "title": "Et toi, tu choisis quoi ?",
+  "sub": "Ramparts, beach or islands? · Τείχη, παραλία ή νησάκια;"
+ }
+}

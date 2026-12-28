@@ -198,7 +198,7 @@ def main(spec_path, out):
                      ("« le carnet » / luh kar-NAY /", font("serif", 54), DRED, 14),
                      ("your travel notebook · το ταξιδιωτικό σημειωματάριο", MED(36), GREY, 0)], 920)
 
-    cat_defs = [("LIEUX", lieux, RED, (255, 255, 255)), ("ACTIVITÉS", activ, (255, 255, 255), NAVY), ("SAVEURS", saveu, GOLD, NAVY)]
+    cat_defs = [("LIEUX", lieux, RED, (255, 255, 255)), ("ACTIVITÉS", activ, (255, 255, 255), NAVY), (spec.get("cat3_label", "SAVEURS"), saveu, GOLD, NAVY)]
     flips = []
     for ci, (_, imgs, _, _) in enumerate(cat_defs):
         for im in imgs:

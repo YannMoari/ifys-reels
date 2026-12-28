@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Saint-Malo",
+ "series": "SAINT-MALO · ILLE-ET-VILAINE",
+ "cards": [
+  {
+   "img": "maps/2026-12-29-saint-malo.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af?fm=jpg&q=88&w=2000",
+  "l1": "Une ville",
+  "l2": "dans la mer ?",
+  "sub": "A city in the sea? · Μια πόλη μέσα στη θάλασσα;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "La ville close, entourée de remparts face à la mer",
+   "sub": "The walled city, ringed by ramparts facing the sea · Η περιτειχισμένη πόλη μπροστά στη θάλασσα",
+   "expr": {
+    "fr": "la ville close",
+    "say": "lah veel KLOHZ",
+    "en": "the walled city",
+    "gr": "η περιτειχισμένη πόλη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f?fm=jpg&q=88&w=2000",
+   "place": "Les remparts",
+   "text": "Environ 2 km de chemin tout autour de la vieille ville",
+   "sub": "About 2 km of path all around the old town · Περίπου 2 χλμ. γύρω από την παλιά πόλη",
+   "expr": {
+    "fr": "les remparts",
+    "say": "lay rahm-PAR",
+    "en": "the ramparts",
+    "gr": "τα τείχη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1671528770485-32026d840a21?fm=jpg&q=88&w=2000",
+   "place": "Le château",
+   "text": "Le château et le port, vus du ciel",
+   "sub": "The castle and the harbour from above · Το κάστρο και το λιμάνι από ψηλά"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1604399644850-f38ce3a6ca25?fm=jpg&q=88&w=2000",
+   "place": "Saint-Malo",
+   "text": "En mer, des forts sur des îlots",
+   "sub": "Out at sea, forts on small islands · Στη θάλασσα, φρούρια σε νησάκια",
+   "expr": {
+    "fr": "un îlot",
+    "say": "uhn ee-LOH",
+    "en": "a small island",
+    "gr": "ένα νησάκι"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a?fm=jpg&q=88&w=2000",
+   "place": "Intra-Muros",
+   "text": "Le matin, la ville se reflète dans l'eau",
+   "sub": "In the morning, the city is reflected in the water · Το πρωί η πόλη καθρεφτίζεται στο νερό"
+  }
+ ],
+ "end": {
+  "chip": "Saint-Malo",
+  "carnet": "Le Carnet de Saint-Malo · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9?fm=jpg&q=88&w=2000",
+  "title": "Remparts, château ou îlots ?",
+  "sub": "Ramparts, castle or islands? · Τείχη, κάστρο ή νησάκια;"
+ }
+}

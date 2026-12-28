@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-29",
+ "dest": "Saint-Malo",
+ "cover_spec": "carnet-template/configs/2026-12-29-saint-malo-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1665395920939-a78e77bada8f",
+   "license": "Unsplash License",
+   "place": "Saint-Malo",
+   "title": "Les marées",
+   "fr": "« la marée » /lah ma-RAY/",
+   "en": "tides here are among the biggest in Europe, with a range of up to 13 m",
+   "gr": "Από τις μεγαλύτερες παλίρροιες της Ευρώπης, έως 13 μ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/",
+   "sources": [
+    "https://www.france.fr/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9",
+   "license": "Unsplash License",
+   "place": "Saint-Malo",
+   "title": "Vérifier l'heure",
+   "fr": "« l'horaire des marées » /lo-RAIR day ma-RAY/",
+   "en": "before walking to the islands, check the tide times: the sea comes back fast",
+   "gr": "Πριν περπατήσεις ως τα νησάκια, έλεγξε την ώρα της παλίρροιας",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "lonelyplanet.com",
+   "info_url": "https://www.lonelyplanet.com/france/brittany/st-malo",
+   "sources": [
+    "https://www.lonelyplanet.com/france/brittany/st-malo"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af",
+   "license": "Unsplash License",
+   "place": "Intra-Muros",
+   "title": "La ville close",
+   "fr": "« la ville close » /lah veel KLOHZ/",
+   "en": "the old walled town, Intra-Muros, facing the sea",
+   "gr": "Η παλιά περιτειχισμένη πόλη, μπροστά στη θάλασσα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f",
+   "license": "Unsplash License",
+   "place": "Les remparts",
+   "title": "Environ 2 km",
+   "fr": "« les remparts » /lay rahm-PAR/",
+   "en": "about 2 km of ramparts all around the old town, restored after 1944",
+   "gr": "Περίπου 2 χλμ. τείχη γύρω από την παλιά πόλη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1671528770485-32026d840a21",
+   "license": "Unsplash License",
+   "place": "Le château",
+   "title": "Vu du ciel",
+   "fr": "« le château » /luh sha-TOH/",
+   "en": "the castle and the harbour seen from above",
+   "gr": "Το κάστρο και το λιμάνι από ψηλά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourismebretagne.com",
+   "info_url": "https://www.tourismebretagne.com/",
+   "sources": [
+    "https://www.tourismebretagne.com/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a",
+   "license": "Unsplash License",
+   "place": "Intra-Muros",
+   "title": "Un matin d'hiver",
+   "fr": "« le reflet » /luh ruh-FLAY/",
+   "en": "on a winter morning, the walled city is reflected in the water",
+   "gr": "Χειμωνιάτικο πρωί, η πόλη καθρεφτίζεται στο νερό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1604399644850-f38ce3a6ca25",
+   "license": "Unsplash License",
+   "place": "Saint-Malo",
+   "title": "Les forts en mer",
+   "fr": "« un îlot » /uhn ee-LOH/",
+   "en": "out at sea, forts stand on small tidal islands",
+   "gr": "Στη θάλασσα, φρούρια πάνω σε νησάκια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourismebretagne.com",
+   "info_url": "https://www.tourismebretagne.com/",
+   "sources": [
+    "https://www.tourismebretagne.com/"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-29-saint-malo-feed.png",
+   "map_config": "configs/2026-12-29-saint-malo.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f",
+   "license": "Unsplash License",
+   "place": "Les remparts",
+   "title": "Le tour à pied",
+   "fr": "« à pied » /ah PYAY/",
+   "en": "walk the whole loop of the ramparts, about 2 km",
+   "gr": "Κάνε τον γύρο των τειχών με τα πόδια, περίπου 2 χλμ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9",
+   "license": "Unsplash License",
+   "place": "Saint-Malo",
+   "title": "À marée basse",
+   "fr": "« la marée basse » /lah ma-ray BAHSS/",
+   "en": "at low tide, you can walk to the Grand Bé and to Fort National",
+   "gr": "Με την άμπωτη περπατάς ως το Grand Bé και το Fort National",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1753435323141-8b0b5220967e",
+   "license": "Unsplash License",
+   "place": "La plage",
+   "title": "Au pied des murs",
+   "fr": "« la plage » /lah PLAHZH/",
+   "en": "a walk on the beach, right below the stone walls",
+   "gr": "Βόλτα στην παραλία, κάτω από τα πέτρινα τείχη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1478088424970-1509944a4285",
+   "license": "Unsplash License",
+   "place": "Cancale",
+   "title": "Tout près",
+   "fr": "« la côte » /lah KOHT/",
+   "en": "nearby Cancale: its oyster beds are visible at low tide",
+   "gr": "Κοντά, το Cancale: τα στρείδια φαίνονται με την άμπωτη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/",
+   "sources": [
+    "https://www.france.fr/"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a",
+   "license": "Unsplash License",
+   "place": "Intra-Muros",
+   "title": "1944",
+   "fr": "« reconstruire » /ruh-kohn-STRWEER/",
+   "en": "80% of the old town was destroyed in 1944, then faithfully rebuilt",
+   "gr": "Το 80% καταστράφηκε το 1944 και ξαναχτίστηκε πιστά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1753435323141-8b0b5220967e",
+   "license": "Unsplash License",
+   "place": "Les remparts",
+   "title": "1 754 mètres",
+   "fr": "« mesurer » /muh-zü-RAY/",
+   "en": "to be precise, the ramparts measure 1,754 m around the old town",
+   "gr": "Ακριβώς, τα τείχη έχουν μήκος 1.754 μ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f",
+   "license": "Unsplash License",
+   "place": "La porte de Dinan",
+   "title": "Surcouf",
+   "fr": "« le corsaire » /luh kor-SAIR/",
+   "en": "the corsair Robert Surcouf lived near the Porte de Dinan",
+   "gr": "Ο κουρσάρος Robert Surcouf έζησε κοντά στην Porte de Dinan",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "tourismebretagne.com",
+   "info_url": "https://www.tourismebretagne.com/",
+   "sources": [
+    "https://www.tourismebretagne.com/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af",
+   "license": "Unsplash License",
+   "place": "Saint-Malo",
+   "title": "Au coucher du soleil",
+   "fr": "« le coucher du soleil » /luh koo-SHAY dü so-LAY/",
+   "en": "end the day facing the walled city at golden hour",
+   "gr": "Τέλειωσε τη μέρα μπροστά στην πόλη στο ηλιοβασίλεμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "saint-malo-tourisme.co.uk",
+   "info_url": "https://www.saint-malo-tourisme.co.uk/",
+   "sources": [
+    "https://www.saint-malo-tourisme.co.uk/"
+   ]
+  }
+ ]
+}

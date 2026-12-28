@@ -19,7 +19,7 @@ PLATE = (30, 18, 768, 200)        # destination plate, fixed
 MAP_BOX = (790, 10, 260)          # x, y, size – fixed (= 790, 250 on a Reel cover, as before)
 FR_BOUNDS = (-5.2, 9.6, 41.3, 51.1)
 SLOTS = {'lieux': 'LIEUX', 'activites': 'ACTIVITÉS', 'saveurs': 'SAVEURS', 'culture': 'CULTURE',
-         'marche': 'LE MARCHÉ', 'famille': 'EN FAMILLE', 'insolite': 'INSOLITE', 'carnet': 'GRAND CARNET DE VOYAGE'}
+         'marche': 'LE MARCHÉ', 'famille': 'EN FAMILLE', 'insolite': 'INSOLITE', 'carnet': 'GRAND CARNET DE VOYAGE', 'saviez': 'LE SAVIEZ-VOUS ?'}
 SERIES = {'quartier': 'QUARTIER DE FRANCE', 'insolite': 'L’INSOLITE', 'marche': 'AU MARCHÉ', 'famille': 'EN FAMILLE'}
 # Day accents (24/12): secondary shapes only (rule above the title panel, plate divider, progress bar, underline). Never text.
 ACCENTS = {None: (0x39, 0x7F, 0xAE), 'quartier': (0xA8, 0x32, 0x5E), 'insolite': (0xE8, 0xA3, 0x2B),

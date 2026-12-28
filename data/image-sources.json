@@ -1552,6 +1552,112 @@
    "used_in": [
     "carnet-template/configs/2026-12-28-bordeaux.json"
    ]
+  },
+  "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1599412410047-bb6afe0708e9?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "reel-template/specs/2026-12-29-0600.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json",
+    "covers/2026-12-29-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1680090299068-b1ef8cef7c8f?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "reel-template/specs/2026-12-29-0600.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo-cover.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json",
+    "covers/2026-12-29-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1665395920939-a78e77bada8f": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1665395920939-a78e77bada8f?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1753435323141-8b0b5220967e": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1753435323141-8b0b5220967e?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1478088424970-1509944a4285": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1478088424970-1509944a4285?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1440166555759-a4034b01f7af": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1440166555759-a4034b01f7af?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-1400.json",
+    "reel-template/specs/2026-12-29-0600.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo-cover.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json",
+    "covers/2026-12-29-covers.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1671528770485-32026d840a21": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1671528770485-32026d840a21?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-0600.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1604399644850-f38ce3a6ca25": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1604399644850-f38ce3a6ca25?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-0600.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json"
+   ]
+  },
+  "https://images.unsplash.com/photo-1616352419135-2daad4fac12a": {
+   "date": "2026-12-29",
+   "source": "Unsplash",
+   "url": "https://images.unsplash.com/photo-1616352419135-2daad4fac12a?fm=jpg&q=88&w=2000",
+   "licence": "Unsplash License – https://unsplash.com/license",
+   "used_in": [
+    "reel-template/specs/2026-12-29-0600.json",
+    "reel-template/specs/2026-12-29-1800.json",
+    "carnet-template/configs/2026-12-29-saint-malo-cover.json",
+    "carnet-template/configs/2026-12-29-saint-malo.json",
+    "covers/2026-12-29-covers.json"
+   ]
   }
  }
 }

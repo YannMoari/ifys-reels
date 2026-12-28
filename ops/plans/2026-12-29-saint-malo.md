@@ -1,4 +1,12 @@
-# Mardi 29/12 — NON PROGRAMMÉ (builder du 28/12) — en attente de la décision de Stephanie
+# Mardi 29/12 — Saint-Malo — PROGRAMMÉ (option A approuvée par Stephanie le 28/12 à 10:14)
+
+## Programme final
+- 06:00 LIEUX 1/3 « Une ville dans la mer » · 09:00 Grand Carnet (16 cartes + couverture ; IG 10 premières, FB toutes)
+- 14:00 ACTIVITÉS 2/3 « À pied à marée basse » · 18:00 LE SAVIEZ-VOUS ? 3/3 « Une ville reconstruite » (remplace SAVEURS)
+- 20:00 Story couverture Carnet (IG + FB) · 20:30 promo (share_to_feed=false). Rien à 21:00 ou après.
+- Fichiers : reel-template/specs/2026-12-29-*.json, covers/2026-12-29-covers.json, carnet-template/configs/2026-12-29-saint-malo*.json, promo-template/spec-2026-12-29.json, captions/2026-12-29/.
+
+## Historique (avant décision)
 
 ## Pourquoi
 Règle : photos authentiques et vérifiées pour les 3 angles, y compris SAVEURS. J'ai cherché en premier les images SAVEURS (consigne du builder) :

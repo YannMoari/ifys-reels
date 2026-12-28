@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Saint-Malo",
+ "lat": 48.6493,
+ "lon": -2.0257,
+ "dept_code": "35",
+ "dept_name": "Ille-et-Vilaine",
+ "region": "Bretagne",
+ "facts": [
+  "Walled city facing the sea",
+  "Tides of up to 13 m"
+ ],
+ "out": "out/2026-12-29-saint-malo"
+}
