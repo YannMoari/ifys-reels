@@ -1043,6 +1043,24 @@
    "id": "1536695892840860_122111771247579472",
    "url": "https://www.facebook.com/reel/1867668594543381",
    "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "20:00",
+   "dest": "bordeaux",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "18381827446300481",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-28",
+   "slot": "20:00",
+   "dest": "bordeaux",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "2078331042731987",
+   "status": "published"
   }
  ]
 }
