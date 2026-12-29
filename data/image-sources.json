@@ -1778,7 +1778,19 @@
     "reel-template/specs/2026-12-30-1800.json"
    ],
    "verified": "2026-12-29",
-   "note": "Benoît Prieur"
+   "note": "Benoît Prieur",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Socca_maison_en_janvier_2023_(2).jpg",
+    "licence": "CC0",
+    "licence_code": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Benoît Prieur",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "9712427df8247b5c164eb46b4a8ae592809c08aa",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Socca_maison_en_janvier_2023_(2).jpg"
   },
   "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pissaladi%C3%A8re.familiale.jpg": {
    "date": "2026-12-30",
@@ -1789,7 +1801,19 @@
     "reel-template/specs/2026-12-30-1800.json"
    ],
    "verified": "2026-12-29",
-   "note": "Paul Munhoven"
+   "note": "Paul Munhoven",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.familiale.jpg",
+    "licence": "CC0",
+    "licence_code": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Paul Munhoven",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "394918f92b7c0f4c20bf38f221c98b5655bd8820",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Pissaladi%C3%A8re.familiale.jpg"
   },
   "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg": {
    "date": "2026-12-30",
@@ -1800,7 +1824,19 @@
     "reel-template/specs/2026-12-30-1800.json"
    ],
    "verified": "2026-12-29",
-   "note": "Andy Li"
+   "note": "Andy Li",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg",
+    "licence": "CC0",
+    "licence_code": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Andy Li",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "fbb390f296162dc999bd633ad97534167b803c94",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg"
   },
   "https://commons.wikimedia.org/wiki/Special:FilePath/Salade_ni%C3%A7oise_004.jpg": {
    "date": "2026-12-30",
@@ -1811,19 +1847,43 @@
     "reel-template/specs/2026-12-30-1800.json"
    ],
    "verified": "2026-12-29",
-   "note": "Arnaud 25"
+   "note": "Arnaud 25",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_004.jpg",
+    "licence": "CC0",
+    "licence_code": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Arnaud 25",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "8278de17029184d351cfe530c744a47f6dcc7f13",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Salade_ni%C3%A7oise_004.jpg"
   },
   "https://upload.wikimedia.org/wikipedia/commons/9/96/Petits_farcis_ni%C3%A7ois.jpg": {
    "date": "2026-12-30",
    "source": "Wikimedia Commons",
    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Petits_farcis_ni%C3%A7ois.jpg",
-   "licence": "Domaine public",
+   "licence": "Public domain",
    "used_in": [
     "reel-template/specs/2026-12-30-1800.json",
     "covers/2026-12-30-covers.json"
    ],
    "verified": "2026-12-29",
-   "note": "Tangopaso ; photo prise à Antibes"
+   "note": "Tangopaso ; photo prise à Antibes",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Petits_farcis_ni%C3%A7ois.jpg",
+    "licence": "Public domain",
+    "licence_code": "pd",
+    "licence_url": "",
+    "author": "Tangopaso",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "9105a68746e86b91709b35f9d53c56c3a9214f84",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Petits_farcis_ni%C3%A7ois.jpg"
   },
   "https://upload.wikimedia.org/wikipedia/commons/6/6b/Farandole_mon%C3%A9gasque_8.jpg": {
    "date": "2026-12-30",
@@ -1834,7 +1894,19 @@
     "reel-template/specs/2026-12-30-1800.json"
    ],
    "verified": "2026-12-29",
-   "note": "Mx. Granger ; photo prise à Monaco"
+   "note": "Mx. Granger ; photo prise à Monaco",
+   "evidence": {
+    "page": "https://commons.wikimedia.org/wiki/File:Farandole_mon%C3%A9gasque_8.jpg",
+    "licence": "CC0",
+    "licence_code": "cc0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Mx. Granger",
+    "attribution_required": false,
+    "restrictions": "",
+    "sha1": "bbc6ce29020fc196748b28d9b12dc45c459486fe",
+    "checked": "2026-12-29T15:58:41+00:00"
+   },
+   "page": "https://commons.wikimedia.org/wiki/File:Farandole_mon%C3%A9gasque_8.jpg"
   }
  }
 }
