@@ -120,6 +120,46 @@
    "sha256": "73fcacf34ddd13bb5df855d0378309f8409ec69f1eaf853e524519084ecea178",
    "post_id": "7724755575048834343",
    "url": "https://www.tiktok.com/@ifys.french/video/7724755575048834343"
+  },
+  {
+   "id": "chamonix-sans-skis",
+   "platform": "youtube",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T17:19:45+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T17:19:45+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T17:19:45+00:00",
+   "sha256": "61ac5df115e5914b65ec9a89ed06bb03f8bba9736e170e916ff05b653d2a357a",
+   "post_id": "g9Fk8oYI8Jo",
+   "url": "https://www.youtube.com/shorts/g9Fk8oYI8Jo"
+  },
+  {
+   "id": "chamonix-sans-skis",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T17:19:45+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T17:19:45+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T17:19:45+00:00",
+   "sha256": "10367acc850e38d538291935385cfcedb6445dad8d83bddef9e87af7fb75a096",
+   "post_id": "7724776019349097767",
+   "url": "https://www.tiktok.com/@ifys.french/video/7724776019349097767"
   }
  ]
 }
