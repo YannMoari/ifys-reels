@@ -28,7 +28,9 @@ def build(spec_path, out, platforms):
     os.makedirs(out, exist_ok=True); src = json.load(open(spec_path)); eid = os.path.basename(spec_path)[:-5]
     if src.get('mode') != 'story': raise SystemExit('REFUSED: only story Reels (since 23/12) can be narrated')
     s = copy.deepcopy(src); lines = []; bad = []
+    SP = json.load(open(HERE + '/spoken.json'))
     def speak(text, override=None):
+        override = override or SP.get(text)
         r = voice.say(override or text)
         if not r['ok']: bad.append(dict(text=text, heard=r['heard'], match=r['match'], numbers=r['numbers_missed']))
         return r
