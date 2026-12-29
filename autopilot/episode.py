@@ -20,6 +20,25 @@ def category(p):
     if 'MARCHÉ' in s and slot == '1400': return 'marche'
     return {'0600': 'lieux', '1400': 'activites', '1800': 'saveurs'}.get(slot, 'lieux')
 
+def polish(src, cover, dst):
+    """The approved cover opens the video (0.4 s, thumbnail included) and no black frame remains: a black frame takes the picture before it."""
+    import cv2, numpy as np
+    cap = cv2.VideoCapture(src); c = cv2.imread(cover)
+    if c is None: raise SystemExit(f'REFUSED: approved cover missing {cover}')
+    k = max(1080 / c.shape[1], 1920 / c.shape[0]); c = cv2.resize(c, None, fx=k, fy=k, interpolation=cv2.INTER_AREA); y, x = (c.shape[0] - 1920) // 2, (c.shape[1] - 1080) // 2; c = c[y:y+1920, x:x+1080]
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', '1080x1920', '-r', '30', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', dst], stdin=subprocess.PIPE)
+    for _ in range(12): pr.stdin.write(c.tobytes())
+    good = c; fixed = 0
+    while True:
+        ok, a = cap.read()
+        if not ok: break
+        if (a[300:1700:8, ::8].max(axis=2) > 20).mean() < .02: a = good; fixed += 1
+        else: good = a
+        pr.stdin.write(a.tobytes())
+    pr.stdin.close()
+    if pr.wait(): raise RuntimeError('ffmpeg')
+    return fixed
+
 def srt(rows, path):
     f = lambda t: f'{int(t//3600):02d}:{int(t%3600//60):02d}:{int(t%60):02d},{int(t%1*1000):03d}'
     open(path, 'w').write('\n'.join(f'{i}\n{f(a)} --> {f(b)}\n{x}\n' for i, (a, b, x) in enumerate(rows, 1)))
@@ -63,6 +82,8 @@ def build(spec_path, out, platforms):
     tmp = f'{out}/{eid}.narrated.json'; json.dump(s, open(tmp, 'w'), ensure_ascii=False, indent=1)
     silent = f'{out}/{eid}.silent.mp4'
     subprocess.run([sys.executable, f'{ROOT}/reel-template/reel.py', tmp, silent], check=True)
+    pol = f'{out}/{eid}.polished.mp4'; held = polish(silent, f'{ROOT}/covers/{eid}.jpg', pol); silent = pol; T = round(T + .4, 2)
+    clips = [(a + .4, r) for a, r in clips]; fr = [(a + .4, b + .4, x) for a, b, x in fr]; en = [(a + .4, b + .4, x) for a, b, x in en]
     cmd = ['ffmpeg', '-v', 'error', '-y', '-stream_loop', '-1', '-i', f"{ROOT}/assets/music/{tr['file']}"]
     for _, r in clips: cmd += ['-i', r['path']]
     fl = [f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(a*1000)}|{int(a*1000)}[v{i}]" for i, (a, _) in enumerate(clips, 1)]

@@ -50,6 +50,8 @@ def video(rep_p, qid, plat, vid):
     st = subprocess.run(['ffmpeg', '-i', vid, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', st)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', st)[-1])
     if not -20 <= I <= -13 or pk > -0.3: e.append(f'sound level {I} LUFS, peak {pk}')
+    bl = subprocess.run(['ffmpeg', '-i', vid, '-vf', 'crop=1080:1400:0:300,blackdetect=d=0.06:pix_th=0.06:pic_th=0.98', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    if 'black_start' in bl: e.append('black moment at ' + ', '.join(re.findall(r'black_start:([\d.]+)', bl)) + ' s')
     e += text_rules(q, plat); x = dup(qid, plat, sha(vid)); e += [x] if x else []
     return e, dict(loudness=I, peak=pk, clear=round(ratio, 2), seconds=round(d, 1))
 def pin(qid, f):
