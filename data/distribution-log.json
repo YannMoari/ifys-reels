@@ -109,11 +109,17 @@
     [
      "2026-12-29T15:58:03+00:00",
      "sending"
+    ],
+    [
+     "2026-12-29T15:58:19+00:00",
+     "published"
     ]
    ],
-   "status": "sending",
-   "at": "2026-12-29T15:58:03+00:00",
-   "sha256": "73fcacf34ddd13bb5df855d0378309f8409ec69f1eaf853e524519084ecea178"
+   "status": "published",
+   "at": "2026-12-29T15:58:19+00:00",
+   "sha256": "73fcacf34ddd13bb5df855d0378309f8409ec69f1eaf853e524519084ecea178",
+   "post_id": "7724755575048834343",
+   "url": "https://www.tiktok.com/@ifys.french/video/7724755575048834343"
   }
  ]
 }
