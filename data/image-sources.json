@@ -1667,7 +1667,6 @@
    "used_in": [
     "reel-template/specs/2026-12-30-0600.json",
     "reel-template/specs/2026-12-30-1400.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice-cover.json",
     "carnet-template/configs/2026-12-30-nice.json",
     "covers/2026-12-30-covers.json"
@@ -1681,10 +1680,8 @@
    "used_in": [
     "reel-template/specs/2026-12-30-0600.json",
     "reel-template/specs/2026-12-30-1400.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice-cover.json",
-    "carnet-template/configs/2026-12-30-nice.json",
-    "covers/2026-12-30-covers.json"
+    "carnet-template/configs/2026-12-30-nice.json"
    ]
   },
   "https://images.unsplash.com/photo-1758973137415-19581a049598": {
@@ -1695,7 +1692,6 @@
    "used_in": [
     "reel-template/specs/2026-12-30-0600.json",
     "reel-template/specs/2026-12-30-1400.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice.json",
     "covers/2026-12-30-covers.json"
    ]
@@ -1707,7 +1703,6 @@
    "licence": "Unsplash License – https://unsplash.com/license",
    "used_in": [
     "reel-template/specs/2026-12-30-0600.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice.json"
    ]
   },
@@ -1731,7 +1726,6 @@
    "licence": "Unsplash License – https://unsplash.com/license",
    "used_in": [
     "reel-template/specs/2026-12-30-0600.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice.json"
    ]
   },
@@ -1752,7 +1746,6 @@
    "licence": "Unsplash License – https://unsplash.com/license",
    "used_in": [
     "reel-template/specs/2026-12-30-1400.json",
-    "reel-template/specs/2026-12-30-1800.json",
     "carnet-template/configs/2026-12-30-nice.json"
    ]
   },
@@ -1764,6 +1757,84 @@
    "used_in": [
     "reel-template/specs/2026-12-30-1800.json"
    ]
+  },
+  "https://images.pexels.com/photos/19007313/pexels-photo-19007313.jpeg": {
+   "date": "2026-12-30",
+   "source": "Pexels",
+   "url": "https://images.pexels.com/photos/19007313/pexels-photo-19007313.jpeg",
+   "licence": "Pexels License",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Edoardo Colombo"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/5f/Socca_maison_en_janvier_2023_%282%29.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Socca_maison_en_janvier_2023_%282%29.jpg",
+   "licence": "CC0",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Benoît Prieur"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pissaladi%C3%A8re.familiale.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pissaladi%C3%A8re.familiale.jpg",
+   "licence": "CC0",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Paul Munhoven"
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg",
+   "licence": "CC0",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Andy Li"
+  },
+  "https://commons.wikimedia.org/wiki/Special:FilePath/Salade_ni%C3%A7oise_004.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Salade_ni%C3%A7oise_004.jpg",
+   "licence": "CC0",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Arnaud 25"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/9/96/Petits_farcis_ni%C3%A7ois.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Petits_farcis_ni%C3%A7ois.jpg",
+   "licence": "Domaine public",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json",
+    "covers/2026-12-30-covers.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Tangopaso ; photo prise à Antibes"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Farandole_mon%C3%A9gasque_8.jpg": {
+   "date": "2026-12-30",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Farandole_mon%C3%A9gasque_8.jpg",
+   "licence": "CC0",
+   "used_in": [
+    "reel-template/specs/2026-12-30-1800.json"
+   ],
+   "verified": "2026-12-29",
+   "note": "Mx. Granger ; photo prise à Monaco"
   }
  }
 }

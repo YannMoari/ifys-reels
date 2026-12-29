@@ -61,3 +61,7 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - Pas de photo libre vérifiable pour les plats niçois → SAVEURS impossible. L'accord option A du 28/12 ne valait que pour mardi : je ne l'étends pas.
 - PRÉPARÉ (en attente d'accord) : 3 Reels, Carnet 16 cartes, couvertures, carte, promo, légendes ; 18:00 = « LE SAVIEZ-VOUS ? ». Plan : ops/plans/2026-12-30-nice.md.
 - PROPOSÉ à Stephanie : A (même formule que mardi) / B (ses photos) / D (pas de publication).
+
+## 29/12 (12:14) — Mercredi 30/12 : Nice APPROUVÉ, SAVEURS remplace « LE SAVIEZ-VOUS ? » à 18:00
+- Accord explicite de Stephanie (autre conversation) : journée complète. Reel 18:00 « Six saveurs de Nice », couverture et légendes remplacés ; QC PASS. Rien d'autre modifié.
+- Les 6 rappels du 30/12 existent déjà : les contrôles de 19:05 et 05:10 n'ont rien à créer.
