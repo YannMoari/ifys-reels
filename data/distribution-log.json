@@ -1,0 +1,45 @@
+{
+ "_doc": "IFYS distribution log: one entry per item and platform. Never delete a line.",
+ "items": [
+  {
+   "id": "strasbourg-vent-du-diable",
+   "platform": "youtube",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T14:36:01+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T14:36:01+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T14:36:01+00:00",
+   "sha256": "7d7ab0cc8e042030a827e06d6a65b02b9bfa4530208370db252b1f1673080960",
+   "post_id": "8NHIVUPIax4",
+   "url": "https://www.youtube.com/shorts/8NHIVUPIax4"
+  },
+  {
+   "id": "strasbourg-vent-du-diable",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T14:36:02+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T14:36:02+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T14:36:02+00:00",
+   "sha256": "724f8d18b9647b7250a901fbd0f4a5501562e96d9ea1b970cd5b6640da12768d",
+   "post_id": "7724710974984342823",
+   "url": "https://www.tiktok.com/@ifys489/video/7724710974984342823"
+  }
+ ]
+}
