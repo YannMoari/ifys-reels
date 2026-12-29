@@ -1,5 +1,5 @@
 {
- "_doc": "Base destinations IFYS (21/12/2026). Statuts: publie = preuve (permalien) · programme = planifié pas encore publié · identifie = recherché/créé mais non publié · reserve = gardé pour une future campagne (à vérifier avant usage). Ne jamais marquer 'publie' sans permalien. Mettre à jour après chaque publication (tools/log_pub.py).",
+ "_doc": "Base destinations IFYS (21/12/2026). Statuts: publie = preuve (permalien) · programme = planifié pas encore publié · identifie = recherché/créé mais non publié · reserve = gardé pour une future campagne (à vérifier avant usage). Ne jamais marquer 'publie' sans permalien. Mettre à jour après chaque publication (tools/log_pub.py). category, famous (yes/no) et selection_reason : obligatoires pour tout nouvel épisode (RULES § 3 ter, tools/rotation.py).",
  "destinations": [
   {
    "id": "rocamadour",
@@ -35,7 +35,9 @@
    "reserved": [],
    "future_destinations": [],
    "sources": [],
-   "note": "Ancien format (posts photo), avant les Reels/Carnet."
+   "note": "Ancien format (posts photo), avant les Reels/Carnet.",
+   "category": "villes-villages-historiques",
+   "famous": "yes"
   },
   {
    "id": "mont-saint-michel",
@@ -91,7 +93,9 @@
    "reserved": [],
    "future_destinations": [],
    "sources": [],
-   "note": "Ancien format."
+   "note": "Ancien format.",
+   "category": "atlantique-manche",
+   "famous": "yes"
   },
   {
    "id": "gavarnie",
@@ -247,7 +251,9 @@
     "Argelès-Gazost"
    ],
    "sources": [],
-   "note": "Le Reel du 16/12 mentionnait Eleni (règle abandonnée depuis)."
+   "note": "Le Reel du 16/12 mentionnait Eleni (règle abandonnée depuis).",
+   "category": "montagne",
+   "famous": "yes"
   },
   {
    "id": "saint-germain-des-pres",
@@ -354,7 +360,9 @@
     "Paris, épisode 2 (24/12)"
    ],
    "sources": [],
-   "note": "2 Reels Instagram du 18/12 sans légende (DhFuUgKDAcE, DhGIl7DGwlW) : contenu non identifié, à vérifier."
+   "note": "2 Reels Instagram du 18/12 sans légende (DhFuUgKDAcE, DhGIl7DGwlW) : contenu non identifié, à vérifier.",
+   "category": "grandes-villes",
+   "famous": "yes"
   },
   {
    "id": "france-insolite-ep1",
@@ -580,13 +588,15 @@
     "https://www.tourisme-occitanie.com/destinations/sites-unesco/cite-medievale-de-carcassonne/",
     "https://www.tourisme-carcassonne.fr/en/highligths/the-magic-of-christmas/",
     "https://www.audetourisme.com/en/see-and-do/not-to-be-missed/castelnaudary-cassoulet/"
-   ]
+   ],
+   "category": "villes-villages-historiques",
+   "famous": "yes"
   },
   {
    "id": "colmar",
    "dest": "Colmar",
    "dept": "Haut-Rhin (68)",
-   "region": "Grand Est (Alsace)",
+   "region": "Grand Est",
    "series": "departement",
    "date": "2026-12-22",
    "published": {
@@ -712,7 +722,9 @@
     "https://inao.gouv.fr/node/5877/printable/pdf",
     "https://noel.strasbourg.eu/en/recettes-de-noel",
     "https://www.nps.gov/museum/exhibits/statue_liberty/exb/Imagining_Liberty/Bartholdi_Designing_Liberty/Bartholdi%20portrait-008.html"
-   ]
+   ],
+   "category": "villes-villages-historiques",
+   "famous": "yes"
   },
   {
    "id": "dijon",
@@ -782,7 +794,9 @@
      "name": "La chouette (sculpture)",
      "note": "seule photo trouvée en CC BY-SA : non utilisée"
     }
-   ]
+   ],
+   "category": "villes-villages-historiques",
+   "famous": "yes"
   },
   {
    "id": "marais",
@@ -853,7 +867,9 @@
      "name": "Hôtel de Sully",
      "note": "aucune photo libre trouvée"
     }
-   ]
+   ],
+   "category": "grandes-villes",
+   "famous": "yes"
   },
   {
    "id": "strasbourg",
@@ -906,7 +922,9 @@
      "name": "Grand Sapin de la place Kléber",
      "note": "aucune photo libre vérifiée : texte seulement"
     }
-   ]
+   ],
+   "category": "grandes-villes",
+   "famous": "yes"
   },
   {
    "id": "uzes",
@@ -915,7 +933,9 @@
    "region": "Occitanie",
    "series": "marche",
    "status": "reserve",
-   "note": "Réservé (Stephanie 25/12 10:52) : pas le 26/12 ; futur samedi seulement avec photos authentiques vérifiées. Plan : ops/plans/2026-12-26-uzes.md"
+   "note": "Réservé (Stephanie 25/12 10:52) : pas le 26/12 ; futur samedi seulement avec photos authentiques vérifiées. Plan : ops/plans/2026-12-26-uzes.md",
+   "category": "villes-villages-historiques",
+   "famous": "no"
   },
   {
    "id": "marches-provencaux",
@@ -952,7 +972,9 @@
       "proof": "https://www.instagram.com/reel/Dhau7WaC6dQ/"
      }
     ]
-   }
+   },
+   "category": "villes-villages-historiques",
+   "famous": "yes"
   },
   {
    "id": "chamonix",
@@ -989,7 +1011,9 @@
       "proof": "https://www.instagram.com/reel/DhdTtniiaOj/"
      }
     ]
-   }
+   },
+   "category": "montagne",
+   "famous": "yes"
   },
   {
    "id": "bordeaux",
@@ -1020,7 +1044,9 @@
       "proof": "https://www.instagram.com/reel/Dhf4lf9Ktnw/"
      }
     ]
-   }
+   },
+   "category": "grandes-villes",
+   "famous": "yes"
   },
   {
    "id": "saint-malo",
@@ -1045,7 +1071,9 @@
       "proof": "https://www.instagram.com/reel/DhiB12TSnTx/"
      }
     ]
-   }
+   },
+   "category": "atlantique-manche",
+   "famous": "yes"
   },
   {
    "id": "nice",
@@ -1058,7 +1086,9 @@
    "series": null,
    "status": "programme",
    "published": {},
-   "note": "Accord de Stephanie le 29/12 (12:14) : journée complète, SAVEURS « Six saveurs de Nice » à 18:00. Plan : ops/plans/2026-12-30-nice.md"
+   "note": "Accord de Stephanie le 29/12 (12:14) : journée complète, SAVEURS « Six saveurs de Nice » à 18:00. Plan : ops/plans/2026-12-30-nice.md",
+   "category": "mediterranee",
+   "famous": "yes"
   }
  ]
 }
