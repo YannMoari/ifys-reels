@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""BLOCKING gate. Exit 1 = this item is not published; the reasons go into the report email.
+  python3 autopilot/gate.py REPORT.json QUEUE_ID PLATFORM VIDEO     (video)
+  python3 autopilot/gate.py --pin QUEUE_ID IMAGE                    (Pinterest)"""
+import sys, os, re, json, hashlib, subprocess, difflib
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); sys.path.insert(0, ROOT + '/tools')
+CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'
+BANKS = re.compile(r'unsplash|pexels|pixabay|wikimedia|shutterstock|istock|getty|freepik|📷', re.I)
+BAD = ('partagez', 'share this', 'eleni', 'institut français', 'tag a friend')
+OKLIC = ('Unsplash License', 'Pexels License', 'Pixabay Content License')
+sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
+def log(): return json.load(open(LOG))['items'] if os.path.exists(LOG) else []
+def dup(qid, plat, h=None):
+    """Same item or same file already sent (or possibly sent) to this platform."""
+    for x in log():
+        if x['platform'] == plat and x['status'] in ('published', 'scheduled', 'sending', 'unknown') and (x['id'] == qid or (h and x.get('sha256') == h)): return f"already {x['status']} on {plat} ({x.get('url') or x.get('post_id') or x['at']})"
+def text_rules(q, plat):
+    e = []; t = q['text']; tags = re.findall(r'#\w+', t)
+    if BANKS.search(t): e.append('image bank named in the public text')
+    e += [f'forbidden wording « {b} »' for b in BAD if b in t.lower()]
+    if len(tags) > 5: e.append(f'{len(tags)} hashtags (max 5)')
+    if plat == 'youtube' and not (0 < len(q['title']) <= 100 and len(t) <= 5000): e.append('YouTube title or description length')
+    if plat == 'tiktok' and len(t) > 2200: e.append('TikTok caption too long')
+    if plat == 'tiktok' and re.search(r'DELF|DALF|IGCSE|https?://', t): e.append('sales message or link in a TikTok caption')
+    if plat == 'pinterest' and not (len(q['title']) <= 100 and len(t) <= 500 and q['link'].startswith('https://ifys.nanocorp.app/')): e.append('Pin title, description or link')
+    return e
+def video(rep_p, qid, plat, vid):
+    e = []; r = json.load(open(rep_p)); q = next(x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid); s = json.load(open(f"{ROOT}/{r['spec']}")); q = dict(id=qid, **q[plat])
+    J = json.load(open(ROOT + '/data/image-sources.json'))['images']; dep = json.load(open(ROOT + '/data/image-sources.json'))
+    day = os.path.basename(r['spec'])[:10]
+    if r['id'] != next(x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid)['reel']: e.append('report belongs to another Reel')
+    pub = [x for x in json.load(open(ROOT + '/data/publications.json'))['items'] if x['date'] == day and x['slot'][:5].replace(':', '') == r['id'][11:15] and x['status'] == 'published' and x['platform'] == 'instagram']
+    if not pub: e.append('the Reel is not recorded as published on Instagram: not approved content')
+    for u in r['images']:
+        k = re.sub(r'\?.*', '', u); hit = J.get(k)
+        if not hit: e.append(f'photo without a source record: {k}')
+        elif not hit['licence'].startswith(OKLIC): e.append(f"photo licence not accepted: {hit['licence']}")
+    lic = open(ROOT + '/assets/music/LICENSES.md').read()
+    if r['music']['file'] not in lic: e.append('music licence not verified')
+    if r['music']['title'] not in q['text'] or 'Kevin MacLeod' not in q['text'] or r['music']['licence'] not in q['text']: e.append(f"music credit missing or wrong (needs {r['music']['title']}, {r['music']['licence']})")
+    if r['files'].get(plat, {}).get('sha256') != sha(vid): e.append('file changed since it was checked')
+    p = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,codec_name,width,height:format=duration,size', '-of', 'json', vid]))
+    v = next(x for x in p['streams'] if x['codec_type'] == 'video'); d = float(p['format']['duration'])
+    if (v['width'], v['height'], v['codec_name']) != (1080, 1920, 'h264') or not any(x['codec_type'] == 'audio' for x in p['streams']): e.append('wrong video format or no sound')
+    if not 39 <= d <= 61: e.append(f'{d:.0f} s (rule: 40–60 s)')
+    if any(x['match'] < CFG['limits']['min_asr_match'] for x in r['voice']['sentences']): e.append('a sentence is not spoken clearly')
+    import voice
+    full = voice.heard(vid); ratio = difflib.SequenceMatcher(None, ''.join(voice._norm(' '.join(x['text'] for x in r['voice']['sentences']))), ''.join(voice._norm(full)), autojunk=False).ratio()
+    if ratio < .80: e.append(f'voice not clear enough over the music ({ratio:.2f})')
+    st = subprocess.run(['ffmpeg', '-i', vid, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', st)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', st)[-1])
+    if not -20 <= I <= -13 or pk > -0.3: e.append(f'sound level {I} LUFS, peak {pk}')
+    e += text_rules(q, plat); x = dup(qid, plat, sha(vid)); e += [x] if x else []
+    return e, dict(loudness=I, peak=pk, clear=round(ratio, 2), seconds=round(d, 1))
+def pin(qid, f):
+    from PIL import Image
+    q = next(x for x in json.load(open(HERE + '/queue.json'))['pins'] if x['id'] == qid); e = text_rules(q, 'pinterest'); im = Image.open(f)
+    if im.size != (1000, 1500): e.append(f'Pin size {im.size}')
+    if sha(f) != q['sha256']: e.append('image changed since it was checked')
+    if not q.get('photo') or not q.get('licence', '').startswith(OKLIC): e.append('photo licence missing')
+    import datetime as dt; m = dt.date.today().isoformat()[:7]
+    if sum(x['platform'] == 'pinterest' and x['at'][:7] == m for x in log()) >= CFG['limits']['pins_per_month']: e.append('monthly limit of the free Metricool plan reached')
+    x = dup(qid, 'pinterest', sha(f)); e += [x] if x else []; return e, {}
+if __name__ == '__main__':
+    e, info = pin(*sys.argv[2:4]) if sys.argv[1] == '--pin' else video(*sys.argv[1:5])
+    print(json.dumps(dict(result='REFUSED' if e else 'PASS', reasons=e, measures=info), ensure_ascii=False, indent=1)); sys.exit(bool(e))

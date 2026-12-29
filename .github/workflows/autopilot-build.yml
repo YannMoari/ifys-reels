@@ -1,0 +1,32 @@
+name: IFYS build narrated videos
+on:
+  push:
+    branches: [autopilot]
+    paths: ['autopilot/jobs/*.json']
+permissions: {contents: write}
+concurrency: {group: ifys-build, cancel-in-progress: false}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: {ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}', IFYS_CACHE: /home/runner/ifys-cache}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/cache@v4
+        with: {path: /home/runner/ifys-cache, key: voice-v1}
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libcairo2 fonts-noto-color-emoji
+      - run: pip install -q kokoro-onnx soundfile faster-whisper "av<16" opencv-python-headless numpy pillow cairocffi
+      - run: python3 autopilot/build_jobs.py
+      - name: Publish the finished files as a release (public links, nothing added to the repository)
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          for d in build/*/; do id=$(basename "$d"); [ -f "$d/PASS" ] || continue
+            gh release view "v-$id" >/dev/null 2>&1 || gh release create "v-$id" --target autopilot --prerelease --title "IFYS $id" --notes "Built and checked automatically"
+            gh release upload "v-$id" "$d"*-youtube.mp4 "$d"*-tiktok.mp4 "$d"*.srt "$d"*.report.json --clobber; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: build-report, path: build/summary.json, if-no-files-found: ignore}

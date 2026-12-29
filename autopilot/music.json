@@ -1,0 +1,6 @@
+{"_doc": "Only tracks whose licence is verified in assets/music/LICENSES.md. Public credit is mandatory for all of them.",
+ "tracks": [
+ {"file": "folk.mp3", "title": "Folk Round", "licence": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "fits": ["lieux", "destination", "insolite", "quartier"]},
+ {"file": "carefree.mp3", "title": "Carefree", "licence": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "fits": ["activites", "famille", "marche"]},
+ {"file": "parisian.mp3", "title": "Parisian", "licence": "CC BY 3.0", "url": "https://creativecommons.org/licenses/by/3.0/", "fits": ["saveurs", "saviez"]}
+ ]}

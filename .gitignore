@@ -1,3 +1,5 @@
 __pycache__/
 map-template/out/
 *.tmp.mp4
+build/
+__pycache__/
