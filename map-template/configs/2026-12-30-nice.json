@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Nice",
+ "lat": 43.7102,
+ "lon": 7.262,
+ "dept_code": "06",
+ "dept_name": "Alpes-Maritimes",
+ "region": "Provence-Alpes-Côte d'Azur",
+ "facts": [
+  "UNESCO World Heritage since 2021",
+  "Castle Hill: 92 m above the sea"
+ ],
+ "out": "out/2026-12-30-nice"
+}

@@ -1,0 +1,18 @@
+{
+ "dest": "Nice",
+ "region": "Alpes-Maritimes ·|Côte d'Azur",
+ "lat": 43.7102,
+ "lon": 7.262,
+ "dept_code": "06",
+ "fr": "Nice & Èze",
+ "en": "The complete Nice guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1554149225-ca1f0e217de3",
+  "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17",
+  "https://images.unsplash.com/photo-1554149082-75d460afced3"
+ ],
+ "photo": "https://images.unsplash.com/photo-1554149225-ca1f0e217de3",
+ "chosen": "1 – barques du port de Nice (page vérifiée), cohérent avec la couverture 20:30"
+}

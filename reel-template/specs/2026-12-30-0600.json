@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Nice",
+ "series": "NICE · ALPES-MARITIMES",
+ "cards": [
+  {
+   "img": "maps/2026-12-30-nice.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17?fm=jpg&q=88&w=2000",
+  "l1": "Nice,",
+  "l2": "entre mer et collines",
+  "sub": "Nice, between sea and hills · Η Νίκαια, ανάμεσα σε θάλασσα και λόφους",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17?fm=jpg&q=88&w=2000",
+   "place": "Nice",
+   "text": "Nice est inscrite au patrimoine mondial de l'UNESCO depuis 2021",
+   "sub": "On the UNESCO World Heritage List since 2021 · Μνημείο UNESCO από το 2021",
+   "expr": {
+    "fr": "la baie",
+    "say": "lah BAY",
+    "en": "the bay",
+    "gr": "ο κόλπος"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3?fm=jpg&q=88&w=2000",
+   "place": "La colline du Château",
+   "text": "Depuis le belvédère, à 92 mètres, toute la ville",
+   "sub": "From the lookout, 92 m up, the whole city · Από το μπαλκόνι στα 92 μ., όλη η πόλη",
+   "expr": {
+    "fr": "le belvédère",
+    "say": "luh bel-vay-DAIR",
+    "en": "the lookout",
+    "gr": "το σημείο θέας"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598?fm=jpg&q=88&w=2000",
+   "place": "La Promenade des Anglais",
+   "text": "En 1824, ce n'était qu'un petit chemin au bord de l'eau",
+   "sub": "In 1824, it was just a small path by the water · Το 1824 ήταν ένα μονοπάτι δίπλα στο νερό",
+   "expr": {
+    "fr": "le chemin",
+    "say": "luh shuh-MAN",
+    "en": "the path",
+    "gr": "το μονοπάτι"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1528473734133-1bf079d5cc49?fm=jpg&q=88&w=2000",
+   "place": "Le Vieux-Nice",
+   "text": "Des ruelles étroites et des façades ocre",
+   "sub": "Narrow lanes and ochre façades · Στενά δρομάκια και ώχρες προσόψεις"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1554149225-ca1f0e217de3?fm=jpg&q=88&w=2000",
+   "place": "Le port de Nice",
+   "text": "Des barques colorées dans le port",
+   "sub": "Colourful boats in the harbour · Πολύχρωμες βάρκες στο λιμάνι"
+  }
+ ],
+ "end": {
+  "chip": "Nice",
+  "carnet": "Le Carnet de Nice · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1491166617655-0723a0999cfc?fm=jpg&q=88&w=2000",
+  "title": "Mer, ruelles ou colline ?",
+  "sub": "Sea, lanes or hill? · Θάλασσα, δρομάκια ή λόφος;"
+ }
+}

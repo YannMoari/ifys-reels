@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Nice",
+ "series": "NICE · ALPES-MARITIMES",
+ "cards": [
+  {
+   "img": "maps/2026-12-30-nice.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1758973137415-19581a049598?fm=jpg&q=88&w=2000",
+  "l1": "Une journée",
+  "l2": "à Nice ?",
+  "sub": "A day in Nice? · Μια μέρα στη Νίκαια;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598?fm=jpg&q=88&w=2000",
+   "place": "La Promenade des Anglais",
+   "text": "Se promener le long de la mer, sur la Promenade",
+   "sub": "Stroll along the sea on the Promenade · Βόλτα δίπλα στη θάλασσα",
+   "expr": {
+    "fr": "se promener",
+    "say": "suh prom-NAY",
+    "en": "to stroll",
+    "gr": "κάνω βόλτα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3?fm=jpg&q=88&w=2000",
+   "place": "La colline du Château",
+   "text": "Monter au parc du Château : 19 hectares de verdure",
+   "sub": "Climb to Castle Hill park: 19 hectares of green · Ανέβα στο πάρκο: 19 εκτάρια πράσινο",
+   "expr": {
+    "fr": "monter",
+    "say": "mohn-TAY",
+    "en": "to climb up",
+    "gr": "ανεβαίνω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17?fm=jpg&q=88&w=2000",
+   "place": "Nice",
+   "text": "D'en haut, la vue sur toute la baie des Anges",
+   "sub": "From up high, a view over the whole Baie des Anges · Θέα σε όλο τον κόλπο"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1585828771013-fef26a74a74f?fm=jpg&q=88&w=2000",
+   "place": "Nice",
+   "text": "Faire son marché : légumes frais sur les étals",
+   "sub": "Go to the market: fresh vegetables on the stalls · Αγορά: φρέσκα λαχανικά στους πάγκους",
+   "expr": {
+    "fr": "le marché",
+    "say": "luh mar-SHAY",
+    "en": "the market",
+    "gr": "η αγορά"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1657416420144-f0496de340b6?fm=jpg&q=88&w=2000",
+   "place": "Èze",
+   "text": "À Èze, un jardin exotique à 429 mètres",
+   "sub": "In Èze, an exotic garden at 429 m · Στο Èze, εξωτικός κήπος στα 429 μ."
+  }
+ ],
+ "end": {
+  "chip": "Nice",
+  "carnet": "Le Carnet de Nice · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1554149225-ca1f0e217de3?fm=jpg&q=88&w=2000",
+  "title": "Et toi, tu choisis quoi ?",
+  "sub": "Promenade, park or market? · Περίπατος, πάρκο ή αγορά;"
+ }
+}

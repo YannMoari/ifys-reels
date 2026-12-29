@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-30",
+ "dest": "Nice",
+ "cover_spec": "carnet-template/configs/2026-12-30-nice-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17",
+   "license": "Unsplash License",
+   "place": "Nice",
+   "title": "En une journée",
+   "fr": "« l'après-midi » /la-pray-mee-DEE/",
+   "en": "our idea: the Promenade in the morning, Castle Hill and the old town in the afternoon",
+   "gr": "Ιδέα: ο Περίπατος το πρωί, ο λόφος και η παλιά πόλη το απόγευμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/",
+   "sources": [
+    "https://www.explorenicecotedazur.com/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1657416420144-f0496de340b6",
+   "license": "Unsplash License",
+   "place": "Èze",
+   "title": "En bus",
+   "fr": "« le bus » /luh BÜSS/",
+   "en": "to reach Èze village from Nice, take bus 82",
+   "gr": "Για το Èze από τη Νίκαια, λεωφορείο 82",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/?p=11465",
+   "sources": [
+    "https://www.explorenicecotedazur.com/?p=11465"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17",
+   "license": "Unsplash License",
+   "place": "Nice",
+   "title": "La baie des Anges",
+   "fr": "« la baie » /lah BAY/",
+   "en": "Nice and its bay, on the UNESCO World Heritage List since 2021",
+   "gr": "Η Νίκαια και ο κόλπος της, στην UNESCO από το 2021",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/fr/list/1635",
+   "sources": [
+    "https://whc.unesco.org/fr/list/1635"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3",
+   "license": "Unsplash License",
+   "place": "La colline du Château",
+   "title": "À 92 mètres",
+   "fr": "« le belvédère » /luh bel-vay-DAIR/",
+   "en": "from the lookout, 92 m up, you see the whole city",
+   "gr": "Από το σημείο θέας στα 92 μ. βλέπεις όλη την πόλη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "nice.fr",
+   "info_url": "https://www.nice.fr/fr/patrimoine-et-culture/le-chateau",
+   "sources": [
+    "https://www.nice.fr/fr/patrimoine-et-culture/le-chateau"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598",
+   "license": "Unsplash License",
+   "place": "La Promenade des Anglais",
+   "title": "Face à la mer",
+   "fr": "« la promenade » /lah prom-NAD/",
+   "en": "a seafront walk that began as a small path in 1824",
+   "gr": "Παραλιακός περίπατος, μονοπάτι το 1824",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/fr/list/1635",
+   "sources": [
+    "https://whc.unesco.org/fr/list/1635"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1528473734133-1bf079d5cc49",
+   "license": "Unsplash License",
+   "place": "Le Vieux-Nice",
+   "title": "Les ruelles",
+   "fr": "« la ruelle » /lah rü-EL/",
+   "en": "narrow lanes and ochre façades in the old town",
+   "gr": "Στενά δρομάκια και ώχρες προσόψεις στην παλιά πόλη",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/",
+   "sources": [
+    "https://www.explorenicecotedazur.com/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1554149225-ca1f0e217de3",
+   "license": "Unsplash License",
+   "place": "Le port de Nice",
+   "title": "Les barques",
+   "fr": "« la barque » /lah BARK/",
+   "en": "colourful boats moored in the harbour",
+   "gr": "Πολύχρωμες βάρκες στο λιμάνι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/parcours-unesco/",
+   "sources": [
+    "https://www.explorenicecotedazur.com/parcours-unesco/"
+   ]
+  },
+  {
+   "map": "map-template/out/2026-12-30-nice-feed.png",
+   "map_config": "configs/2026-12-30-nice.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598",
+   "license": "Unsplash License",
+   "place": "La Promenade des Anglais",
+   "title": "Se promener",
+   "fr": "« se promener » /suh prom-NAY/",
+   "en": "stroll along the sea on the Promenade des Anglais",
+   "gr": "Βόλτα δίπλα στη θάλασσα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/fr/list/1635",
+   "sources": [
+    "https://whc.unesco.org/fr/list/1635"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3",
+   "license": "Unsplash License",
+   "place": "La colline du Château",
+   "title": "Monter au parc",
+   "fr": "« monter » /mohn-TAY/",
+   "en": "climb up to Castle Hill park: 19.3 hectares of green",
+   "gr": "Ανέβα στο πάρκο του Κάστρου: 19,3 εκτάρια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "nice.fr",
+   "info_url": "https://www.nice.fr/fr/patrimoine-et-culture/le-chateau",
+   "sources": [
+    "https://www.nice.fr/fr/patrimoine-et-culture/le-chateau"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1585828771013-fef26a74a74f",
+   "license": "Unsplash License",
+   "place": "Nice",
+   "title": "Au marché",
+   "fr": "« le marché » /luh mar-SHAY/",
+   "en": "fresh vegetables on the market stalls",
+   "gr": "Φρέσκα λαχανικά στους πάγκους της αγοράς",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/en/info/marche-aux-fruits-legumes-et-maree-du-cours-saleya-en",
+   "sources": [
+    "https://www.explorenicecotedazur.com/en/info/marche-aux-fruits-legumes-et-maree-du-cours-saleya-en"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1657416420144-f0496de340b6",
+   "license": "Unsplash License",
+   "place": "Èze",
+   "title": "Le jardin exotique",
+   "fr": "« le jardin » /luh zhar-DAN/",
+   "en": "in Èze, an exotic garden at 429 m above the sea",
+   "gr": "Στο Èze, εξωτικός κήπος στα 429 μ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "cotedazurfrance.fr",
+   "info_url": "https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/",
+   "sources": [
+    "https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3",
+   "license": "Unsplash License",
+   "place": "La colline du Château",
+   "title": "Nikaia",
+   "fr": "« fonder » /fohn-DAY/",
+   "en": "Greeks from Massalia founded Nikaia here in the 3rd century BC",
+   "gr": "Έλληνες της Μασσαλίας ίδρυσαν εδώ τη Νίκαια τον 3ο αι. π.Χ.",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/?p=9916",
+   "sources": [
+    "https://www.explorenicecotedazur.com/?p=9916"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598",
+   "license": "Unsplash License",
+   "place": "La Promenade des Anglais",
+   "title": "Un nom anglais",
+   "fr": "« l'hiver » /lee-VAIR/",
+   "en": "named after the British winter visitors who made the path in 1824",
+   "gr": "Από τους Βρετανούς που ξεχειμώνιαζαν εδώ το 1824",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "whc.unesco.org",
+   "info_url": "https://whc.unesco.org/fr/list/1635",
+   "sources": [
+    "https://whc.unesco.org/fr/list/1635"
+   ]
+  },
+  {
+   "cat": "LE SAVIEZ-VOUS ?",
+   "img": "https://images.unsplash.com/photo-1657416420144-f0496de340b6",
+   "license": "Unsplash License",
+   "place": "Èze",
+   "title": "La Corse ?",
+   "fr": "« par temps clair » /par tahn KLAIR/",
+   "en": "from Èze's garden, on a clear day, you can see Corsica",
+   "gr": "Από τον κήπο του Èze, με καθαρό ουρανό, φαίνεται η Κορσική",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "cotedazurfrance.fr",
+   "info_url": "https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/",
+   "sources": [
+    "https://cotedazurfrance.fr/offres/jardin-exotique-deze-eze-fr-3001019/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1491166617655-0723a0999cfc",
+   "license": "Unsplash License",
+   "place": "Nice",
+   "title": "Flâner en ville",
+   "fr": "« flâner » /flah-NAY/",
+   "en": "end the day wandering through the city centre",
+   "gr": "Τέλειωσε τη μέρα με βόλτα στο κέντρο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "explorenicecotedazur.com",
+   "info_url": "https://www.explorenicecotedazur.com/",
+   "sources": [
+    "https://www.explorenicecotedazur.com/"
+   ]
+  }
+ ]
+}

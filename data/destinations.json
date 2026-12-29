@@ -1040,6 +1040,18 @@
      }
     ]
    }
+  },
+  {
+   "id": "nice",
+   "name": "Nice",
+   "dept": "Alpes-Maritimes (06)",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.7102,
+   "lon": 7.262,
+   "date": "2026-12-30",
+   "series": null,
+   "status": "prepared-awaiting-approval",
+   "published": {}
   }
  ]
 }

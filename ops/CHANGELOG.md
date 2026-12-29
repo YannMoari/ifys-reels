@@ -56,3 +56,8 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - Technique (pas de règle éditoriale) : ajout du libellé de couverture 'saviez' = « LE SAVIEZ-VOUS ? » dans cover-template/tile.py, et option "cat3_label" dans promo.py (défaut SAVEURS inchangé) pour la pastille de la promo.
 - Images : 9 photos Unsplash, pages vérifiées (lieu Saint-Malo/Cancale indiqué). Le fort sur l'îlot n'est pas nommé sur sa page → légendé « Saint-Malo », jamais « Fort National ». Faits non vérifiés (donjon 1424, musée, 12e s.) retirés des textes avant rendu.
 - ⚠️ Portée de l'accord : l'option A (« LE SAVIEZ-VOUS ? » à la place de SAVEURS) vaut pour mardi 29/12 uniquement. Le builder du 30/12 ne doit pas l'étendre à mercredi sans nouvel accord de Stephanie (à lui demander si SAVEURS reste impossible).
+
+## 29/12 (builder) — Mercredi 30/12 : Nice PRÉPARÉ mais NON PROGRAMMÉ
+- Pas de photo libre vérifiable pour les plats niçois → SAVEURS impossible. L'accord option A du 28/12 ne valait que pour mardi : je ne l'étends pas.
+- PRÉPARÉ (en attente d'accord) : 3 Reels, Carnet 16 cartes, couvertures, carte, promo, légendes ; 18:00 = « LE SAVIEZ-VOUS ? ». Plan : ops/plans/2026-12-30-nice.md.
+- PROPOSÉ à Stephanie : A (même formule que mardi) / B (ses photos) / D (pas de publication).
