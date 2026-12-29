@@ -151,7 +151,7 @@ La durée suit l'histoire, sans rallonger. Les images servent le récit. Le voca
    (image inadaptée, info non vérifiée).
 
 **Autonomie durable (21/12)**
-- Destination : choix libre selon l'intérêt touristique, culturel et gastronomique, sans répétition.
+- Destination : choix selon l'intérêt touristique, culturel et gastronomique, sans répétition, et toujours dans les règles de rotation du § 3 ter.
 - SAVEURS : Claude choisit l'angle le plus intéressant (producteur, spécialité, recette, restaurant, marché,
   tradition).
 - Images : qualité + licence clairement vérifiée ; si une licence est trop contraignante (ex. CC BY-SA sur une
@@ -164,6 +164,28 @@ La durée suit l'histoire, sans rallonger. Les images servent le récit. Le voca
 **Performances** : analyser Instagram et Facebook séparément chaque semaine (catégories, horaires, portée, vues,
 partages, enregistrements, commentaires, visites). Ce sont des indicateurs, pas des conclusions : on ne change pas
 toute la stratégie sur une semaine.
+
+## 3 ter. Diversité et rotation des destinations (Stephanie, 29/12/2026)
+But : un voyage choisi avec soin à travers TOUTE la France, où chaque épisode offre une expérience différente. Ce n'est pas un tirage au
+sort. S'applique à tout NOUVEL épisode ; rien de déjà approuvé ou programmé n'est modifié sans l'accord de Stephanie. Horaires, identité
+visuelle, qualité et approbation ne changent pas.
+- **Huit catégories** (champ `category`) : `mediterranee` · `atlantique-manche` · `montagne` (Alpes, Pyrénées, Jura, Vosges, Massif central) ·
+  `lacs-rivieres` · `villes-villages-historiques` · `grandes-villes` · `campagne-nature` (campagne, forêts, parcs naturels) · `iles-insolite`.
+  La catégorie est celle du paysage dominant de l'épisode. Un quartier du jeudi = `grandes-villes` ; un TOP insolite sur plusieurs régions = `iles-insolite`.
+- **Refusé** (`tools/rotation.py`, code 1) : même catégorie que l'épisode précédent ou que le suivant déjà programmé ; région déjà vue dans
+  les trois derniers épisodes ; destination déjà utilisée.
+- **À justifier** : région ou catégorie déjà bien présente dans les six derniers épisodes ; troisième destination célèbre de suite.
+- Alterner littoral, montagne, ville, campagne et patrimoine. Pas seulement les lieux célèbres : choisir régulièrement des villes et villages
+  moins connus. Couvrir toute la France, îles et outre-mer compris quand c'est pertinent. Regarder toute la semaine, pas seulement le lendemain :
+  le jeudi étant un quartier de grande ville, éviter une grande ville le mercredi et le vendredi.
+- **Saison réelle de publication** : hiver = villages de montagne, marchés de Noël (seulement s'ils sont encore ouverts), gastronomie d'hiver,
+  littoral d'hiver · printemps = jardins, campagne, marchés, villes historiques · été = plages, îles, lacs, festivals, plein air ·
+  automne = vignobles, forêts, récoltes, produits régionaux. Vérifier que les activités montrées existent à cette date. La saison ne passe
+  jamais avant l'exactitude des faits ni les autres règles.
+- **Avant de préparer un épisode** : 1) les six derniers épisodes ; 2) leurs régions et catégories ; 3) la variété apportée ; 4) assez de lieux,
+  d'activités et de saveurs, avec photos vérifiées, pour le format IFYS. Trop proche ou trop pauvre → choisir une autre destination.
+- **Trace** : `category`, `region`, `famous` (yes/no) et `selection_reason` dans `data/destinations.json`, et une ligne dans l'onglet
+  « Destination rotation » du Sheet éditorial https://claude.ai/artifact/24RHub2Av2GfV7Ft7j1iU2 (catégorie, région, raison du choix).
 
 ## 4. Carnet (09:00)
 - Le Carnet est un MINI-GUIDE PRATIQUE qui complète les Reels sans les répéter : lieux à visiter, itinéraires,

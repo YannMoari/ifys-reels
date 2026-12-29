@@ -65,3 +65,7 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 ## 29/12 (12:14) — Mercredi 30/12 : Nice APPROUVÉ, SAVEURS remplace « LE SAVIEZ-VOUS ? » à 18:00
 - Accord explicite de Stephanie (autre conversation) : journée complète. Reel 18:00 « Six saveurs de Nice », couverture et légendes remplacés ; QC PASS. Rien d'autre modifié.
 - Les 6 rappels du 30/12 existent déjà : les contrôles de 19:05 et 05:10 n'ont rien à créer.
+
+## 29/12 — Rotation géographique des destinations (demande de Stephanie)
+- ✅ RULES § 3 ter, étape 1 bis du builder, contrôle `tools/rotation.py`, catégories ajoutées aux épisodes passés, onglet « Destination rotation » du Sheet éditorial.
+- S'applique au premier épisode pas encore préparé (31/12). Nice 30/12, déjà approuvé et programmé, n'est pas modifié.
