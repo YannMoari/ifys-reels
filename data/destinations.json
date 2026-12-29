@@ -1032,7 +1032,14 @@
    "date": "2026-12-29",
    "series": null,
    "status": "programmed",
-   "published": {}
+   "published": {
+    "lieux": [
+     {
+      "name": "Une ville dans la mer",
+      "proof": "https://www.instagram.com/reel/DhhK4oCq5kF/"
+     }
+    ]
+   }
   }
  ]
 }
