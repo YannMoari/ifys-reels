@@ -25,7 +25,8 @@ en premier après `git pull --rebase` dans /home/claude/ifys-reels.
    destination ou découverte ; réutiliser d'abord les « identified »/« reserved » après nouvelle vérification).
 1 bis. **Rotation (obligatoire, RULES § 3 ter)** : `python3 tools/rotation.py --date {J+1}` montre les six derniers épisodes et les catégories à
    préférer. Proposer 2 ou 3 destinations, puis lancer `python3 tools/rotation.py --date {J+1} --id … --category … --region "…" --famous yes|no`.
-   REFUSED → autre destination, jamais de contournement. Vérifier la saison réelle et assez de matière pour les trois Reels et le Carnet.
+   REFUSED → autre destination, jamais de contournement. JUSTIFY → permis avec `--reason` et une vraie raison éditoriale. Lun–mer : trois
+   destinations nettement contrastées. Image CC0 / domaine public : `python3 tools/licence_check.py --date {J+1}` ; sans preuve, ne pas l'utiliser. Vérifier la saison réelle et assez de matière pour les trois Reels et le Carnet.
    Dès le choix fait : `category`, `region`, `famous`, `selection_reason` dans `data/destinations.json`, et une ligne dans l'onglet
    « Destination rotation » du Sheet éditorial (connecteur Claude Docs ; s'il manque, le dire dans l'e-mail). Dans le plan et l'e-mail du
    programme : catégorie, région et raison du choix. Un jour déjà approuvé ou programmé n'est pas changé.

@@ -27,5 +27,5 @@ if __name__ == '__main__':
     log = json.load(open(p)) if os.path.exists(p) else {'_doc': 'Journal interne des images IFYS : source, lien, licence, vérification. Jamais affiché dans les légendes.', 'images': {}}
     new = entries(d)
     for k, v in new.items():
-        old = log['images'].get(k, {}); v.update({x: old[x] for x in ('verified', 'note', 'page') if x in old}); log['images'][k] = v
+        old = log['images'].get(k, {}); v.update({x: old[x] for x in ('verified', 'note', 'page', 'evidence', 'licence_refused') if x in old}); v.update({'licence': old['licence']} if old.get('licence') and 'wikimedia.org' in k else {}); log['images'][k] = v
     json.dump(log, open(p, 'w'), ensure_ascii=False, indent=1); print(len(new), 'images', d)

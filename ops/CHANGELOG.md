@@ -69,3 +69,4 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 ## 29/12 — Rotation géographique des destinations (demande de Stephanie)
 - ✅ RULES § 3 ter, étape 1 bis du builder, contrôle `tools/rotation.py`, catégories ajoutées aux épisodes passés, onglet « Destination rotation » du Sheet éditorial.
 - S'applique au premier épisode pas encore préparé (31/12). Nice 30/12, déjà approuvé et programmé, n'est pas modifié.
+- ✅ 29/12 (soir, accord) : rotation affinée (catégorie récente = à justifier, plus de refus ; aucun effet du jeudi ; lun–mer contrastés). Images CC0 / domaine public acceptées avec preuve individuelle (`tools/licence_check.py`, RULES § 3 quater).

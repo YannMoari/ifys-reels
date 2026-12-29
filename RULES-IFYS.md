@@ -172,20 +172,28 @@ visuelle, qualité et approbation ne changent pas.
 - **Huit catégories** (champ `category`) : `mediterranee` · `atlantique-manche` · `montagne` (Alpes, Pyrénées, Jura, Vosges, Massif central) ·
   `lacs-rivieres` · `villes-villages-historiques` · `grandes-villes` · `campagne-nature` (campagne, forêts, parcs naturels) · `iles-insolite`.
   La catégorie est celle du paysage dominant de l'épisode. Un quartier du jeudi = `grandes-villes` ; un TOP insolite sur plusieurs régions = `iles-insolite`.
-- **Refusé** (`tools/rotation.py`, code 1) : même catégorie que l'épisode précédent ou que le suivant déjà programmé ; région déjà vue dans
-  les trois derniers épisodes ; destination déjà utilisée.
-- **À justifier** : région ou catégorie déjà bien présente dans les six derniers épisodes ; troisième destination célèbre de suite.
-- Alterner littoral, montagne, ville, campagne et patrimoine. Pas seulement les lieux célèbres : choisir régulièrement des villes et villages
-  moins connus. Couvrir toute la France, îles et outre-mer compris quand c'est pertinent. Regarder toute la semaine, pas seulement le lendemain :
-  le jeudi étant un quartier de grande ville, éviter une grande ville le mercredi et le vendredi.
+- **Priorité à la diversité** géographique et des paysages, en regardant les six derniers épisodes. Chaque destination est jugée sur ses propres
+  mérites éditoriaux : une catégorie récente ne suffit PAS à l'écarter.
+- **Lundi, mardi, mercredi** : trois destinations françaises différentes, aux environnements et expériences nettement contrastés.
+  `tools/rotation.py` refuse (code 1) la même catégorie ou la même région deux fois dans ces trois jours, ainsi qu'une destination déjà utilisée.
+- **À justifier** (code 2, `--reason`) : catégorie du voisin immédiat, région vue dans les six derniers épisodes, catégorie déjà présente deux fois,
+  troisième lieu célèbre de suite. C'est permis si la raison éditoriale est réelle.
+- Le QUARTIER DE FRANCE du jeudi n'impose aucune restriction automatique aux autres jours.
+- Lieux célèbres ET villes ou villages moins connus. Toute la France, îles et outre-mer compris quand c'est pertinent.
 - **Saison réelle de publication** : hiver = villages de montagne, marchés de Noël (seulement s'ils sont encore ouverts), gastronomie d'hiver,
   littoral d'hiver · printemps = jardins, campagne, marchés, villes historiques · été = plages, îles, lacs, festivals, plein air ·
   automne = vignobles, forêts, récoltes, produits régionaux. Vérifier que les activités montrées existent à cette date. La saison ne passe
   jamais avant l'exactitude des faits ni les autres règles.
 - **Avant de préparer un épisode** : 1) les six derniers épisodes ; 2) leurs régions et catégories ; 3) la variété apportée ; 4) assez de lieux,
-  d'activités et de saveurs, avec photos vérifiées, pour le format IFYS. Trop proche ou trop pauvre → choisir une autre destination.
+  d'activités et de saveurs, avec photos vérifiées, pour le format IFYS. Trop pauvre, ou sans vraie raison → choisir une autre destination.
 - **Trace** : `category`, `region`, `famous` (yes/no) et `selection_reason` dans `data/destinations.json`, et une ligne dans l'onglet
   « Destination rotation » du Sheet éditorial https://claude.ai/artifact/24RHub2Av2GfV7Ft7j1iU2 (catégorie, région, raison du choix).
+
+## 3 quater. Images CC0 et domaine public (accord du 29/12/2026)
+- Acceptées seulement si `tools/licence_check.py` a vérifié CHAQUE image sur sa page d'origine Wikimedia Commons. La preuve (`evidence` : page, licence,
+  auteur, date, sha1) reste dans `data/image-sources.json`. L'auteur est toujours noté.
+- Refusées : licence absente, floue ou contestée, page introuvable, image payante ou sur abonnement, licence exigeant un crédit public (CC BY, BY-SA).
+  Sans réponse de Wikimedia : pas de preuve, donc pas d'image. Aucun autre contrôle n'est assoupli.
 
 ## 4. Carnet (09:00)
 - Le Carnet est un MINI-GUIDE PRATIQUE qui complète les Reels sans les répéter : lieux à visiter, itinéraires,
