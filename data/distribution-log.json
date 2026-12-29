@@ -160,6 +160,106 @@
    "sha256": "10367acc850e38d538291935385cfcedb6445dad8d83bddef9e87af7fb75a096",
    "post_id": "7724776019349097767",
    "url": "https://www.tiktok.com/@ifys.french/video/7724776019349097767"
+  },
+  {
+   "id": "dune-du-pilat",
+   "platform": "youtube",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T19:09:02+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T19:09:02+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T19:09:02+00:00",
+   "sha256": "82f04c838c43066825d8b142b6b70b705adf7b8b2799181e38f8133b343e6bea",
+   "post_id": "JrQ2G42n8PU",
+   "url": "https://www.youtube.com/shorts/JrQ2G42n8PU"
+  },
+  {
+   "id": "dune-du-pilat",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T19:09:02+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T19:09:02+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T19:09:02+00:00",
+   "sha256": "413d6c443bb380cfa776fd3e679792d4f5fee5306cfb7a32338f4b5a9d77ab1c",
+   "post_id": "7724803118344473889",
+   "url": "https://www.tiktok.com/@ifys.french/video/7724803118344473889"
+  },
+  {
+   "id": "pin-01-strasbourg-devils-wind",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T19:09:03+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T19:09:03+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T19:09:03+00:00",
+   "sha256": "fdf2371ae47566e33eba56d5047156403f9a87e808e509beb0db54423ba9f59d",
+   "post_id": "272256739970652892",
+   "url": "https://www.pinterest.com/pin/272256739970652892"
+  },
+  {
+   "id": "pin-02-paris-marais-one-day",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T19:09:03+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T19:09:03+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T19:09:03+00:00",
+   "sha256": "721217877e4caaf67d66e07b89545b599cf4918c46e27025525321d912b601b0",
+   "post_id": "272256739970656799",
+   "url": "https://www.pinterest.com/pin/272256739970656799"
+  },
+  {
+   "id": "pin-03-dijon-beaune-two-days",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-29T19:09:03+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-29T19:09:03+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-29T19:09:03+00:00",
+   "sha256": "2c8defc62da57a0e25742adbaa725711bac529f1c377e34d9c46ee59a0b14679",
+   "post_id": "272256739970660316",
+   "url": "https://www.pinterest.com/pin/272256739970660316"
   }
  ]
 }
