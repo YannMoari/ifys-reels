@@ -5,74 +5,81 @@
  "cards": [
   {
    "img": "maps/2026-12-30-nice.png",
-   "after": "scene1",
+   "after": "hook",
    "dur": 2.8
   }
  ],
  "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
  "hook": {
-  "img": "https://images.unsplash.com/photo-1528473734133-1bf079d5cc49?fm=jpg&q=88&w=2000",
-  "l1": "Une ville",
-  "l2": "fondée par des Grecs ?",
-  "sub": "A city founded by Greeks? · Μια πόλη που ίδρυσαν Έλληνες;",
+  "img": "https://images.pexels.com/photos/19007313/pexels-photo-19007313.jpeg",
+  "l1": "À Nice,",
+  "l2": "on mange dehors ?",
+  "sub": "In Nice, do people eat outdoors? · Στη Νίκαια, τρώνε έξω;",
   "dur": 3.8
  },
  "scenes": [
   {
-   "img": "https://images.unsplash.com/photo-1554149082-75d460afced3?fm=jpg&q=88&w=2000",
-   "place": "La colline du Château",
-   "text": "Des Grecs de Massalia y fondent Nikaia au 3e s. av. J.-C.",
-   "sub": "Greeks from Massalia founded Nikaia here, 3rd c. BC · Έλληνες της Μασσαλίας ίδρυσαν τη Νίκαια",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Socca_maison_en_janvier_2023_%282%29.jpg",
+   "text": "La socca : pois chiches, huile d'olive, four très chaud",
+   "sub": "Chickpea flour, olive oil, a very hot oven · Ρεβιθάλευρο, ελαιόλαδο, πολύ ζεστός φούρνος",
+   "dur": 4.8
+  },
+  {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pissaladi%C3%A8re.familiale.jpg",
+   "text": "La pissaladière : oignons, anchois et olives noires",
+   "sub": "Onions, anchovies and black olives · Κρεμμύδια, αντσούγιες και μαύρες ελιές",
+   "dur": 4.8
+  },
+  {
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_Bagnat_-_Milfey_Patisserie_2026-05-30.jpg",
+   "text": "Le pan bagnat : son nom veut dire « pain baigné »",
+   "sub": "Its name means \"bathed bread\" · Το όνομά του σημαίνει «βουτηγμένο ψωμί»",
+   "dur": 4.8,
    "expr": {
-    "fr": "fonder",
-    "say": "fohn-DAY",
-    "en": "to found",
-    "gr": "ιδρύω"
+    "fr": "le pain",
+    "say": "luh PEHN",
+    "en": "bread",
+    "gr": "το ψωμί"
    }
   },
   {
-   "img": "https://images.unsplash.com/photo-1758973137415-19581a049598?fm=jpg&q=88&w=2000",
-   "place": "La Promenade des Anglais",
-   "text": "Son nom vient des Anglais venus passer l'hiver ici",
-   "sub": "Named after the English who wintered here · Πήρε το όνομα από Άγγλους που ξεχειμώνιαζαν εδώ",
+   "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Salade_ni%C3%A7oise_004.jpg",
+   "text": "La salade niçoise : des anchois, mais jamais de riz !",
+   "sub": "Anchovies, yes. Rice, never! · Αντσούγιες ναι, ρύζι ποτέ!",
+   "dur": 4.8
+  },
+  {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Petits_farcis_ni%C3%A7ois.jpg",
+   "zone": "top",
+   "text": "Les petits farcis : des légumes remplis de farce",
+   "sub": "Vegetables filled with stuffing · Λαχανικά γεμιστά",
+   "dur": 4.8,
    "expr": {
-    "fr": "l'hiver",
-    "say": "lee-VAIR",
-    "en": "winter",
-    "gr": "ο χειμώνας"
+    "fr": "les légumes",
+    "say": "lay lay-GÜM",
+    "en": "vegetables",
+    "gr": "τα λαχανικά"
    }
   },
   {
-   "img": "https://images.unsplash.com/photo-1643914729809-4aa59fdc4c17?fm=jpg&q=88&w=2000",
-   "place": "Nice",
-   "text": "Classée à l'UNESCO le 27 juillet 2021",
-   "sub": "UNESCO-listed on 27 July 2021 · Στην UNESCO από τις 27 Ιουλίου 2021"
-  },
-  {
-   "img": "https://images.unsplash.com/photo-1491166617655-0723a0999cfc?fm=jpg&q=88&w=2000",
-   "place": "Nice",
-   "text": "Ville de « villégiature d'hiver » de la Riviera",
-   "sub": "A Riviera \"winter resort\" town · Πόλη χειμερινής διαμονής της Ριβιέρας",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Farandole_mon%C3%A9gasque_8.jpg",
+   "text": "La tourte de blettes : salée… ou sucrée, en dessert !",
+   "sub": "Chard pie: savoury, or sweet for dessert! · Πίτα με σέσκουλα: αλμυρή ή γλυκιά!",
+   "dur": 4.8,
    "expr": {
-    "fr": "la villégiature",
-    "say": "lah vee-lay-zhya-TÜR",
-    "en": "a stay for leisure",
-    "gr": "η διαμονή αναψυχής"
+    "fr": "sucré ou salé ?",
+    "say": "soo-KRAY oo sah-LAY",
+    "en": "sweet or savoury?",
+    "gr": "γλυκό ή αλμυρό;"
    }
-  },
-  {
-   "img": "https://images.unsplash.com/photo-1657416420144-f0496de340b6?fm=jpg&q=88&w=2000",
-   "place": "Èze",
-   "text": "Depuis Èze, par temps clair, on peut voir la Corse",
-   "sub": "From Èze, on a clear day, you can see Corsica · Από το Èze, με καθαρό ουρανό, φαίνεται η Κορσική"
   }
  ],
  "end": {
   "chip": "Nice",
   "carnet": "Le Carnet de Nice · sur notre profil",
   "small": "IFYS · Discover France",
-  "img": "https://images.unsplash.com/photo-1532366011931-2b677cf69bea?fm=jpg&q=88&w=2000",
-  "title": "Tu le savais ?",
-  "sub": "Did you know? · Το ήξερες;"
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Salade_ni%C3%A7oise_004.jpg",
+  "title": "Sucré ou salé ?",
+  "sub": "Sweet or savoury? · Γλυκό ή αλμυρό;"
  }
 }
