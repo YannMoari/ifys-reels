@@ -4,6 +4,7 @@
   python3 autopilot/gate.py --pin QUEUE_ID IMAGE                    (Pinterest)"""
 import sys, os, re, json, hashlib, subprocess, difflib
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); sys.path.insert(0, ROOT + '/tools')
+import licence_check
 CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'
 BANKS = re.compile(r'unsplash|pexels|pixabay|wikimedia|shutterstock|istock|getty|freepik|📷', re.I)
 BAD = ('partagez', 'share this', 'eleni', 'institut français', 'tag a friend')
@@ -34,7 +35,7 @@ def video(rep_p, qid, plat, vid):
     for u in r['images']:
         k = re.sub(r'\?.*', '', u); hit = J.get(k)
         if not hit: e.append(f'photo without a source record: {k}')
-        elif not hit['licence'].startswith(OKLIC): e.append(f"photo licence not accepted: {hit['licence']}")
+        elif licence_check.acceptable(u, hit): e.append(f'{licence_check.acceptable(u, hit)}: {k}')   # CC0 / public domain only with a complete proof
     lic = open(ROOT + '/assets/music/LICENSES.md').read()
     if r['music']['file'] not in lic: e.append('music licence not verified')
     if r['music']['title'] not in q['text'] or 'Kevin MacLeod' not in q['text'] or r['music']['licence'] not in q['text']: e.append(f"music credit missing or wrong (needs {r['music']['title']}, {r['music']['licence']})")

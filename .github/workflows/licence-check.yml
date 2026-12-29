@@ -1,0 +1,23 @@
+name: IFYS licence check
+on:
+  workflow_dispatch:
+  push:
+    branches: [autopilot]
+    paths: ['tools/licence_check.py', 'autopilot/licence-check-request.txt']
+permissions: {contents: write}
+concurrency: {group: ifys-build, cancel-in-progress: false}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 tools/licence_selftest.py
+      - name: Licence proof of each CC0 or public-domain photo (no proof = refused by the gate)
+        run: |
+          python3 tools/licence_check.py || true
+          if ! git diff --quiet data/image-sources.json; then
+            git config user.name "IFYS licence check"; git config user.email "ifysnicosia@gmail.com"
+            git commit -qm "Licence proofs" data/image-sources.json && git pull -q --rebase origin autopilot && git push -q origin HEAD:autopilot; fi

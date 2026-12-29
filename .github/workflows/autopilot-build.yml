@@ -20,6 +20,12 @@ jobs:
         with: {path: /home/runner/ifys-cache, key: voice-v1}
       - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libcairo2 fonts-noto-color-emoji
       - run: pip install -q kokoro-onnx soundfile faster-whisper "av<16" opencv-python-headless numpy pillow cairocffi
+      - name: Licence proof of each CC0 or public-domain photo (no proof = refused by the gate)
+        run: |
+          python3 tools/licence_check.py || true
+          if ! git diff --quiet data/image-sources.json; then
+            git config user.name "IFYS licence check"; git config user.email "ifysnicosia@gmail.com"
+            git commit -qm "Licence proofs" data/image-sources.json && git pull -q --rebase origin autopilot && git push -q origin HEAD:autopilot; fi
       - run: python3 autopilot/build_jobs.py
       - name: Publish the finished files as a release (public links, nothing added to the repository)
         env: {GH_TOKEN: '${{ github.token }}'}
