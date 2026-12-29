@@ -1141,6 +1141,26 @@
    "id": "1536695892840860_122112078225579472",
    "url": "https://www.facebook.com/reel/1234360229091989",
    "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "18:00",
+   "dest": "saint-malo",
+   "cat": "saviez",
+   "platform": "instagram",
+   "id": "18173164048435976",
+   "url": "https://www.instagram.com/reel/DhidZECBYsB/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "18:00",
+   "dest": "saint-malo",
+   "cat": "saviez",
+   "platform": "facebook",
+   "id": "1536695892840860_122112143607579472",
+   "url": "https://www.facebook.com/reel/1620260983458674",
+   "status": "published"
   }
  ]
 }
