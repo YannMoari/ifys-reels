@@ -70,3 +70,9 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - ✅ RULES § 3 ter, étape 1 bis du builder, contrôle `tools/rotation.py`, catégories ajoutées aux épisodes passés, onglet « Destination rotation » du Sheet éditorial.
 - S'applique au premier épisode pas encore préparé (31/12). Nice 30/12, déjà approuvé et programmé, n'est pas modifié.
 - ✅ 29/12 (soir, accord) : rotation affinée (catégorie récente = à justifier, plus de refus ; aucun effet du jeudi ; lun–mer contrastés). Images CC0 / domaine public acceptées avec preuve individuelle (`tools/licence_check.py`, RULES § 3 quater).
+
+## 30/12 (builder) — Jeudi 31/12 : QUARTIER DE FRANCE ép. 3 · Lyon, Vieux-Lyon — PROGRAMMÉ
+- FAIT : 3 Reels (LIEUX, ACTIVITÉS, SAVEURS, sans numéro), Grand Carnet 16 cartes, Story, promo. SAVEURS normal (photos de plats vérifiées : CC0 / domaine public avec preuve licence_check). Plan : ops/plans/2026-12-31-vieux-lyon.md.
+- Rotation : grandes-villes / Auvergne-Rhône-Alpes, raison notée (rotation.py OK), ligne ajoutée au Sheet « Destination rotation ».
+- Rien à 21:00. Horaires inchangés.
+- Diffusion YouTube / TikTok des Reels 06:00, 14:00, 18:00 : gérée par le flux de distribution (autre conversation) ; non programmée ici.

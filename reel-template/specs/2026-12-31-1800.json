@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Lyon · Vieux-Lyon",
+ "series": "QUARTIER DE FRANCE · ÉP. 3",
+ "cards": [
+  {
+   "img": "maps/2026-12-31-lyon.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "/tmp/d31/bouchon.jpg",
+  "l1": "Manger",
+  "l2": "dans un bouchon ?",
+  "sub": "Eat in a bouchon? · Φαγητό σε ένα bouchon;",
+  "dur": 3.8,
+  "src_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lyon_bouchon_Stepharo.jpg"
+ },
+ "scenes": [
+  {
+   "img": "/tmp/d31/bouchon.jpg",
+   "place": "Lyon",
+   "text": "Le bouchon : le restaurant typique de Lyon",
+   "sub": "The bouchon: Lyon's typical restaurant · Το τυπικό εστιατόριο της Λυών",
+   "expr": {
+    "fr": "le bouchon",
+    "say": "luh boo-SHOHN",
+    "en": "a Lyon bistro",
+    "gr": "ένα μπιστρό της Λυών"
+   },
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lyon_bouchon_Stepharo.jpg"
+  },
+  {
+   "img": "/tmp/d31/cervelle.jpg",
+   "place": "Lyon",
+   "text": "La cervelle de canut : un fromage blanc aux herbes",
+   "sub": "Cervelle de canut: fresh cheese with herbs · Φρέσκο τυρί με μυρωδικά",
+   "expr": {
+    "fr": "les fines herbes",
+    "say": "lay feen ZAIRB",
+    "en": "fresh herbs",
+    "gr": "τα μυρωδικά"
+   },
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Saucisson_lyonnais_et_cervelle_de_canut_Aux_Gogniols_%28Lyon%29_ao%C3%BBt_2023.jpg"
+  },
+  {
+   "img": "/tmp/d31/pralines_l.jpg",
+   "place": "Lyon",
+   "text": "La praline rose : une amande dans du sucre rose",
+   "sub": "The pink praline: an almond in pink sugar · Αμύγδαλο σε ροζ ζάχαρη",
+   "expr": {
+    "fr": "la praline",
+    "say": "lah pra-LEEN",
+    "en": "sugared almond",
+    "gr": "το ζαχαρωμένο αμύγδαλο"
+   },
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Pralines_roses.jpg"
+  },
+  {
+   "img": "/tmp/d31/change.jpg",
+   "place": "La place du Change",
+   "text": "Place du Change, des gaufres et des crêpes",
+   "sub": "On Place du Change, waffles and crêpes · Βάφλες και κρέπες",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lyon_5e_-_Place_du_Change_-_Vendeur_de_cr%C3%AApes%2C_gaufres%2C_beignets_et_sucreries.jpg"
+  }
+ ],
+ "end": {
+  "chip": "Lyon · Vieux-Lyon",
+  "carnet": "Le Carnet du Vieux-Lyon · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "/tmp/d31/trab52b.jpg",
+  "title": "Tu goûterais quoi ?",
+  "sub": "What would you taste? · Τι θα δοκίμαζες;",
+  "src_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Retour_rue_Saint-Jean.jpg"
+ }
+}

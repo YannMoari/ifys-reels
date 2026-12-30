@@ -1,0 +1,20 @@
+{
+ "dest": "Lyon",
+ "region": "Rhône ·|Auvergne-Rhône-Alpes",
+ "plate_sub": "Vieux-Lyon",
+ "series": "quartier",
+ "lat": 45.7623,
+ "lon": 4.827,
+ "dept_code": "69",
+ "fr": "Le Vieux-Lyon en un jour",
+ "en": "The complete Old Lyon guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1722073652175-245463881d57",
+  "https://images.unsplash.com/photo-1602719092282-f027126b6b74",
+  "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f"
+ ],
+ "photo": "https://images.unsplash.com/photo-1722073652175-245463881d57",
+ "chosen": "1 – basilique de Fourvière au-dessus des façades (page vérifiée), cohérent avec la couverture 20:30"
+}

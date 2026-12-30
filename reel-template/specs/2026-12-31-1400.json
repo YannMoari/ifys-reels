@@ -1,0 +1,80 @@
+{
+ "mode": "story",
+ "location": "Lyon · Vieux-Lyon",
+ "series": "QUARTIER DE FRANCE · ÉP. 3",
+ "cards": [
+  {
+   "img": "maps/2026-12-31-lyon.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "/tmp/d31/trab52b.jpg",
+  "l1": "Entrer",
+  "l2": "dans un immeuble ?",
+  "sub": "Walk into a building? · Να μπεις μέσα σε ένα κτίριο;",
+  "dur": 3.8,
+  "src_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Retour_rue_Saint-Jean.jpg"
+ },
+ "scenes": [
+  {
+   "img": "/tmp/d31/trab52.jpg",
+   "place": "Rue Saint-Jean",
+   "text": "Une traboule relie deux rues par l'intérieur d'un immeuble",
+   "sub": "A traboule links two streets through a building · Ενώνει δύο δρόμους μέσα από ένα κτίριο",
+   "expr": {
+    "fr": "traverser",
+    "say": "tra-vair-SAY",
+    "en": "to go through",
+    "gr": "διασχίζω"
+   },
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Bout_c%C3%B4t%C3%A9_magasin.jpg"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f?fm=jpg&q=88&w=2000",
+   "place": "Le Vieux-Lyon",
+   "text": "Le plan gratuit des traboules : à l'Office de tourisme",
+   "sub": "Free map of the traboules: at the tourist office · Δωρεάν χάρτης στο τουριστικό γραφείο",
+   "expr": {
+    "fr": "le plan",
+    "say": "luh PLAHN",
+    "en": "the map",
+    "gr": "ο χάρτης"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1571344839788-539544448916?fm=jpg&q=88&w=2000",
+   "place": "La cathédrale Saint-Jean",
+   "text": "Voir les automates de l'horloge astronomique",
+   "sub": "See the astronomical clock's automata · Δες τα αυτόματα του αστρονομικού ρολογιού"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1722073652175-245463881d57?fm=jpg&q=88&w=2000",
+   "place": "Fourvière",
+   "text": "Monter à Fourvière en funiculaire",
+   "sub": "Ride the funicular up to Fourvière · Ανέβα στη Fourvière με το φουνικουλάριο",
+   "expr": {
+    "fr": "monter",
+    "say": "mohn-TAY",
+    "en": "to go up",
+    "gr": "ανεβαίνω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1602719092282-f027126b6b74?fm=jpg&q=88&w=2000",
+   "place": "Le Vieux-Lyon",
+   "text": "Flâner dans les ruelles pavées",
+   "sub": "Wander the cobbled lanes · Περπάτα στα λιθόστρωτα δρομάκια"
+  }
+ ],
+ "end": {
+  "chip": "Lyon · Vieux-Lyon",
+  "carnet": "Le Carnet du Vieux-Lyon · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f?fm=jpg&q=88&w=2000",
+  "title": "Et toi, tu choisis quoi ?",
+  "sub": "Traboules, clock or funicular? · Περάσματα, ρολόι ή φουνικουλάριο;"
+ }
+}
