@@ -319,6 +319,106 @@
    "at": "2026-12-30T06:25:59+00:00",
    "sha256": "d1f1c9a23d31f5345ea6aee231af456d2a63e0b2c3c5bdc13778c7d558c32508",
    "error": "Metricool: daily YouTube upload quota used up; to be scheduled in YouTube Studio"
+  },
+  {
+   "id": "provence-5-phrases",
+   "platform": "youtube",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T09:28:39+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T09:28:39+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T09:28:39+00:00",
+   "sha256": "57cc09fd064504c80b9672cf00c5bbf40db5af03fc7abb014109d0f20ab67b63",
+   "post_id": "9Yl8SEYdyvQ",
+   "url": "https://www.youtube.com/shorts/9Yl8SEYdyvQ"
+  },
+  {
+   "id": "provence-5-phrases",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T09:28:39+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T09:28:39+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T09:28:39+00:00",
+   "sha256": "cd4f77f70f6eb339a1d9ccff8bccf29723f9a0780a34c1da4c4cb257fc8b6858",
+   "post_id": "7725023374111460641",
+   "url": "https://www.tiktok.com/@ifys.french/video/7725023374111460641"
+  },
+  {
+   "id": "pin-04-dune-du-pilat",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T09:28:40+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T09:28:40+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T09:28:40+00:00",
+   "sha256": "54c0ff494abef36850874f69cc1536fad21fdca5e883dce7890dad53628bc2da",
+   "post_id": "272256739970694203",
+   "url": "https://www.pinterest.com/pin/272256739970694203"
+  },
+  {
+   "id": "pin-05-chamonix-without-skis",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T09:28:40+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T09:28:40+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T09:28:40+00:00",
+   "sha256": "8da8e1b3957691a8790c3c342c7a66bce8389f2100d58a65dc72165fe9f96b57",
+   "post_id": "272256739970696917",
+   "url": "https://www.pinterest.com/pin/272256739970696917"
+  },
+  {
+   "id": "pin-06-boeuf-bourguignon",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T09:28:40+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T09:28:40+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T09:28:40+00:00",
+   "sha256": "4464575f2b996a151cb9ad1c68f7b645166d232c5dff992418d61b480932e5f9",
+   "post_id": "272256739970699091",
+   "url": "https://www.pinterest.com/pin/272256739970699091"
   }
  ]
 }
