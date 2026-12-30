@@ -1297,6 +1297,26 @@
    "platform": "facebook",
    "id": "1482874263905976",
    "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "20:30",
+   "dest": "nice",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18175067935486877",
+   "url": "https://www.instagram.com/reel/DhlTTOQBVAN/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "20:30",
+   "dest": "nice",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122112521475579472",
+   "url": "https://www.facebook.com/reel/1684961299753663",
+   "status": "published"
   }
  ]
 }
