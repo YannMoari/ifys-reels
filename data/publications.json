@@ -1279,6 +1279,24 @@
    "id": "1536695892840860_122112476121579472",
    "url": "https://www.facebook.com/reel/2268771207326665",
    "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "20:00",
+   "dest": "nice",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "17967376397999755",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "20:00",
+   "dest": "nice",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "1482874263905976",
+   "status": "published"
   }
  ]
 }
