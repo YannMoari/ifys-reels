@@ -1,0 +1,79 @@
+{
+ "mode": "story",
+ "location": "Lyon · Vieux-Lyon",
+ "series": "QUARTIER DE FRANCE · ÉP. 3",
+ "cards": [
+  {
+   "img": "maps/2026-12-31-lyon.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1722073652175-245463881d57?fm=jpg&q=88&w=2000",
+  "l1": "Bienvenue",
+  "l2": "au Vieux-Lyon",
+  "sub": "Welcome to Old Lyon · Καλώς ήρθες στην παλιά Λυών",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1722073652175-245463881d57?fm=jpg&q=88&w=2000",
+   "place": "Fourvière",
+   "text": "Le Vieux-Lyon, inscrit à l'UNESCO depuis 1998",
+   "sub": "Old Lyon, UNESCO World Heritage since 1998 · Μνημείο UNESCO από το 1998",
+   "expr": {
+    "fr": "le quartier",
+    "say": "luh kar-TYAY",
+    "en": "the district",
+    "gr": "η γειτονιά"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1602719092282-f027126b6b74?fm=jpg&q=88&w=2000",
+   "place": "Le Vieux-Lyon",
+   "text": "Le premier secteur sauvegardé de France, en 1964",
+   "sub": "France's first protected historic district, in 1964 · Η πρώτη προστατευμένη συνοικία της Γαλλίας",
+   "expr": {
+    "fr": "sauvegarder",
+    "say": "sohv-gar-DAY",
+    "en": "to protect",
+    "gr": "προστατεύω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1571344839788-539544448916?fm=jpg&q=88&w=2000",
+   "place": "La cathédrale Saint-Jean",
+   "text": "Construite de 1175 à 1481",
+   "sub": "Built from 1175 to 1481 · Χτίστηκε από το 1175 έως το 1481"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f?fm=jpg&q=88&w=2000",
+   "place": "Le Vieux-Lyon",
+   "text": "Saint-Georges, Saint-Jean, Saint-Paul : trois quartiers",
+   "sub": "Three districts: Saint-Georges, Saint-Jean, Saint-Paul · Τρεις συνοικίες"
+  },
+  {
+   "img": "/tmp/d31/trab52.jpg",
+   "place": "Rue Saint-Jean",
+   "text": "Les traboules passent à travers les immeubles",
+   "sub": "Traboules run right through the buildings · Περάσματα μέσα από τα κτίρια",
+   "expr": {
+    "fr": "la traboule",
+    "say": "lah tra-BOOL",
+    "en": "a hidden passage",
+    "gr": "ένα κρυφό πέρασμα"
+   },
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Bout_c%C3%B4t%C3%A9_magasin.jpg"
+  }
+ ],
+ "end": {
+  "chip": "Lyon · Vieux-Lyon",
+  "carnet": "Le Carnet du Vieux-Lyon · sur notre profil",
+  "small": "IFYS · Discover France",
+  "img": "https://images.unsplash.com/photo-1602719092282-f027126b6b74?fm=jpg&q=88&w=2000",
+  "title": "Ruelle, cathédrale ou traboule ?",
+  "sub": "Lane, cathedral or traboule? · Δρομάκι, καθεδρικός ή πέρασμα;"
+ }
+}

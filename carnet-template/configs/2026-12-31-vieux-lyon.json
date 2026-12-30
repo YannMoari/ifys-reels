@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-31",
+ "dest": "Lyon · Vieux-Lyon",
+ "cover_spec": "carnet-template/configs/2026-12-31-vieux-lyon-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1602719092282-f027126b6b74",
+   "license": "Unsplash License",
+   "place": "Lyon · Vieux-Lyon",
+   "title": "En une journée",
+   "fr": "« le matin » /luh ma-TAN/",
+   "en": "our idea: traboules in the morning, the cathedral at midday, Fourvière in the afternoon",
+   "gr": "Ιδέα: περάσματα το πρωί, καθεδρικός το μεσημέρι, Fourvière το απόγευμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1571344839788-539544448916",
+   "license": "Unsplash License",
+   "place": "La cathédrale Saint-Jean",
+   "title": "Comment venir",
+   "fr": "« le métro » /luh may-TROH/",
+   "en": "metro line D to Vieux-Lyon station, or the funicular",
+   "gr": "Μετρό γραμμή D, στάση Vieux-Lyon, ή το φουνικουλάριο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/primatiale-cathedrale-saint-jean-baptiste",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/primatiale-cathedrale-saint-jean-baptiste"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1722073652175-245463881d57",
+   "license": "Unsplash License",
+   "place": "Fourvière",
+   "title": "UNESCO 1998",
+   "fr": "« le patrimoine » /luh pa-tree-MWAN/",
+   "en": "Old Lyon has been on the UNESCO World Heritage List since 1998",
+   "gr": "Στον κατάλογο της UNESCO από το 1998",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/cours-et-traboules-du-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/cours-et-traboules-du-vieux-lyon"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1602719092282-f027126b6b74",
+   "license": "Unsplash License",
+   "place": "Le Vieux-Lyon",
+   "title": "Depuis 1964",
+   "fr": "« sauvegarder » /sohv-gar-DAY/",
+   "en": "France's first protected historic district, one of Europe's largest Renaissance ensembles (24 ha)",
+   "gr": "Η πρώτη προστατευμένη συνοικία της Γαλλίας (24 εκτάρια)",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1571344839788-539544448916",
+   "license": "Unsplash License",
+   "place": "La cathédrale Saint-Jean",
+   "title": "1175–1481",
+   "fr": "« la cathédrale » /lah ka-tay-DRAL/",
+   "en": "built over three centuries, mixing Romanesque and Gothic styles",
+   "gr": "Χτίστηκε σε τρεις αιώνες, ρομανικό και γοτθικό ύφος",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lyon.fr",
+   "info_url": "https://lyon.fr/lieu/moyen-age/cathedrale-saint-jean",
+   "sources": [
+    "https://lyon.fr/lieu/moyen-age/cathedrale-saint-jean"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f",
+   "license": "Unsplash License",
+   "place": "Le Vieux-Lyon",
+   "title": "Trois quartiers",
+   "fr": "« la ruelle » /lah rü-EL/",
+   "en": "Saint-Georges, Saint-Jean and Saint-Paul make up Old Lyon",
+   "gr": "Saint-Georges, Saint-Jean και Saint-Paul",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/les-quartiers-de-lyon/le-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/les-quartiers-de-lyon/le-vieux-lyon"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Retour_rue_Saint-Jean.jpg",
+   "license": "CC0",
+   "place": "Rue Saint-Jean",
+   "title": "Au n° 52",
+   "fr": "« la cour » /lah KOOR/",
+   "en": "a traboule and its courtyard at no. 52, rue Saint-Jean",
+   "gr": "Ένα πέρασμα και η αυλή του, στο νούμερο 52",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/cours-et-traboules-du-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/cours-et-traboules-du-vieux-lyon"
+   ],
+   "local": "/tmp/d31/trab52b.jpg"
+  },
+  {
+   "map": "map-template/out/2026-12-31-lyon-feed.png",
+   "map_config": "configs/2026-12-31-lyon.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Bout_c%C3%B4t%C3%A9_magasin.jpg",
+   "license": "CC0",
+   "place": "Rue Saint-Jean",
+   "title": "Les traboules",
+   "fr": "« traverser » /tra-vair-SAY/",
+   "en": "hidden passages linking two streets through a building; free map at the tourist office",
+   "gr": "Κρυφά περάσματα ανάμεσα σε δύο δρόμους· δωρεάν χάρτης στο τουριστικό γραφείο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://visiterlyon.com/decouvrir/sites-et-monuments/sites-et-monuments-remarquables/lyon-patrimoine-mondial-de-l-unesco",
+   "sources": [
+    "https://visiterlyon.com/decouvrir/sites-et-monuments/sites-et-monuments-remarquables/lyon-patrimoine-mondial-de-l-unesco"
+   ],
+   "local": "/tmp/d31/trab52.jpg"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1571344839788-539544448916",
+   "license": "Unsplash License",
+   "place": "La cathédrale Saint-Jean",
+   "title": "L'horloge astronomique",
+   "fr": "« l'horloge » /lor-LOZH/",
+   "en": "its automata move at set times; it has been working again since September 2024",
+   "gr": "Τα αυτόματά της κινούνται σε ορισμένες ώρες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/sites-et-monuments-remarquables/l-horloge-astronomique",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/sites-et-monuments-remarquables/l-horloge-astronomique"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1722073652175-245463881d57",
+   "license": "Unsplash License",
+   "place": "Fourvière",
+   "title": "Le funiculaire",
+   "fr": "« monter » /mohn-TAY/",
+   "en": "take funicular F2 from Vieux-Lyon up to Fourvière",
+   "gr": "Με το φουνικουλάριο F2 από το Vieux-Lyon στη Fourvière",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "tcl.fr",
+   "info_url": "https://www.tcl.fr/sites/default/files/2026-03/CP_TCL_Maintenance_F2_Mars26.pdf",
+   "sources": [
+    "https://www.tcl.fr/sites/default/files/2026-03/CP_TCL_Maintenance_F2_Mars26.pdf"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Lyon_5e_-_Place_du_Change_-_Vendeur_de_cr%C3%AApes%2C_gaufres%2C_beignets_et_sucreries.jpg",
+   "license": "CC0",
+   "place": "La place du Change",
+   "title": "La bourse",
+   "fr": "« la bourse » /lah BOORSS/",
+   "en": "in the Renaissance, the stock exchange was held on this square",
+   "gr": "Την Αναγέννηση, εδώ γινόταν το χρηματιστήριο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "routard.com",
+   "info_url": "https://www.routard.com/fr/guide/france/lyon-et-ses-environs/lyon/vieux-lyon",
+   "sources": [
+    "https://www.routard.com/fr/guide/france/lyon-et-ses-environs/lyon/vieux-lyon"
+   ],
+   "local": "/tmp/d31/change.jpg"
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Lyon_bouchon_Stepharo.jpg",
+   "license": "Public domain",
+   "place": "Lyon",
+   "title": "Le bouchon",
+   "fr": "« le bouchon » /luh boo-SHOHN/",
+   "en": "Lyon's typical restaurant: checked tablecloths and traditional dishes",
+   "gr": "Το τυπικό εστιατόριο της Λυών",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/fr/lyon/article/bouchons-lyonnais-art-vivre",
+   "sources": [
+    "https://www.france.fr/fr/lyon/article/bouchons-lyonnais-art-vivre"
+   ],
+   "local": "/tmp/d31/bouchon.jpg"
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Saucisson_lyonnais_et_cervelle_de_canut_Aux_Gogniols_%28Lyon%29_ao%C3%BBt_2023.jpg",
+   "license": "CC0",
+   "place": "Lyon",
+   "title": "La cervelle de canut",
+   "fr": "« le canut » /luh ka-NÜ/",
+   "en": "fresh cheese with herbs, named after Lyon's silk workers, the canuts",
+   "gr": "Φρέσκο τυρί με μυρωδικά, από τους υφαντές μεταξιού",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/taste-the-finest/bons-plans/lyon-s-specialities",
+   "sources": [
+    "https://www.visiterlyon.com/taste-the-finest/bons-plans/lyon-s-specialities"
+   ],
+   "local": "/tmp/d31/cervelle.jpg"
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Pralines_roses.jpg",
+   "license": "Public domain",
+   "place": "Lyon",
+   "title": "La praline rose",
+   "fr": "« la praline » /lah pra-LEEN/",
+   "en": "an almond coated in pink caramelised sugar, often baked into a tart",
+   "gr": "Αμύγδαλο σε ροζ καραμελωμένη ζάχαρη, συχνά σε τάρτα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/fr/article/specialites-culinaires-lyon/",
+   "sources": [
+    "https://www.france.fr/fr/article/specialites-culinaires-lyon/"
+   ],
+   "local": "/tmp/d31/pralines.jpg"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1649845108254-6d89c1bde14f",
+   "license": "Unsplash License",
+   "place": "Le Vieux-Lyon",
+   "title": "Le soir du 31",
+   "fr": "« la Saint-Sylvestre » /lah san seel-VESTR/",
+   "en": "end the year with a walk through the old lanes",
+   "gr": "Κλείσε τη χρονιά με βόλτα στα παλιά δρομάκια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visiterlyon.com",
+   "info_url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon",
+   "sources": [
+    "https://www.visiterlyon.com/decouvrir/sites-et-monuments/renaissance/le-quartier-du-vieux-lyon"
+   ]
+  }
+ ]
+}

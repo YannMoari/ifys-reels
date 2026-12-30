@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Lyon · Vieux-Lyon",
+ "lat": 45.7623,
+ "lon": 4.827,
+ "dept_code": "69",
+ "dept_name": "Rhône",
+ "region": "Auvergne-Rhône-Alpes",
+ "facts": [
+  "UNESCO World Heritage since 1998",
+  "France's first protected historic district (1964)"
+ ],
+ "out": "out/2026-12-31-lyon"
+}

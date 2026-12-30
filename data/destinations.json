@@ -1102,6 +1102,21 @@
    "note": "Accord de Stephanie le 29/12 (12:14) : journée complète, SAVEURS « Six saveurs de Nice » à 18:00. Plan : ops/plans/2026-12-30-nice.md",
    "category": "mediterranee",
    "famous": "yes"
+  },
+  {
+   "id": "vieux-lyon",
+   "name": "Lyon · Vieux-Lyon",
+   "dept": "Rhône (69)",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.7623,
+   "lon": 4.827,
+   "date": "2026-12-31",
+   "series": "quartier",
+   "status": "programmed",
+   "published": {},
+   "category": "grandes-villes",
+   "famous": "yes",
+   "selection_reason": "Quartier de France ép. 3 : première ville hors de Paris pour la série (Paris ép. 1 et 2) ; le Vieux-Lyon (UNESCO, Renaissance, traboules) contraste avec la Méditerranée de Nice (30/12) ; Auvergne-Rhône-Alpes vue le 27/12 mais en montagne (Chamonix), paysage sans rapport."
   }
  ]
 }
