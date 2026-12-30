@@ -280,6 +280,45 @@
    "sha256": "e7601b1143c9c1ed6053ba7121a81698e29de6a486d7428954b79696c8c9fd4c",
    "post_id": "7724954045428895015",
    "url": "https://www.tiktok.com/@ifys.french/video/7724954045428895015"
+  },
+  {
+   "id": "marais-place-des-vosges",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T06:25:58+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T06:25:58+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T06:25:58+00:00",
+   "sha256": "711ffab17346bd87828db2e9c8ef9de229518643e01e3d6e2b1c3f1c10da72b9",
+   "post_id": "7724977006420528417",
+   "url": "https://www.tiktok.com/@ifys.french/video/7724977006420528417"
+  },
+  {
+   "id": "marais-place-des-vosges",
+   "platform": "youtube",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T06:25:59+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T06:25:59+00:00",
+     "failed"
+    ]
+   ],
+   "status": "failed",
+   "at": "2026-12-30T06:25:59+00:00",
+   "sha256": "d1f1c9a23d31f5345ea6aee231af456d2a63e0b2c3c5bdc13778c7d558c32508",
+   "error": "Metricool: daily YouTube upload quota used up; to be scheduled in YouTube Studio"
   }
  ]
 }
