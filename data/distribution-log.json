@@ -428,11 +428,97 @@
     [
      "2026-12-30T12:43:53+00:00",
      "sending"
+    ],
+    [
+     "2026-12-30T12:52:52+00:00",
+     "published"
     ]
    ],
-   "status": "sending",
-   "at": "2026-12-30T12:43:53+00:00",
-   "sha256": "18f387a382396b394b926b064cb3413fd6d0b15c0e2b0d62bc70b5b7725329b3"
+   "status": "published",
+   "at": "2026-12-30T12:52:52+00:00",
+   "sha256": "18f387a382396b394b926b064cb3413fd6d0b15c0e2b0d62bc70b5b7725329b3",
+   "post_id": "7725077044278693159",
+   "url": "https://www.tiktok.com/@ifys.french/video/7725077044278693159"
+  },
+  {
+   "id": "pin-07-tapenade-aioli",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T12:45:43+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T12:45:43+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T12:45:43+00:00",
+   "sha256": "43eac697a3f1413a6ee8171b210f6a264aa083e9fec2a4616a5c3d8a6efb0dec",
+   "post_id": "272256739970701170",
+   "url": "https://www.pinterest.com/pin/272256739970701170"
+  },
+  {
+   "id": "pin-08-five-market-phrases",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T12:45:43+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T12:45:43+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T12:45:43+00:00",
+   "sha256": "a88a31ef47d15e8ae03e885b12bdd75f6fa5bfc4a71f49dc002b68e42cb002cc",
+   "post_id": "272256739970703462",
+   "url": "https://www.pinterest.com/pin/272256739970703462"
+  },
+  {
+   "id": "pin-09-mountain-words",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T12:45:43+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T12:45:43+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T12:45:43+00:00",
+   "sha256": "6c6300868d9a820eb1804c2d0a1b89d66351933ae266aa5393b96deef20c7935",
+   "post_id": "272256739970706342",
+   "url": "https://www.pinterest.com/pin/272256739970706342"
+  },
+  {
+   "id": "pin-10-market-words",
+   "platform": "pinterest",
+   "attempts": 1,
+   "history": [
+    [
+     "2026-12-30T12:45:43+00:00",
+     "sending"
+    ],
+    [
+     "2026-12-30T12:45:43+00:00",
+     "published"
+    ]
+   ],
+   "status": "published",
+   "at": "2026-12-30T12:45:43+00:00",
+   "sha256": "ed4682cd0069eefeadc39e820172772b53037dc93cf6471957f8c8d7a2644f71",
+   "post_id": "272256739970709053",
+   "url": "https://www.pinterest.com/pin/272256739970709053"
   }
  ]
 }
