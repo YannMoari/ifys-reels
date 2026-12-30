@@ -1141,6 +1141,84 @@
    "id": "1536695892840860_122112078225579472",
    "url": "https://www.facebook.com/reel/1234360229091989",
    "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "18:00",
+   "dest": "saint-malo",
+   "cat": "saviez",
+   "platform": "instagram",
+   "id": "18173164048435976",
+   "url": "https://www.instagram.com/reel/DhidZECBYsB/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "18:00",
+   "dest": "saint-malo",
+   "cat": "saviez",
+   "platform": "facebook",
+   "id": "1536695892840860_122112143607579472",
+   "url": "https://www.facebook.com/reel/1620260983458674",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "20:00",
+   "dest": "saint-malo",
+   "cat": "story-cover",
+   "platform": "instagram",
+   "id": "17946775011125423",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "20:00",
+   "dest": "saint-malo",
+   "cat": "story-cover",
+   "platform": "facebook",
+   "id": "2793359437790145",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "20:30",
+   "dest": "saint-malo",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18145147537617622",
+   "url": "https://www.instagram.com/reel/DhiudArKNbj/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "20:30",
+   "dest": "saint-malo",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122112199251579472",
+   "url": "https://www.facebook.com/reel/1758407699065237",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "06:00",
+   "dest": "nice",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "18085123778468934",
+   "url": "https://www.instagram.com/reel/DhjvwzTi7ZK/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "06:00",
+   "dest": "nice",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122112302061579472",
+   "url": "https://www.facebook.com/reel/1719034003337115",
+   "status": "published"
   }
  ]
 }

@@ -1070,6 +1070,12 @@
       "name": "À pied à marée basse",
       "proof": "https://www.instagram.com/reel/DhiB12TSnTx/"
      }
+    ],
+    "saviez": [
+     {
+      "name": "Une ville reconstruite",
+      "proof": "https://www.instagram.com/reel/DhidZECBYsB/"
+     }
     ]
    },
    "category": "atlantique-manche",
@@ -1085,7 +1091,14 @@
    "date": "2026-12-30",
    "series": null,
    "status": "programme",
-   "published": {},
+   "published": {
+    "lieux": [
+     {
+      "name": "Entre mer et collines",
+      "proof": "https://www.instagram.com/reel/DhjvwzTi7ZK/"
+     }
+    ]
+   },
    "note": "Accord de Stephanie le 29/12 (12:14) : journée complète, SAVEURS « Six saveurs de Nice » à 18:00. Plan : ops/plans/2026-12-30-nice.md",
    "category": "mediterranee",
    "famous": "yes"
