@@ -1415,6 +1415,26 @@
    "platform": "facebook",
    "id": "1838791367231653",
    "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "20:30",
+   "dest": "vieux-lyon",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18363324805171580",
+   "url": "https://www.instagram.com/reel/Dhn4CdrJEXu/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "20:30",
+   "dest": "vieux-lyon",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122112887625579472",
+   "url": "https://www.facebook.com/reel/2588370574987847",
+   "status": "published"
   }
  ]
 }
