@@ -1377,6 +1377,26 @@
    "id": "1536695892840860_122112772215579472",
    "url": "https://www.facebook.com/reel/1144471698637363",
    "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "18:00",
+   "dest": "vieux-lyon",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18118675649233934",
+   "url": "https://www.instagram.com/reel/Dhnm6Mwpms9/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "18:00",
+   "dest": "vieux-lyon",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122112841881579472",
+   "url": "https://www.facebook.com/reel/1192462759957923",
+   "status": "published"
   }
  ]
 }
