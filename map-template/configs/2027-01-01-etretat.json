@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Étretat",
+ "lat": 49.7074,
+ "lon": 0.2034,
+ "dept_code": "76",
+ "dept_name": "Seine-Maritime",
+ "region": "Normandie",
+ "facts": [
+  "The Hollow Needle, Arsène Lupin (1909)",
+  "Painted by Monet and Courbet"
+ ],
+ "out": "out/2027-01-01-etretat"
+}

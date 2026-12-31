@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Étretat · Seine-Maritime",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1551257227-0ac2bb537380?fm=jpg&q=88&w=2000",
+  "l1": "Un trésor",
+  "l2": "dans ce rocher ?",
+  "sub": "A treasure inside this rock? · Ένας θησαυρός μέσα σε αυτόν τον βράχο;",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2027-01-01-etretat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1609925172504-08b16f555a95?fm=jpg&q=88&w=2000",
+   "place": "Étretat",
+   "text": "En Normandie, des falaises de craie au-dessus de la mer",
+   "sub": "In Normandy, chalk cliffs above the sea · Στη Νορμανδία, λευκοί βράχοι πάνω από τη θάλασσα",
+   "expr": {
+    "fr": "la falaise",
+    "say": "lah fah-LEZ",
+    "en": "the cliff",
+    "gr": "ο γκρεμός"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1551343911-0cca27d43cc1?fm=jpg&q=88&w=2000",
+   "place": "L'Aiguille",
+   "text": "Devant l'arche, un rocher pointu : l'Aiguille",
+   "sub": "In front of the arch, a pointed rock: the Needle · Μπροστά στην αψίδα, ένας μυτερός βράχος: η Βελόνα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1698679950067-1dd9a1b3f124?fm=jpg&q=88&w=2000",
+   "place": "1909",
+   "text": "En 1909, Maurice Leblanc écrit « L'Aiguille creuse »",
+   "sub": "In 1909, Maurice Leblanc writes « The Hollow Needle » · Το 1909 ο Μορίς Λεμπλάν γράφει «Η κούφια βελόνα»",
+   "expr": {
+    "fr": "creux, creuse",
+    "say": "KRUH, KRUHZ",
+    "en": "hollow",
+    "gr": "κούφιος"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1596280832755-1dfe1a24e2d9?fm=jpg&q=88&w=2000",
+   "place": "Le roman",
+   "text": "Dans le roman, Arsène Lupin y cache le trésor des rois de France",
+   "sub": "In the novel, Arsène Lupin hides the kings' treasure there · Στο μυθιστόρημα, ο Λουπέν κρύβει εκεί τον θησαυρό των βασιλιάδων"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29?fm=jpg&q=88&w=2000",
+   "place": "Étretat",
+   "text": "Leblanc vivait à Étretat : sa maison est aujourd'hui un musée",
+   "sub": "Leblanc lived in Étretat: his house is now a museum · Ο Λεμπλάν ζούσε εδώ: το σπίτι του είναι μουσείο",
+   "expr": {
+    "fr": "le trésor",
+    "say": "luh tray-ZOR",
+    "en": "the treasure",
+    "gr": "ο θησαυρός"
+   }
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1551257227-0ac2bb537380?fm=jpg&q=88&w=2000",
+  "title": "Tu le cherches ?",
+  "sub": "Would you look for it? · Θα τον έψαχνες;",
+  "chip": "Étretat · Normandie",
+  "carnet": "Le Carnet d'Étretat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}
