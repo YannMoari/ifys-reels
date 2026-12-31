@@ -76,3 +76,9 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - Rotation : grandes-villes / Auvergne-Rhône-Alpes, raison notée (rotation.py OK), ligne ajoutée au Sheet « Destination rotation ».
 - Rien à 21:00. Horaires inchangés.
 - Diffusion YouTube / TikTok des Reels 06:00, 14:00, 18:00 : gérée par le flux de distribution (autre conversation) ; non programmée ici.
+
+## 31/12 (préparation quotidienne) – vendredi 01/01/2027
+- FAIT : L'INSOLITE « L'Aiguille creuse », Étretat (Seine-Maritime, Normandie). 3 Reels, Grand Carnet 16 images, Story, promo. QC PASS (commit e1984c98). 6 rappels programmés (06:00, 09:00, 14:00, 18:00, 20:00, 20:30), rien à 21:00.
+- Rotation : JUSTIFY (3e lieu célèbre de suite) avec raison ; ligne 17 de l'onglet « Destination rotation » (révision 73).
+- Lac du Der gardé en réserve (« identified ») : pas de photo libre vérifiée de l'église de Champaubert ni des grues.
+- Rappel du builder du samedi 02/01 : 01/01 10:00 (Nicosie).
