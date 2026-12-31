@@ -11,7 +11,7 @@
  ],
  "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
  "hook": {
-  "img": "/tmp/d31/trab52b.jpg",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Retour_rue_Saint-Jean.jpg",
   "l1": "Entrer",
   "l2": "dans un immeuble ?",
   "sub": "Walk into a building? · Να μπεις μέσα σε ένα κτίριο;",
@@ -20,7 +20,7 @@
  },
  "scenes": [
   {
-   "img": "/tmp/d31/trab52.jpg",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Lyon_5e_-_Rue_Saint-Jean_-_Traboule_au_num%C3%A9ro_52_-_Bout_c%C3%B4t%C3%A9_magasin.jpg",
    "place": "Rue Saint-Jean",
    "text": "Une traboule relie deux rues par l'intérieur d'un immeuble",
    "sub": "A traboule links two streets through a building · Ενώνει δύο δρόμους μέσα από ένα κτίριο",
