@@ -1125,7 +1125,14 @@
    "date": "2026-12-31",
    "series": "quartier",
    "status": "programmed",
-   "published": {},
+   "published": {
+    "lieux": [
+     {
+      "name": "Bienvenue au Vieux-Lyon",
+      "proof": "https://www.instagram.com/reel/DhmUhiGpeIF/"
+     }
+    ]
+   },
    "category": "grandes-villes",
    "famous": "yes",
    "selection_reason": "Quartier de France ép. 3 : première ville hors de Paris pour la série (Paris ép. 1 et 2) ; le Vieux-Lyon (UNESCO, Renaissance, traboules) contraste avec la Méditerranée de Nice (30/12) ; Auvergne-Rhône-Alpes vue le 27/12 mais en montagne (Chamonix), paysage sans rapport."

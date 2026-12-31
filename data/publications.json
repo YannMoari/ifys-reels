@@ -1317,6 +1317,26 @@
    "id": "1536695892840860_122112521475579472",
    "url": "https://www.facebook.com/reel/1684961299753663",
    "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "06:00",
+   "dest": "vieux-lyon",
+   "cat": "lieux",
+   "platform": "instagram",
+   "id": "17922492186519775",
+   "url": "https://www.instagram.com/reel/DhmUhiGpeIF/",
+   "status": "published"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "06:00",
+   "dest": "vieux-lyon",
+   "cat": "lieux",
+   "platform": "facebook",
+   "id": "1536695892840860_122112664653579472",
+   "url": "https://www.facebook.com/reel/1845793206639565",
+   "status": "published"
   }
  ]
 }
