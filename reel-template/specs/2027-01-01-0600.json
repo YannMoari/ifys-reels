@@ -31,10 +31,11 @@
    }
   },
   {
-   "img": "https://images.unsplash.com/photo-1551343911-0cca27d43cc1?fm=jpg&q=88&w=2000",
+   "img": "/tmp/d01/img/aval_needle.jpg",
    "place": "L'Aiguille",
    "text": "Devant l'arche, un rocher pointu : l'Aiguille",
-   "sub": "In front of the arch, a pointed rock: the Needle · Μπροστά στην αψίδα, ένας μυτερός βράχος: η Βελόνα"
+   "sub": "In front of the arch, a pointed rock: the Needle · Μπροστά στην αψίδα, ένας μυτερός βράχος: η Βελόνα",
+   "src_url": "https://images.unsplash.com/photo-1551343911-0cca27d43cc1"
   },
   {
    "img": "https://images.unsplash.com/photo-1698679950067-1dd9a1b3f124?fm=jpg&q=88&w=2000",

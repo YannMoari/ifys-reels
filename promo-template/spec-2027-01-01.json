@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-01",
+ "loc": "Étretat",
+ "title_l1": "Étretat",
+ "title_l2": "Normandie",
+ "carnet_label": "Étretat en un jour",
+ "hero": "/tmp/d01/img/1609925172504-08b16f555a95.jpg",
+ "hero_focus_y": 0.5,
+ "cards": {
+  "lieux": [
+   "../stories/2027-01-01/carousel-0900-04.jpg",
+   "../stories/2027-01-01/carousel-0900-08.jpg"
+  ],
+  "activites": [
+   "../stories/2027-01-01/carousel-0900-10.jpg",
+   "../stories/2027-01-01/carousel-0900-12.jpg"
+  ],
+  "saveurs": [
+   "../stories/2027-01-01/carousel-0900-14.jpg",
+   "../stories/2027-01-01/carousel-0900-16.jpg"
+  ],
+  "conseils": "../stories/2027-01-01/carousel-0900-03.jpg",
+  "carte": "../stories/2027-01-01/carousel-0900-09.jpg",
+  "grid_cover": "../stories/2027-01-01/carousel-0900-01.jpg"
+ },
+ "cons_fr": "Une journée · prudence au pied des falaises",
+ "cons_en": "A day plan, safety below the cliffs · Μια μέρα, προσοχή στους βράχους"
+}

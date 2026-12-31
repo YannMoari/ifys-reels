@@ -1,0 +1,18 @@
+{
+ "dest": "Étretat",
+ "region": "Seine-Maritime ·|Normandie",
+ "series": "insolite",
+ "lat": 49.7074,
+ "lon": 0.2034,
+ "dept_code": "76",
+ "fr": "Étretat en un jour",
+ "en": "The complete Étretat guide",
+ "focus_x": 0.35,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1551257227-0ac2bb537380",
+  "https://images.unsplash.com/photo-1609925172504-08b16f555a95"
+ ],
+ "photo": "https://images.unsplash.com/photo-1551257227-0ac2bb537380",
+ "chosen": "Aiguille et porte d'Aval, Laurent Gence (page vérifiée, lieu Étretat)"
+}
