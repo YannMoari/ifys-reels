@@ -528,11 +528,16 @@
     [
      "2026-12-31T12:49:29+00:00",
      "sending"
+    ],
+    [
+     "2026-12-31T13:56:00+00:00",
+     "unknown"
     ]
    ],
-   "status": "sending",
-   "at": "2026-12-31T12:49:29+00:00",
-   "sha256": "7d2072d93ce75c977415cda7316092a74546b71a27f2f51c4280980757e916cb"
+   "status": "unknown",
+   "at": "2026-12-31T13:56:00+00:00",
+   "sha256": "7d2072d93ce75c977415cda7316092a74546b71a27f2f51c4280980757e916cb",
+   "error": "Accepted by TikTok through Windsor at 2026-12-31T12:50:03Z, no id returned; link not yet listed (Windsor cache). Do not send again: read video_share_url, then ledger resolve found."
   }
  ]
 }
