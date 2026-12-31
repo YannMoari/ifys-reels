@@ -160,6 +160,36 @@
    "ifys_value": "Reel légende + horloge astronomique",
    "status": "identifié",
    "contacted": false
+  },
+  {
+   "name": "Le Clos Arsène Lupin – Maison Maurice Leblanc",
+   "type": "musée",
+   "official_site": "https://lehavre-etretat-tourisme.com/en/discover/the-essentials/discover-etretat/the-cliffs-of-etretat",
+   "destination": "etretat",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel L'Aiguille creuse (Lupin, 1909)",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Office de tourisme Le Havre Étretat Normandie",
+   "type": "office de tourisme",
+   "official_site": "https://lehavre-etretat-tourisme.com",
+   "destination": "etretat",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Carnet Étretat en un jour, sécurité falaises",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Normandie Fraîcheur Mer",
+   "type": "filière pêche (produits de la mer)",
+   "official_site": "https://www.normandiefraicheurmer.fr",
+   "destination": "etretat",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel SAVEURS coquille Saint-Jacques, Label Rouge",
+   "status": "identifié",
+   "contacted": false
   }
  ]
 }

@@ -1,0 +1,69 @@
+{
+ "mode": "story",
+ "location": "Normandie",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "/tmp/d01/img/scallop_a.jpg",
+  "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
+  "l1": "Le trésor",
+  "l2": "de l'hiver",
+  "sub": "The treasure of winter · Ο θησαυρός του χειμώνα",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2027-01-01-etretat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1609925172504-08b16f555a95?fm=jpg&q=88&w=2000",
+   "place": "La Manche",
+   "text": "Au large de la Normandie, on pêche la coquille Saint-Jacques",
+   "sub": "Off Normandy, boats fish for scallops · Στα ανοιχτά της Νορμανδίας ψαρεύουν χτένια",
+   "expr": {
+    "fr": "la coquille",
+    "say": "lah ko-KEE-yuh",
+    "en": "the shell",
+    "gr": "το όστρακο"
+   }
+  },
+  {
+   "img": "/tmp/d01/img/scallop_b.jpg",
+   "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
+   "place": "La saison",
+   "text": "La pêche est ouverte du 1er octobre au 15 mai",
+   "sub": "Fishing is open from 1 October to 15 May · Η αλιεία: από 1 Οκτωβρίου έως 15 Μαΐου"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1624187924791-9eb4b0595fe6?fm=jpg&q=88&w=2000",
+   "place": "Normandie",
+   "text": "La Normandie : la 1re région de France pour cette pêche",
+   "sub": "Normandy is France's top region for scallop fishing · Η Νορμανδία είναι πρώτη στη Γαλλία",
+   "expr": {
+    "fr": "la pêche",
+    "say": "lah PESH",
+    "en": "fishing",
+    "gr": "το ψάρεμα"
+   }
+  },
+  {
+   "img": "/tmp/d01/img/scallop_a.jpg",
+   "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
+   "place": "Le corail",
+   "text": "Le Label Rouge normand : la coquille entière, avec son corail",
+   "sub": "Normandy's Label Rouge: the whole scallop, with its coral · Ολόκληρο το χτένι, με το κοράλλι του"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1551257227-0ac2bb537380?fm=jpg&q=88&w=2000",
+  "title": "Tu aimes ?",
+  "sub": "Do you like it? · Σου αρέσει;",
+  "chip": "Étretat · Normandie",
+  "carnet": "Le Carnet d'Étretat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

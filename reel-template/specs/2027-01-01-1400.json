@@ -1,0 +1,68 @@
+{
+ "mode": "story",
+ "location": "Étretat · Seine-Maritime",
+ "series": "L'INSOLITE",
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "/tmp/d01/img/chapel_wide.jpg",
+  "src_url": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29",
+  "l1": "Une chapelle",
+  "l2": "au bord du vide",
+  "sub": "A chapel on the edge of the cliff · Ένα εκκλησάκι στην άκρη του γκρεμού",
+  "dur": 3.8
+ },
+ "cards": [
+  {
+   "img": "maps/2027-01-01-etretat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "scenes": [
+  {
+   "img": "/tmp/d01/img/chapel_zoom.jpg",
+   "src_url": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29",
+   "place": "Falaise d'Amont",
+   "text": "Depuis la plage, un escalier monte à la chapelle",
+   "sub": "From the beach, a staircase climbs to the chapel · Από την παραλία, μια σκάλα ανεβαίνει στο εκκλησάκι",
+   "expr": {
+    "fr": "monter",
+    "say": "mohn-TAY",
+    "en": "to go up",
+    "gr": "ανεβαίνω"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1624187924791-9eb4b0595fe6?fm=jpg&q=88&w=2000",
+   "place": "La vue",
+   "text": "Là-haut, la vue sur l'arche et l'Aiguille",
+   "sub": "Up there, the view of the arch and the Needle · Από ψηλά, θέα στην αψίδα και τη Βελόνα"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1551779809-d582ef8f5df4?fm=jpg&q=88&w=2000",
+   "place": "Falaise d'Aval",
+   "text": "De l'autre côté, un sentier longe la falaise d'Aval",
+   "sub": "On the other side, a path runs along the Aval cliff · Από την άλλη πλευρά, ένα μονοπάτι",
+   "expr": {
+    "fr": "le sentier",
+    "say": "luh sahn-TYAY",
+    "en": "the path",
+    "gr": "το μονοπάτι"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1698679950067-1dd9a1b3f124?fm=jpg&q=88&w=2000",
+   "place": "Attention",
+   "text": "Ne marche pas au pied des falaises : c'est interdit",
+   "sub": "Don't walk at the foot of the cliffs: it's forbidden · Απαγορεύεται το περπάτημα στους πρόποδες"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1609925172504-08b16f555a95?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Étretat · Normandie",
+  "carnet": "Le Carnet d'Étretat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

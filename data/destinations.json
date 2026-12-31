@@ -1131,11 +1131,46 @@
       "name": "Bienvenue au Vieux-Lyon",
       "proof": "https://www.instagram.com/reel/DhmUhiGpeIF/"
      }
+    ],
+    "carnet": [
+     {
+      "name": "Le Vieux-Lyon en un jour",
+      "proof": "https://www.instagram.com/p/DhmpPPSipBT/"
+     }
+    ],
+    "activites": [
+     {
+      "name": "Entrer dans une traboule",
+      "proof": "https://www.instagram.com/reel/DhnLbxABo61/"
+     }
     ]
    },
    "category": "grandes-villes",
    "famous": "yes",
    "selection_reason": "Quartier de France ép. 3 : première ville hors de Paris pour la série (Paris ép. 1 et 2) ; le Vieux-Lyon (UNESCO, Renaissance, traboules) contraste avec la Méditerranée de Nice (30/12) ; Auvergne-Rhône-Alpes vue le 27/12 mais en montagne (Chamonix), paysage sans rapport."
+  },
+  {
+   "id": "etretat",
+   "name": "Étretat",
+   "dept": "Seine-Maritime",
+   "dept_code": "76",
+   "region": "Normandie",
+   "date": "2027-01-01",
+   "series": "insolite",
+   "status": "programmed",
+   "category": "atlantique-manche",
+   "famous": "yes",
+   "selection_reason": "Vendredi insolite du 1er janvier : le mystère de l'Aiguille creuse d'Arsène Lupin ; Normandie absente des six derniers épisodes ; saison de la coquille Saint-Jacques (oct.–mai)."
+  },
+  {
+   "id": "lac-du-der",
+   "name": "Lac du Der-Chantecoq",
+   "dept": "Marne / Haute-Marne",
+   "region": "Grand Est",
+   "status": "identified",
+   "category": "lacs-rivieres",
+   "famous": "no",
+   "note": "31/12 : 3 villages engloutis en 1974, église de Champaubert, grues cendrées (mi-oct.–mi-mars). Bloqué : aucune photo libre vérifiée de l'église ni des grues (Commons CC BY-SA ; 31 photos CC0 du lac seulement)."
   }
  ]
 }

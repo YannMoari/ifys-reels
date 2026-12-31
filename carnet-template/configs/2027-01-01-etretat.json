@@ -1,0 +1,263 @@
+{
+ "date": "2027-01-01",
+ "dest": "Étretat",
+ "cover_spec": "carnet-template/configs/2027-01-01-etretat-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1630269114153-3e5796c2ac33",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "En une journée",
+   "fr": "« le matin » /luh ma-TAN/",
+   "en": "our idea: the Amont cliff in the morning, the Aval path in the afternoon, scallops for dinner",
+   "gr": "Ιδέα: η Amont το πρωί, το μονοπάτι της Aval το απόγευμα, χτένια το βράδυ",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "visorando.com",
+   "info_url": "https://www.visorando.com/en/walk-falaise-d-amont-et-d-aval-a-etretat/",
+   "sources": [
+    "https://www.visorando.com/en/walk-falaise-d-amont-et-d-aval-a-etretat/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1698679950067-1dd9a1b3f124",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "Prudence",
+   "fr": "« interdit » /an-tair-DEE/",
+   "en": "walking at the foot of the cliffs is forbidden by a municipal by-law",
+   "gr": "Απαγορεύεται το περπάτημα στους πρόποδες των βράχων",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "lehavre-etretat-tourisme.com",
+   "info_url": "https://lehavre-etretat-tourisme.com/en/discover/the-essentials/discover-etretat/the-cliffs-of-etretat",
+   "sources": [
+    "https://lehavre-etretat-tourisme.com/en/discover/the-essentials/discover-etretat/the-cliffs-of-etretat"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1551257227-0ac2bb537380",
+   "license": "Unsplash License",
+   "place": "Falaise d'Aval",
+   "title": "L'Aiguille",
+   "fr": "« l'arche » /LARSH/",
+   "en": "a pointed chalk rock next to the Porte d'Aval arch",
+   "gr": "Ένας μυτερός βράχος δίπλα στην αψίδα της Aval",
+   "cx": 0.35,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "routard.com",
+   "info_url": "https://www.routard.com/guide_voyage_lieu/3510-etretat.htm",
+   "sources": [
+    "https://www.routard.com/guide_voyage_lieu/3510-etretat.htm"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1609925172504-08b16f555a95",
+   "license": "Unsplash License",
+   "place": "Falaise d'Aval",
+   "title": "Monet, Courbet",
+   "fr": "« peindre » /PANDR/",
+   "en": "Boudin, Daubigny, Courbet and Monet all painted these cliffs",
+   "gr": "Οι Boudin, Courbet και Monet ζωγράφισαν αυτούς τους βράχους",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/%C3%89tretat",
+   "sources": [
+    "https://en.wikipedia.org/wiki/%C3%89tretat"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1624187924791-9eb4b0595fe6",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "1909",
+   "fr": "« creux, creuse » /KRUH, KRUHZ/",
+   "en": "Maurice Leblanc's novel The Hollow Needle is set here: in the story, the rock hides a treasure",
+   "gr": "Το μυθιστόρημα «Η κούφια βελόνα» του Λεμπλάν διαδραματίζεται εδώ",
+   "cx": 0.4,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lehavre-etretat-tourisme.com",
+   "info_url": "https://lehavre-etretat-tourisme.com/en/discover/the-essentials/discover-etretat/the-cliffs-of-etretat",
+   "sources": [
+    "https://lehavre-etretat-tourisme.com/en/discover/the-essentials/discover-etretat/the-cliffs-of-etretat"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1551343911-0cca27d43cc1?ifyscrop=k_town",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "Le Clos Lupin",
+   "fr": "« la maison » /lah meh-ZOHN/",
+   "en": "Maurice Leblanc's house, a museum since 1999",
+   "gr": "Το σπίτι του Μορίς Λεμπλάν, μουσείο από το 1999",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "wikipedia.org",
+   "info_url": "https://en.wikipedia.org/wiki/Le_Clos_Ars%C3%A8ne_Lupin,_Maison_Maurice_Leblanc",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Le_Clos_Ars%C3%A8ne_Lupin,_Maison_Maurice_Leblanc"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29?ifyscrop=k_chapel",
+   "license": "Unsplash License",
+   "place": "Falaise d'Amont",
+   "title": "1854",
+   "fr": "« la chapelle » /lah sha-PEL/",
+   "en": "a chapel built for sailors, destroyed in the war and rebuilt in 1950",
+   "gr": "Εκκλησάκι για τους ναυτικούς, ξαναχτισμένο το 1950",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lehavre-etretat-tourisme.com",
+   "info_url": "https://lehavre-etretat-tourisme.com/en/fiche/etretat/chapelle-notre-dame-de-la-garde_TFOPCUNOR076V51IX6A",
+   "sources": [
+    "https://lehavre-etretat-tourisme.com/en/fiche/etretat/chapelle-notre-dame-de-la-garde_TFOPCUNOR076V51IX6A"
+   ]
+  },
+  {
+   "map": "map-template/out/2027-01-01-etretat-feed.png",
+   "map_config": "configs/2027-01-01-etretat.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29",
+   "license": "Unsplash License",
+   "place": "Falaise d'Amont",
+   "title": "L'escalier",
+   "fr": "« monter » /mohn-TAY/",
+   "en": "from the seafront, a staircase climbs to the chapel and its view of the arch",
+   "gr": "Από την προκυμαία, μια σκάλα ανεβαίνει στο εκκλησάκι",
+   "cx": 0.8,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "normandie-tourisme.fr",
+   "info_url": "https://en.normandie-tourisme.fr/unmissable-sites/etretat/sports-leisure-activities/",
+   "sources": [
+    "https://en.normandie-tourisme.fr/unmissable-sites/etretat/sports-leisure-activities/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29?ifyscrop=k_amont",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "1927",
+   "fr": "« l'avion » /la-VYOHN/",
+   "en": "the Oiseau Blanc, trying to fly across the Atlantic, was last seen over Étretat; a monument recalls it",
+   "gr": "Το «Λευκό Πουλί» φάνηκε για τελευταία φορά πάνω από το Étretat",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "normandie-tourisme.fr",
+   "info_url": "https://en.normandie-tourisme.fr/unmissable-sites/etretat/things-to-see-and-do-in-etretat/",
+   "sources": [
+    "https://en.normandie-tourisme.fr/unmissable-sites/etretat/things-to-see-and-do-in-etretat/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1551779809-d582ef8f5df4",
+   "license": "Unsplash License",
+   "place": "Falaise d'Aval",
+   "title": "Le sentier",
+   "fr": "« le sentier » /luh sahn-TYAY/",
+   "en": "a cliff-top path with a viewpoint over the Needle",
+   "gr": "Μονοπάτι στην κορυφή, με θέα στη Βελόνα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "visorando.com",
+   "info_url": "https://www.visorando.com/en/walk-falaise-d-amont-et-d-aval-a-etretat/",
+   "sources": [
+    "https://www.visorando.com/en/walk-falaise-d-amont-et-d-aval-a-etretat/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1596280832755-1dfe1a24e2d9",
+   "license": "Unsplash License",
+   "place": "Étretat",
+   "title": "Au coucher du soleil",
+   "fr": "« le coucher du soleil » /luh koo-SHAY dü so-LAY/",
+   "en": "climb the Amont cliff for the view of the arch, best at sunset",
+   "gr": "Ανέβα στην Amont για τη θέα, ιδανικά στο ηλιοβασίλεμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "lonelyplanet.com",
+   "info_url": "https://www.lonelyplanet.com/france/normandy/etretat/attractions/falaise-d-aval/a/poi-sig/1594485/1320153",
+   "sources": [
+    "https://www.lonelyplanet.com/france/normandy/etretat/attractions/falaise-d-aval/a/poi-sig/1594485/1320153"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?ifyscrop=k_sc1",
+   "license": "Unsplash License",
+   "place": "Normandie",
+   "title": "La saison",
+   "fr": "« la pêche » /lah PESH/",
+   "en": "scallop fishing is open from 1 October to 15 May",
+   "gr": "Η αλιεία του χτενιού: 1 Οκτωβρίου έως 15 Μαΐου",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "normandie.fr",
+   "info_url": "https://www.normandie.fr/print/pdf/node/2916",
+   "sources": [
+    "https://www.normandie.fr/print/pdf/node/2916"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?ifyscrop=k_sc3",
+   "license": "Unsplash License",
+   "place": "Normandie",
+   "title": "N° 1 en France",
+   "fr": "« la coquille » /lah ko-KEE-yuh/",
+   "en": "Normandy is France's leading region for scallop fishing",
+   "gr": "Η Νορμανδία είναι πρώτη στη Γαλλία για το χτένι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "normandie.fr",
+   "info_url": "https://www.normandie.fr/print/pdf/node/1506",
+   "sources": [
+    "https://www.normandie.fr/print/pdf/node/1506"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?ifyscrop=k_sc2",
+   "license": "Unsplash License",
+   "place": "Normandie",
+   "title": "Label Rouge",
+   "fr": "« le corail » /luh ko-RAY/",
+   "en": "Label Rouge for the whole scallop with its coral, and for the scallop meat",
+   "gr": "Label Rouge για ολόκληρο το χτένι με το κοράλλι του",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "normandiefraicheurmer.fr",
+   "info_url": "https://www.normandiefraicheurmer.fr/media/livret_8pages_bat_final__041724000_1635_21092017.pdf",
+   "sources": [
+    "https://www.normandiefraicheurmer.fr/media/livret_8pages_bat_final__041724000_1635_21092017.pdf"
+   ]
+  }
+ ]
+}
