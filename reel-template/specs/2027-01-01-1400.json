@@ -4,7 +4,7 @@
  "series": "L'INSOLITE",
  "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
  "hook": {
-  "img": "/tmp/d01/img/chapel_wide.jpg",
+  "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29?fm=jpg&q=88&rect=0.605,0,0.392,1&w=2000",
   "src_url": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29",
   "l1": "Une chapelle",
   "l2": "au bord du vide",
@@ -20,7 +20,7 @@
  ],
  "scenes": [
   {
-   "img": "/tmp/d01/img/chapel_zoom.jpg",
+   "img": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29?fm=jpg&q=88&rect=0.829,0.11,0.171,0.437&w=2000",
    "src_url": "https://images.unsplash.com/photo-1650182654163-4955e90a1c29",
    "place": "Falaise d'Amont",
    "text": "Depuis la plage, un escalier monte à la chapelle",
