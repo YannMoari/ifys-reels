@@ -564,6 +564,20 @@
    "sha256": "3734a7997f6829d05936c9da1a5a789a86e446179b0a003c03919c16cae53b39",
    "post_id": "7725695787262299431",
    "url": "https://www.tiktok.com/@ifys.french/video/7725695787262299431"
+  },
+  {
+   "id": "etretat-chapelle",
+   "platform": "tiktok",
+   "attempts": 1,
+   "history": [
+    [
+     "2027-01-01T12:45:42+00:00",
+     "sending"
+    ]
+   ],
+   "status": "sending",
+   "at": "2027-01-01T12:45:42+00:00",
+   "sha256": "3c49f7eaf5812d118c55442e976b622338782a15f43d2a886e0ca0af316eb5b5"
   }
  ]
 }
