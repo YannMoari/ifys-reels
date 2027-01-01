@@ -40,6 +40,24 @@
    ]
   },
   {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1469547919255-9638e94237e4?ifyscrop=tp2",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Depuis Bordeaux",
+   "fr": "« la route » /lah ROOT/",
+   "en": "about 2 h 30 by road from Bordeaux",
+   "gr": "Περίπου 2,5 ώρες με το αυτοκίνητο από το Μπορντό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/carnets-voyage-road-trips/week-end-a-sarlat-en-2-jours-itineraire-dans-la-vallee-de-la-dordogne/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/carnets-voyage-road-trips/week-end-a-sarlat-en-2-jours-itineraire-dans-la-vallee-de-la-dordogne/"
+   ]
+  },
+  {
    "cat": "LIEUX",
    "img": "https://images.unsplash.com/photo-1695327251443-933485484888",
    "license": "Unsplash License",
@@ -221,6 +239,24 @@
    "info_url": "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf",
    "sources": [
     "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1597771125516-4eddaf867446?ifyscrop=tr4",
+   "license": "Unsplash License",
+   "place": "La truffe noire",
+   "title": "La Fête de la truffe",
+   "fr": "« la fête » /lah FET/",
+   "en": "each January, Sarlat holds a truffle festival: workshops, cooking demos, truffle-dog demonstrations",
+   "gr": "Κάθε Ιανουάριο, γιορτή της τρούφας στη Σαρλά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/fete-truffe-sarlat/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/fete-truffe-sarlat/"
    ]
   }
  ]
