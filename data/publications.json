@@ -1533,6 +1533,26 @@
    "platform": "facebook",
    "id": "1712159997032918",
    "status": "published"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "20:30",
+   "dest": "etretat",
+   "cat": "promo",
+   "platform": "instagram",
+   "id": "18150577933587542",
+   "url": "https://www.instagram.com/reel/Dhqc1fiBgyW/",
+   "status": "published"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "20:30",
+   "dest": "etretat",
+   "cat": "promo",
+   "platform": "facebook",
+   "id": "1536695892840860_122113228917579472",
+   "url": "https://www.facebook.com/reel/1624660472683403",
+   "status": "published"
   }
  ]
 }
