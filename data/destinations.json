@@ -1163,7 +1163,7 @@
    "region": "Normandie",
    "date": "2027-01-01",
    "series": "insolite",
-   "status": "programmed",
+   "status": "published",
    "category": "atlantique-manche",
    "famous": "yes",
    "selection_reason": "Vendredi insolite du 1er janvier : le mystère de l'Aiguille creuse d'Arsène Lupin ; Normandie absente des six derniers épisodes ; saison de la coquille Saint-Jacques (oct.–mai).",
@@ -1194,7 +1194,7 @@
    "region": "Nouvelle-Aquitaine",
    "date": "2027-01-02",
    "series": "marche",
-   "status": "en production",
+   "status": "programmed",
    "category": "villes-villages-historiques",
    "famous": "yes",
    "selection_reason": "Samedi au marché d'hiver : l'église Sainte-Marie devenue marché couvert (Jean Nouvel) et le marché aux truffes du samedi en pleine saison."

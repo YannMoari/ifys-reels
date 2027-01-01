@@ -82,3 +82,8 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - Rotation : JUSTIFY (3e lieu célèbre de suite) avec raison ; ligne 17 de l'onglet « Destination rotation » (révision 73).
 - Lac du Der gardé en réserve (« identified ») : pas de photo libre vérifiée de l'église de Champaubert ni des grues.
 - Rappel du builder du samedi 02/01 : 01/01 10:00 (Nicosie).
+
+## 01/01 (préparation quotidienne) – samedi 02/01/2027
+- FAIT : AU MARCHÉ « Un marché dans une église », Sarlat (Dordogne). 3 Reels, Grand Carnet 16 images, Story, promo. QC PASS (commit bf9977ed). 6 rappels programmés ; rien à 21:00 (Rendez-vous musical manuel de Stephanie).
+- Rotation : JUSTIFY (lieu célèbre, Nouvelle-Aquitaine déjà vue le 28/12) avec raison ; ligne 18 de l'onglet « Destination rotation » (révision 74) ; ligne 17 (Étretat) passée à « Scheduled ».
+- Écartés : Lalbenque (même département que Rocamadour, pas de photo libre) ; Pézenas gardé en idée (trop peu de photos vérifiées).
