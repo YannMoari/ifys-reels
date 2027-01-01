@@ -532,12 +532,18 @@
     [
      "2026-12-31T13:56:00+00:00",
      "unknown"
+    ],
+    [
+     "2027-01-01T04:38:05+00:00",
+     "published"
     ]
    ],
-   "status": "unknown",
-   "at": "2026-12-31T13:56:00+00:00",
+   "status": "published",
+   "at": "2027-01-01T04:38:05+00:00",
    "sha256": "7d2072d93ce75c977415cda7316092a74546b71a27f2f51c4280980757e916cb",
-   "error": "Accepted by TikTok through Windsor at 2026-12-31T12:50:03Z, no id returned; link not yet listed (Windsor cache). Do not send again: read video_share_url, then ledger resolve found."
+   "error": "Accepted by TikTok through Windsor at 2026-12-31T12:50:03Z, no id returned; link not yet listed (Windsor cache). Do not send again: read video_share_url, then ledger resolve found.",
+   "post_id": "7725449547924688161",
+   "url": "https://www.tiktok.com/@ifys.french/video/7725449547924688161"
   }
  ]
 }
