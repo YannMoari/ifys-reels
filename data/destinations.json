@@ -1185,6 +1185,30 @@
    "category": "lacs-rivieres",
    "famous": "no",
    "note": "31/12 : 3 villages engloutis en 1974, église de Champaubert, grues cendrées (mi-oct.–mi-mars). Bloqué : aucune photo libre vérifiée de l'église ni des grues (Commons CC BY-SA ; 31 photos CC0 du lac seulement)."
+  },
+  {
+   "id": "sarlat",
+   "name": "Sarlat-la-Canéda",
+   "dept": "Dordogne",
+   "dept_code": "24",
+   "region": "Nouvelle-Aquitaine",
+   "date": "2027-01-02",
+   "series": "marche",
+   "status": "en production",
+   "category": "villes-villages-historiques",
+   "famous": "yes",
+   "selection_reason": "Samedi au marché d'hiver : l'église Sainte-Marie devenue marché couvert (Jean Nouvel) et le marché aux truffes du samedi en pleine saison."
+  },
+  {
+   "id": "pezenas",
+   "name": "Pézenas",
+   "dept": "Hérault",
+   "dept_code": "34",
+   "region": "Occitanie",
+   "status": "identified",
+   "category": "villes-villages-historiques",
+   "famous": "no",
+   "note": "01/01 : marché du samedi (cours Jean-Jaurès, 8h–13h, herault-tourisme.com) et petits pâtés de Lord Clive (1768). Seulement 4 photos Unsplash : chercher d'autres photos vérifiées avant production."
   }
  ]
 }

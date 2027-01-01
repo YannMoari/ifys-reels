@@ -1,0 +1,227 @@
+{
+ "date": "2027-01-02",
+ "dest": "Sarlat",
+ "cover_spec": "carnet-template/configs/2027-01-02-sarlat-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1538942177296-65a7ec87f54a",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Quand venir",
+   "fr": "« le samedi » /luh sam-DEE/",
+   "en": "the market is on Wednesday and Saturday mornings",
+   "gr": "Η αγορά: Τετάρτη και Σάββατο πρωί",
+   "cx": 0.5,
+   "cy": 0.55,
+   "angle": 1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/marches-sarlat-perigord-noir/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/marches-sarlat-perigord-noir/"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1751394299048-175c34e65e9b",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "À pied",
+   "fr": "« à pied » /ah PYAY/",
+   "en": "the old town is best discovered on foot on a Saturday morning",
+   "gr": "Η παλιά πόλη γυρίζεται με τα πόδια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/carnets-voyage-road-trips/week-end-a-sarlat-en-2-jours-itineraire-dans-la-vallee-de-la-dordogne/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/carnets-voyage-road-trips/week-end-a-sarlat-en-2-jours-itineraire-dans-la-vallee-de-la-dordogne/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1695327251443-933485484888",
+   "license": "Unsplash License",
+   "place": "Place de la Liberté",
+   "title": "La place",
+   "fr": "« la place » /lah PLASS/",
+   "en": "the heart of the old town, where the outdoor market sets up",
+   "gr": "Η καρδιά της παλιάς πόλης, εκεί στήνεται η αγορά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "slow-village.com",
+   "info_url": "https://www.slow-village.com/marche-sarlat/",
+   "sources": [
+    "https://www.slow-village.com/marche-sarlat/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1469547919255-9638e94237e4",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "XIVe siècle",
+   "fr": "« l'église » /lay-GLEEZ/",
+   "en": "the former Sainte-Marie church, 14th century, now the covered market",
+   "gr": "Η παλιά εκκλησία Sainte-Marie (14ος αι.), σήμερα σκεπαστή αγορά",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "routard.com",
+   "info_url": "https://www.routard.com/guide_voyage_lieu/3799-sarlat.htm",
+   "sources": [
+    "https://www.routard.com/guide_voyage_lieu/3799-sarlat.htm"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1538941499394-46b18cd0fb41",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "15 mètres",
+   "fr": "« la porte » /lah PORT/",
+   "en": "Jean Nouvel gave the old church monumental doors about 15 m high",
+   "gr": "Ο Ζαν Νουβέλ έδωσε στην εκκλησία πόρτες 15 μέτρων",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "sarlat-tourisme.com",
+   "info_url": "https://en.sarlat-tourisme.com/choose-your-activities/discovery-tours-of-sarlat/a-birds-eye-view-of-sarlat/",
+   "sources": [
+    "https://en.sarlat-tourisme.com/choose-your-activities/discovery-tours-of-sarlat/a-birds-eye-view-of-sarlat/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1761983236769-4d5f87b90361",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Art et histoire",
+   "fr": "« la pierre » /lah PYAIR/",
+   "en": "Sarlat holds the « Ville d'art et d'histoire » label",
+   "gr": "Η Σαρλά έχει τον τίτλο «Πόλη Τέχνης και Ιστορίας»",
+   "cx": 0.6,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/visitez-sarlat-ville-art-histoire/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/visitez-sarlat-ville-art-histoire/"
+   ]
+  },
+  {
+   "map": "map-template/out/2027-01-02-sarlat-feed.png",
+   "map_config": "configs/2027-01-02-sarlat.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1699102471535-890cce2b2bdd",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Le marché",
+   "fr": "« l'étal » /lay-TAL/",
+   "en": "the Saturday market fills the old town's streets and squares",
+   "gr": "Η αγορά του Σαββάτου γεμίζει τους δρόμους",
+   "cx": 0.55,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/marches-sarlat-perigord-noir/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/marches-sarlat-perigord-noir/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1575669240324-91559b618fc8",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Le belvédère",
+   "fr": "« la vue » /lah VÜ/",
+   "en": "a glass panoramic lift in Sainte-Marie's bell tower, with a 360° view",
+   "gr": "Γυάλινος πανοραμικός ανελκυστήρας, θέα 360°",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "sarlat-tourisme.com",
+   "info_url": "https://en.sarlat-tourisme.com/choose-your-activities/discovery-tours-of-sarlat/a-birds-eye-view-of-sarlat/",
+   "sources": [
+    "https://en.sarlat-tourisme.com/choose-your-activities/discovery-tours-of-sarlat/a-birds-eye-view-of-sarlat/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1749677073351-c4c257670d24",
+   "license": "Unsplash License",
+   "place": "Sarlat",
+   "title": "Lever les yeux",
+   "fr": "« la statue » /lah sta-TÜ/",
+   "en": "look up: a bronze figure sits above a lane",
+   "gr": "Κοίτα ψηλά: ένα μπρούντζινο άγαλμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/visitez-sarlat-ville-art-histoire/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/sinspirer/zoom-sur/visitez-sarlat-ville-art-histoire/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1597771125516-4eddaf867446",
+   "license": "Unsplash License",
+   "place": "La truffe noire",
+   "title": "Le diamant noir",
+   "fr": "« la truffe » /lah TRÜF/",
+   "en": "from December to February, the black diamond fills the baskets",
+   "gr": "Από Δεκέμβριο έως Φεβρουάριο, το μαύρο διαμάντι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "dordogne-perigord-tourisme.fr",
+   "info_url": "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/",
+   "sources": [
+    "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1597771125516-4eddaf867446?ifyscrop=tr2",
+   "license": "Unsplash License",
+   "place": "La truffe noire",
+   "title": "Le samedi matin",
+   "fr": "« le marché aux truffes »",
+   "en": "Sarlat's retail truffle market is held on Saturday mornings in winter",
+   "gr": "Αγορά τρούφας λιανικής, Σάββατο πρωί τον χειμώνα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "sarlat.fr",
+   "info_url": "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf",
+   "sources": [
+    "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf"
+   ]
+  },
+  {
+   "cat": "SAVEURS",
+   "img": "https://images.unsplash.com/photo-1597771125516-4eddaf867446?ifyscrop=tr3",
+   "license": "Unsplash License",
+   "place": "La truffe noire",
+   "title": "Le marché de gros",
+   "fr": "« en gros » /ahn GROH/",
+   "en": "the wholesale truffle market: Wednesday afternoons, under the town hall arcades",
+   "gr": "Χονδρική αγορά τρούφας: Τετάρτη απόγευμα",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "sarlat.fr",
+   "info_url": "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf",
+   "sources": [
+    "https://sarlat.fr/wp-content/uploads/2025/03/CP-OUVERTURE-MARCHE-TRUFFE.pdf"
+   ]
+  }
+ ]
+}

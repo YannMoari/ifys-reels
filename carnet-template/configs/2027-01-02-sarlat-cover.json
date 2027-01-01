@@ -1,0 +1,19 @@
+{
+ "dest": "Sarlat",
+ "region": "Dordogne ·|Nouvelle-Aquitaine",
+ "series": "marche",
+ "lat": 44.889,
+ "lon": 1.2165,
+ "dept_code": "24",
+ "fr": "Sarlat, jour de marché",
+ "en": "The complete Sarlat guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1469547919255-9638e94237e4",
+  "https://images.unsplash.com/photo-1761983236769-4d5f87b90361",
+  "https://images.unsplash.com/photo-1538941499394-46b18cd0fb41"
+ ],
+ "photo": "https://images.unsplash.com/photo-1469547919255-9638e94237e4",
+ "chosen": "Maisons et tours de Sarlat (Tom Parkes, page vérifiée, lieu Sarlat-la-Canéda) ; comparée à la rue aux auvents et à l'arche en pierre"
+}
