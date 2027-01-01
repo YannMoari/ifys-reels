@@ -593,11 +593,22 @@
     [
      "2027-01-01T16:45:50+00:00",
      "sending"
+    ],
+    [
+     "2027-01-01T16:48:34+00:00",
+     "unknown"
+    ],
+    [
+     "2027-01-01T16:56:35+00:00",
+     "published"
     ]
    ],
-   "status": "sending",
-   "at": "2027-01-01T16:45:50+00:00",
-   "sha256": "6c5be50c76f3212249f57698831304c7fad86ba5ede127ec2c2b8923bdca84f6"
+   "status": "published",
+   "at": "2027-01-01T16:56:35+00:00",
+   "sha256": "6c5be50c76f3212249f57698831304c7fad86ba5ede127ec2c2b8923bdca84f6",
+   "error": "Windsor: TikTok did not finish publishing within 150 seconds; may or may not be posted",
+   "post_id": "7725882208308710689",
+   "url": "https://www.tiktok.com/@ifys.french/video/7725882208308710689"
   }
  ]
 }
