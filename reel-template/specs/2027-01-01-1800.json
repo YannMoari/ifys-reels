@@ -4,7 +4,7 @@
  "series": "L'INSOLITE",
  "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
  "hook": {
-  "img": "/tmp/d01/img/scallop_a.jpg",
+  "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?fm=jpg&q=88&rect=0.157,0.115,0.627,0.71&w=2000",
   "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
   "l1": "Le trésor",
   "l2": "de l'hiver",
@@ -32,7 +32,7 @@
    }
   },
   {
-   "img": "/tmp/d01/img/scallop_b.jpg",
+   "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?fm=jpg&q=88&rect=0.0155,0.395,0.4675,0.53&w=2000",
    "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
    "place": "La saison",
    "text": "La pêche est ouverte du 1er octobre au 15 mai",
@@ -51,7 +51,7 @@
    }
   },
   {
-   "img": "/tmp/d01/img/scallop_a.jpg",
+   "img": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a?fm=jpg&q=88&rect=0.157,0.115,0.627,0.71&w=2000",
    "src_url": "https://images.unsplash.com/photo-1758580815331-44e9214c3e6a",
    "place": "Le corail",
    "text": "Le Label Rouge normand : la coquille entière, avec son corail",
