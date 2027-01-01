@@ -1495,6 +1495,26 @@
    "id": "1536695892840860_122113128267579472",
    "url": "https://www.facebook.com/reel/30803101919295659",
    "status": "published"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "18:00",
+   "dest": "etretat",
+   "cat": "saveurs",
+   "platform": "instagram",
+   "id": "18103623371427980",
+   "url": "https://www.instagram.com/reel/DhqLteRNvDh/",
+   "status": "published"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "18:00",
+   "dest": "etretat",
+   "cat": "saveurs",
+   "platform": "facebook",
+   "id": "1536695892840860_122113186977579472",
+   "url": "https://www.facebook.com/reel/1866594841260845",
+   "status": "published"
   }
  ]
 }
