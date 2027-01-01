@@ -1,0 +1,69 @@
+{
+ "mode": "story",
+ "location": "Sarlat · Périgord",
+ "series": "AU MARCHÉ",
+ "cards": [
+  {
+   "img": "maps/2027-01-02-sarlat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/parisian.mp3",
+ "hook": {
+  "img": "/tmp/d02/img/truffle_a.jpg",
+  "src_url": "https://images.unsplash.com/photo-1597771125516-4eddaf867446",
+  "l1": "Le diamant",
+  "l2": "noir",
+  "sub": "The black diamond · Το μαύρο διαμάντι",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "/tmp/d02/img/truffle_b.jpg",
+   "src_url": "https://images.unsplash.com/photo-1597771125516-4eddaf867446",
+   "place": "La truffe noire",
+   "text": "En Périgord, on appelle la truffe noire « le diamant noir »",
+   "sub": "In Périgord, the black truffle is called « the black diamond » · Η μαύρη τρούφα λέγεται «μαύρο διαμάντι»",
+   "expr": {
+    "fr": "la truffe",
+    "say": "lah TRÜF",
+    "en": "the truffle",
+    "gr": "η τρούφα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538942177296-65a7ec87f54a?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "En hiver, à Sarlat, un marché aux truffes ouvre le samedi matin",
+   "sub": "In winter, Sarlat holds a truffle market on Saturday mornings · Τον χειμώνα, αγορά τρούφας το Σάββατο πρωί",
+   "expr": {
+    "fr": "l'hiver",
+    "say": "lee-VAIR",
+    "en": "winter",
+    "gr": "ο χειμώνας"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538941499394-46b18cd0fb41?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Le mercredi après-midi, c'est le marché de gros, sous les arcades",
+   "sub": "On Wednesday afternoons, the wholesale market, under the arcades · Τετάρτη απόγευμα, η χονδρική αγορά"
+  },
+  {
+   "img": "/tmp/d02/img/truffle_a.jpg",
+   "src_url": "https://images.unsplash.com/photo-1597771125516-4eddaf867446",
+   "place": "La saison",
+   "text": "De décembre à février, le diamant noir remplit les paniers",
+   "sub": "From December to February, the black diamond fills the baskets · Από Δεκέμβριο έως Φεβρουάριο"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1695327251443-933485484888?fm=jpg&q=88&w=2000",
+  "title": "Tu goûtes ?",
+  "sub": "Will you taste it? · Θα τη δοκιμάσεις;",
+  "chip": "Sarlat · Périgord",
+  "carnet": "Le Carnet de Sarlat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

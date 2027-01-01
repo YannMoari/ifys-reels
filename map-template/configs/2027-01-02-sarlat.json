@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Sarlat",
+ "lat": 44.8890,
+ "lon": 1.2165,
+ "dept_code": "24",
+ "dept_name": "Dordogne",
+ "region": "Nouvelle-Aquitaine",
+ "facts": [
+  "Market: Wednesday and Saturday mornings",
+  "Winter truffle market on Saturday"
+ ],
+ "out": "out/2027-01-02-sarlat"
+}

@@ -1,0 +1,28 @@
+{
+ "date": "2027-01-02",
+ "loc": "Sarlat",
+ "title_l1": "Sarlat",
+ "title_l2": "Périgord",
+ "carnet_label": "Sarlat, jour de marché",
+ "hero": "/tmp/d02/img/1469547919255-9638e94237e4.jpg",
+ "hero_focus_y": 0.5,
+ "cards": {
+  "lieux": [
+   "../stories/2027-01-02/carousel-0900-05.jpg",
+   "../stories/2027-01-02/carousel-0900-07.jpg"
+  ],
+  "activites": [
+   "../stories/2027-01-02/carousel-0900-10.jpg",
+   "../stories/2027-01-02/carousel-0900-11.jpg"
+  ],
+  "saveurs": [
+   "../stories/2027-01-02/carousel-0900-13.jpg",
+   "../stories/2027-01-02/carousel-0900-14.jpg"
+  ],
+  "conseils": "../stories/2027-01-02/carousel-0900-02.jpg",
+  "carte": "../stories/2027-01-02/carousel-0900-09.jpg",
+  "grid_cover": "../stories/2027-01-02/carousel-0900-01.jpg"
+ },
+ "cons_fr": "Quand venir · à pied dans la vieille ville",
+ "cons_en": "When to come, on foot in the old town · Πότε να έρθεις"
+}

@@ -1,0 +1,78 @@
+{
+ "mode": "story",
+ "location": "Sarlat · Dordogne",
+ "series": "AU MARCHÉ",
+ "cards": [
+  {
+   "img": "maps/2027-01-02-sarlat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "https://images.unsplash.com/photo-1751394299048-175c34e65e9b?fm=jpg&q=88&w=2000",
+  "l1": "Un samedi",
+  "l2": "à Sarlat",
+  "sub": "A Saturday in Sarlat · Ένα Σάββατο στη Σαρλά",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1699102471535-890cce2b2bdd?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Le matin : le marché, entre les maisons de pierre blonde",
+   "sub": "Morning: the market, among the golden stone houses · Το πρωί: η αγορά",
+   "expr": {
+    "fr": "le matin",
+    "say": "luh ma-TAN",
+    "en": "the morning",
+    "gr": "το πρωί"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1469547919255-9638e94237e4?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Dans l'ancienne église Sainte-Marie, un ascenseur panoramique en verre",
+   "sub": "In the former Sainte-Marie church, a glass panoramic lift · Στην παλιά εκκλησία, ένας γυάλινος πανοραμικός ανελκυστήρας"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538941499394-46b18cd0fb41?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Là-haut, une vue à 360° sur les toits de la cité",
+   "sub": "Up there, a 360° view over the town's roofs · Από ψηλά, θέα 360° στις στέγες",
+   "expr": {
+    "fr": "le toit",
+    "say": "luh TWAH",
+    "en": "the roof",
+    "gr": "η στέγη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538942177296-65a7ec87f54a?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "L'après-midi : flâner dans les ruelles médiévales",
+   "sub": "Afternoon: wander the medieval lanes · Το απόγευμα: βόλτα στα μεσαιωνικά σοκάκια",
+   "expr": {
+    "fr": "flâner",
+    "say": "flah-NAY",
+    "en": "to stroll",
+    "gr": "κάνω βόλτα"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1695327251443-933485484888?fm=jpg&q=88&w=2000",
+   "place": "Place de la Liberté",
+   "text": "Le soir, la place de la Liberté s'illumine",
+   "sub": "In the evening, Place de la Liberté lights up · Το βράδυ, η πλατεία φωτίζεται"
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1751394299048-175c34e65e9b?fm=jpg&q=88&w=2000",
+  "title": "Tu restes ?",
+  "sub": "Are you staying? · Μένεις;",
+  "chip": "Sarlat · Périgord",
+  "carnet": "Le Carnet de Sarlat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

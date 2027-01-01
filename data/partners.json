@@ -190,6 +190,26 @@
    "ifys_value": "Reel SAVEURS coquille Saint-Jacques, Label Rouge",
    "status": "identifié",
    "contacted": false
+  },
+  {
+   "name": "Office de tourisme Sarlat Périgord Noir",
+   "type": "office de tourisme",
+   "official_site": "https://www.sarlat-tourisme.com",
+   "destination": "sarlat",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Carnet Sarlat, belvédère, Fête de la truffe",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Fédération départementale des trufficulteurs du Périgord",
+   "type": "filière truffe",
+   "official_site": "https://www.dordogne-perigord-tourisme.fr/preparer-son-sejour/agenda-des-animations/a-ne-pas-manquer/marches-aux-truffes/",
+   "destination": "sarlat",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reel Le diamant noir",
+   "status": "identifié",
+   "contacted": false
   }
  ]
 }

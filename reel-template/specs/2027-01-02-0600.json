@@ -1,0 +1,79 @@
+{
+ "mode": "story",
+ "location": "Sarlat · Dordogne",
+ "series": "AU MARCHÉ",
+ "cards": [
+  {
+   "img": "maps/2027-01-02-sarlat.png",
+   "after": "scene1",
+   "dur": 2.8
+  }
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "/tmp/d02/img/market_bw.jpg",
+  "src_url": "https://images.unsplash.com/photo-1699102471535-890cce2b2bdd",
+  "l1": "Un marché",
+  "l2": "dans une église ?",
+  "sub": "A market inside a church? · Μια αγορά μέσα σε εκκλησία;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {
+   "img": "https://images.unsplash.com/photo-1469547919255-9638e94237e4?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Au cœur du Périgord noir, Sarlat, ville d'art et d'histoire",
+   "sub": "In the heart of the Périgord Noir: Sarlat, a town of art and history · Στην καρδιά του Περιγκόρ",
+   "expr": {
+    "fr": "la ville",
+    "say": "lah VEEL",
+    "en": "the town",
+    "gr": "η πόλη"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1695327251443-933485484888?fm=jpg&q=88&w=2000",
+   "place": "Place de la Liberté",
+   "text": "Le mercredi et le samedi matin, le marché envahit la vieille ville",
+   "sub": "On Wednesday and Saturday mornings, the market fills the old town · Τετάρτη και Σάββατο πρωί, αγορά στην παλιά πόλη",
+   "expr": {
+    "fr": "le marché",
+    "say": "luh mar-SHAY",
+    "en": "the market",
+    "gr": "η αγορά"
+   }
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1761983236769-4d5f87b90361?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Les étals se serrent entre les maisons de pierre",
+   "sub": "Stalls squeeze in between the stone houses · Οι πάγκοι στριμώχνονται ανάμεσα στα πέτρινα σπίτια"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538941499394-46b18cd0fb41?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Au début des années 2000, Jean Nouvel transforme l'église Sainte-Marie",
+   "sub": "In the early 2000s, Jean Nouvel transforms the Sainte-Marie church · Ο Ζαν Νουβέλ μεταμορφώνει την εκκλησία"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1538942177296-65a7ec87f54a?fm=jpg&q=88&w=2000",
+   "place": "Sarlat",
+   "text": "Elle devient un marché couvert, avec des portes de 15 mètres",
+   "sub": "It becomes a covered market, with 15-metre doors · Γίνεται σκεπαστή αγορά, με πόρτες 15 μέτρων",
+   "expr": {
+    "fr": "couvert",
+    "say": "koo-VAIR",
+    "en": "covered",
+    "gr": "σκεπαστός"
+   }
+  }
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1469547919255-9638e94237e4?fm=jpg&q=88&w=2000",
+  "title": "On y va ?",
+  "sub": "Shall we go? · Πάμε;",
+  "chip": "Sarlat · Périgord",
+  "carnet": "Le Carnet de Sarlat · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}
