@@ -1166,7 +1166,15 @@
    "status": "programmed",
    "category": "atlantique-manche",
    "famous": "yes",
-   "selection_reason": "Vendredi insolite du 1er janvier : le mystère de l'Aiguille creuse d'Arsène Lupin ; Normandie absente des six derniers épisodes ; saison de la coquille Saint-Jacques (oct.–mai)."
+   "selection_reason": "Vendredi insolite du 1er janvier : le mystère de l'Aiguille creuse d'Arsène Lupin ; Normandie absente des six derniers épisodes ; saison de la coquille Saint-Jacques (oct.–mai).",
+   "published": {
+    "lieux": [
+     {
+      "name": "L'Aiguille creuse",
+      "proof": "https://www.instagram.com/reel/Dho5To4MNnX/"
+     }
+    ]
+   }
   },
   {
    "id": "lac-du-der",
