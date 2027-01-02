@@ -1209,7 +1209,15 @@
    "status": "programmed",
    "category": "villes-villages-historiques",
    "famous": "yes",
-   "selection_reason": "Samedi au marché d'hiver : l'église Sainte-Marie devenue marché couvert (Jean Nouvel) et le marché aux truffes du samedi en pleine saison."
+   "selection_reason": "Samedi au marché d'hiver : l'église Sainte-Marie devenue marché couvert (Jean Nouvel) et le marché aux truffes du samedi en pleine saison.",
+   "published": {
+    "lieux": [
+     {
+      "name": "Un marché dans une église",
+      "proof": "https://www.instagram.com/reel/DhreIzjqMnd/"
+     }
+    ]
+   }
   },
   {
    "id": "pezenas",
