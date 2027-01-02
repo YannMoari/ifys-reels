@@ -87,3 +87,8 @@ Légende : ✅ fait · 💡 proposé (attend son accord) · ⏳ en attente
 - FAIT : AU MARCHÉ « Un marché dans une église », Sarlat (Dordogne). 3 Reels, Grand Carnet 16 images, Story, promo. QC PASS (commit bf9977ed). 6 rappels programmés ; rien à 21:00 (Rendez-vous musical manuel de Stephanie).
 - Rotation : JUSTIFY (lieu célèbre, Nouvelle-Aquitaine déjà vue le 28/12) avec raison ; ligne 18 de l'onglet « Destination rotation » (révision 74) ; ligne 17 (Étretat) passée à « Scheduled ».
 - Écartés : Lalbenque (même département que Rocamadour, pas de photo libre) ; Pézenas gardé en idée (trop peu de photos vérifiées).
+
+## 02/01 – builder du dimanche 03/01 (Chambord, En famille)
+- Fait : plan, 2 Reels (06:00, 14:00), Grand Carnet 16 images, Carnet de la semaine 8 images, Story, promo ; 6 rappels programmés ; ligne 19 du Sheet « Destination rotation » ; destinations.json (chambord programmé, gérardmer identifié) ; partners.json (3 identifiés, non contactés).
+- En attente d'accord : 18:00 SAVEURS tarte Tatin, aucune photo vérifiée (options A–D envoyées par e-mail). Rien programmé à 18:00.
+- Proposé : rien d'autre.
