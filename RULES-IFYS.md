@@ -259,6 +259,17 @@ visuelle, qualité et approbation ne changent pas.
 3. En cas d'échec d'une publication : e-mail URGENT « ⚠️ URGENT – IFYS {slot} ({dd/mm}) non publié » avec les
    fichiers. On note l'échec avec `log_pub.py ... failed`.
 
+### 8 bis. Clarté de la voix (règle permanente, Stephanie, 02/01/2027)
+Valable pour toute vidéo IFYS avec narration, sur toutes les plateformes. Aujourd'hui : YouTube et TikTok. Les Reels Instagram et
+Facebook n'ont pas de voix ; la règle s'y applique dès qu'une narration y est activée. Détail : `autopilot/README.md` (branche autopilot).
+1. Deux contrôles, tous deux enregistrés : à la fabrication et juste avant la publication.
+2. On vérifie d'abord la transcription : ouverture présente, rien de sauté, rien d'inventé. Si elle n'est pas fiable, sa note ne compte
+   ni pour refuser ni pour accepter.
+3. Transcription non fiable, ou écart de plus de 0,10 entre les deux contrôles : vérification supplémentaire (autre réglage, puis autre modèle).
+4. Toujours pas réglé : NEEDS MANUAL REVIEW. La vidéo n'est pas publiée, Stephanie l'écoute et décide.
+5. Résultats : VOICE CLARITY FAILED, TRANSCRIPTION UNRELIABLE, VALIDATION INCONSISTENT, NEEDS MANUAL REVIEW, VALIDATION PASSED.
+   Seule une vidéo VALIDATION PASSED peut être publiée. Les minimums (0,80 pour la vidéo, 0,85 par phrase) ne baissent pas.
+
 ## 9. Communication avec Stephanie (pas de validation depuis le 21/12)
 - Avant 17:00 : e-mail « IFYS – Programme de demain {jour dd/mm} », pour information.
 - Après chaque publication confirmée : message et e-mail « Publié ✅ » avec le permalien et l'heure réelle de publication (§ 2).
