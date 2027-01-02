@@ -13,11 +13,12 @@ L = gate.log(); x = next((i for i in L if (i['id'], i['platform']) == (o.id, o.p
 if o.cmd == 'start':
     d = gate.dup(o.id, o.platform, gate.sha(o.rest[0]))
     if d: sys.exit('STOP: ' + d)
-    if o.platform in ('youtube', 'tiktok') and not gate.validated(gate.sha(o.rest[0]), o.platform): sys.exit('STOP: no passed final validation recorded for this file')
+    how, why = gate.authorised(o.id, gate.sha(o.rest[0]), o.platform) if o.platform in ('youtube', 'tiktok') else ('pin check', '')
+    if not how: sys.exit('STOP: ' + why)
     if x and x['status'] == 'refused': sys.exit('STOP: refused earlier, needs a correction')
     if x and x['attempts'] >= MAX: sys.exit(f'STOP: {MAX} attempts used')
     if not x: x = dict(id=o.id, platform=o.platform, attempts=0, history=[]); L.append(x)
-    x.update(status='sending', at=now(), sha256=gate.sha(o.rest[0])); x['attempts'] += 1
+    x.update(status='sending', at=now(), sha256=gate.sha(o.rest[0])); x['authorised_by'] = how; x['attempts'] += 1
 elif not x: sys.exit('STOP: no such entry')
 elif o.cmd == 'ok':
     if not (o.post or o.url): sys.exit('STOP: a publication needs the id or link the platform returned')

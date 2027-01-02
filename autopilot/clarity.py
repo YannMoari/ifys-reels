@@ -46,7 +46,7 @@ def validate(script, attempts, stage, production=None, minimum=None):
     assert stage in ('production', 'final'); m = minimum or L['min_score']; A = []; F = []
     def note(x):
         if x not in F: F.append(x)
-    def out(outcome, reason): return dict(stage=stage, outcome=outcome, score=next((x['score'] for x in reversed(A) if x['reliable']), None), first_score=A[0]['score'] if A else None, minimum=m, findings=F, reason=reason, production_score=(production or {}).get('score'), attempts=A)
+    def out(outcome, reason): return dict(stage=stage, outcome=outcome, score=next((x['score'] for x in reversed(A) if x['reliable']), None), first_score=A[0]['score'] if A else None, minimum=m, findings=F, reason=reason, production_recorded=stage == 'production' or bool(production), production_score=(production or {}).get('score'), attempts=A)
     def listen(f):
         try: A.append(assess(script, f()[1], f.__name__))
         except Exception as e: A.append(dict(method=f.__name__, score=None, reliable=False, problems=[f'attempt not possible: {type(e).__name__} {e}'[:200]], heard=''))
@@ -54,15 +54,32 @@ def validate(script, attempts, stage, production=None, minimum=None):
         return A[-1]
     ps = (production or {}).get('score'); far = lambda s: ps is not None and abs(s - ps) > L['max_gap']
     x = listen(attempts[0])
-    if stage == 'final' and ((production or {}).get('outcome') != PASSED or ps is None): return out(REVIEW, 'the production check is not recorded as passed for this file')
+    held = None
+    if stage == 'final' and ((production or {}).get('outcome') != PASSED or ps is None):
+        held = 'the production check is not recorded for this file' if not production else 'the production check did not settle it'
+        for n in (production or {}).get('findings') or []: note(n)
     if far(x['score'] if x['score'] is not None else 0): note(INCONSISTENT)   # compared even when the transcription is unreliable: 0.98 against 0.74 must be looked into
-    if x['reliable'] and INCONSISTENT not in F: return out(PASSED, 'clear') if x['score'] >= m else out(FAILED, f"score {x['score']:.2f}, minimum {m:.2f}")
+    if x['reliable'] and INCONSISTENT not in F and not held: return out(PASSED, 'clear') if x['score'] >= m else out(FAILED, f"score {x['score']:.2f}, minimum {m:.2f}")
     # Additional verification. To pass: two reliable results that agree (the production one may be one of them) and no reliable one against.
     for f in attempts[1:]:
-        listen(f); R = [r['score'] for r in A if r['reliable']]; E = R + ([ps] if stage == 'final' else [])
+        listen(f)
+        if held: continue   # every check is made, so that a real failure cannot be taken for a doubt
+        R = [r['score'] for r in A if r['reliable']]; E = R + ([ps] if stage == 'final' else [])
         if A[-1]['reliable'] and min(E) >= m and sum(abs(e - R[-1]) <= L['max_gap'] for e in E) >= 2: return out(PASSED, 'clear: confirmed by additional verification')
         if stage == 'production' and len(R) >= 2 and max(R) < m: return out(FAILED, f'score {max(R):.2f}, minimum {m:.2f}, confirmed by additional verification')
         if stage == 'final' and len(R) >= 2 and max(R) < m and not any(far(s) for s in R): return out(FAILED, f'score {max(R):.2f}, minimum {m:.2f}, confirmed by additional verification')
     R = [r['score'] for r in A if r['reliable']]
+    if held and len(R) >= 2 and max(R) < m: return out(FAILED, f'score {max(R):.2f}, minimum {m:.2f}, confirmed by additional verification')
     if R and (min(R) < m or max(R + ([ps] if ps is not None else [])) - min(R) > L['max_gap']): note(INCONSISTENT)
-    return out(REVIEW, 'no reliable transcription could be obtained' if not R else 'the checks do not agree' if INCONSISTENT in F else 'only one reliable transcription: not enough to decide')
+    return out(REVIEW, held if held else 'no reliable transcription could be obtained' if not R else 'the checks do not agree' if INCONSISTENT in F else 'only one reliable transcription: not enough to decide')
+
+def sentences(v, rows, minimum):
+    """Adds the sentence checks of the narration to a result -> (result, sentences that really failed). A sentence whose transcription stayed unreliable asks for a review."""
+    bad = [x for x in rows if not x.get('ok', x['match'] >= minimum)]; lost = [x for x in bad if not x.get('reliable', True)]
+    if lost and v['outcome'] != FAILED:
+        v.update(outcome=REVIEW, reason='sentence not verified: ' + ' / '.join(x['text'] for x in lost)); v['findings'] += [UNRELIABLE] * (UNRELIABLE not in v['findings'])
+    return v, [x['text'] for x in bad if x not in lost]
+
+def approvable(v):
+    """Manual approval is open only for a doubt (unreliable transcription or results that disagree), never for a confirmed failure or a missing check."""
+    return v.get('outcome') == REVIEW and v.get('production_recorded', False) and bool({UNRELIABLE, INCONSISTENT} & set(v.get('findings') or []))

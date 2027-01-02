@@ -63,7 +63,8 @@ def build(spec_path, out, platforms):
         for x in s['scenes']: x['dur'] = round(x['dur'] + min(2.6, gap / len(s['scenes'])), 2)
     if gap < -20: raise SystemExit(f'REFUSED: {40.4 - gap:.0f} s, longer than 60 s')
     end = speak(src['end'].get('say_fr') or src['end']['title'])
-    if bad: raise SystemExit(('REFUSED (VOICE CLARITY FAILED): ' if any(x['reliable'] for x in bad) else 'NEEDS REVIEW (TRANSCRIPTION UNRELIABLE): ') + json.dumps(bad, ensure_ascii=False))
+    if any(x['reliable'] for x in bad): raise SystemExit('REFUSED (VOICE CLARITY FAILED): ' + json.dumps(bad, ensure_ascii=False))
+    # a sentence whose transcription stayed unreliable does not stop the build: the gate marks the video NEEDS REVIEW, and a person can listen to it
     if end['seconds'] > 5: raise SystemExit('REFUSED: closing question too long')
     tr = music_for(category(spec_path)); s['music'] = None
     for c in s.get('cards', []):
@@ -101,7 +102,7 @@ def build(spec_path, out, platforms):
     srt(fr, f'{out}/{eid}.fr.srt'); srt(en, f'{out}/{eid}.en.srt')
     imgs = sorted({x['img'] for x in [src['hook'], src['end']] + src['scenes']})
     rep = dict(id=eid, spec=os.path.relpath(spec_path, ROOT), seconds=T, files=files, images=imgs, music={k: tr[k] for k in ('file', 'title', 'licence', 'url')},
-               voice=dict(provider=hook['provider'], sentences=[dict(text=r['spoken'], heard=r['heard'], match=r['match']) for r in [hook, *sc, end]]))
+               voice=dict(provider=hook['provider'], sentences=[dict(text=r['spoken'], heard=r['heard'], match=r['match'], ok=r['ok'], reliable=r.get('reliable', True)) for r in [hook, *sc, end]]))
     json.dump(rep, open(f'{out}/{eid}.report.json', 'w'), ensure_ascii=False, indent=1)
     if 'instagram' not in platforms: os.remove(master)
     print('BUILT', eid, T, 's', list(files)); return rep

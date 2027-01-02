@@ -14,7 +14,7 @@ Why: on 02/01 a video scored 0.98 during the build and 0.74 at the final check. 
 - **The transcription is judged first** (`clarity.py`). It is unreliable when one of the two opening sentences is missing, when speech is skipped, when it contains text that is not in the script, or when it is empty. Its score then decides nothing, good or bad.
 - **Additional verification** when the transcription is unreliable or when the final score is more than 0.10 away from the production score: same model with other settings, then a second, larger model. To pass: two reliable results that agree (production may be one) and no reliable one below the minimum.
 - **Limits not lowered:** 0.80 for the whole video, 0.85 for each sentence, numbers heard correctly.
-- **Sentences of the narration** (`voice.py`): an unreliable transcription is listened to again, same minimum; if still unreliable, NEEDS REVIEW.
+- **Sentences of the narration** (`voice.py`): an unreliable transcription is listened to again, same minimum; if still unreliable, the video is built and marked NEEDS REVIEW, so that there is something to listen to.
 
 | Result in the record | Meaning | Published? |
 | --- | --- | --- |
@@ -22,9 +22,18 @@ Why: on 02/01 a video scored 0.98 during the build and 0.74 at the final check. 
 | VOICE CLARITY FAILED | reliable transcription, score below the minimum | no, « Refused » |
 | TRANSCRIPTION UNRELIABLE | finding: that transcription does not count | depends on the additional verification |
 | VALIDATION INCONSISTENT | finding: the two stages, or two reliable results, differ | depends on the additional verification |
-| NEEDS MANUAL REVIEW | could not be settled automatically | no, a person listens first |
+| NEEDS MANUAL REVIEW | could not be settled automatically | only with Stephanie's written approval (below) |
 
-- A video that needs review after the build goes to release `review-{id}`, only to be listened to, never to `v-{id}`. `ledger.py start` refuses any file without a passed final validation.
+- A video that needs review after the build goes to release `review-{id}`, never to `v-{id}`. `gate.py` still makes all its checks on it. `ledger.py start` refuses any file without a passed final validation or a valid manual approval.
 - Instagram and Facebook: their Reels have no narration today, so there is no voice to check. The rule applies there as soon as narration is enabled.
 - Never rerun a check until it passes. Published videos are not checked again.
 - Tests: `python3 autopilot/clarity_selftest.py` (no model needed; runs on GitHub at each change and before each build) and `python3 autopilot/selftest.py REPORT VIDEO`.
+
+## Manual approval exception (Stephanie, 02/01/2027)
+A video is published in two cases only: VALIDATION PASSED at the final check, or Stephanie's written approval under this exception.
+1. **Blocked first.** The line says « Needs review ». She gets the link of the final file and one sentence to copy: `VOICE OK {version}`. The version is the first 8 characters of the file's sha256 (`approve.py request`).
+2. **She listens, then confirms in writing:** in column M of the Sheet (only she writes there) or directly to Claude in a conversation. An email, a score, silence or a decision « Approved » in column A is not a confirmation.
+3. **Recorded** in `data/manual-approvals.json` with `approve.py record`: her exact words, where and when, file, full sha256, platform, both scores and the reason for the exception.
+4. **Exactly this file, on this platform.** Changed or rebuilt = another sha256 = no approval: full validation again. YouTube and TikTok are two files, so two versions.
+5. **Only for a doubt:** TRANSCRIPTION UNRELIABLE or VALIDATION INCONSISTENT. Never for VOICE CLARITY FAILED, another refusal (photo, licence, music, format, duplicate), a missing production check or an item on `hold`. A later failure of the same file cancels the approval; `approve.py revoke` withdraws it.
+6. **Last look before sending or preparing:** `python3 autopilot/gate.py --authorised ID PLATFORM VIDEO` (exit 0 = allowed). `ledger.py start` makes the same check and notes `authorised_by`.

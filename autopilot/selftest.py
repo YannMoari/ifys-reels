@@ -17,7 +17,7 @@ r = copy.deepcopy(R); r['voice']['sentences'][0]['match'] = .5; T('unclear sente
 shutil.copy(f"{gate.ROOT}/{R['spec']}", D + '/2099-01-01-0600.json'); r = copy.deepcopy(R); r['spec'] = os.path.relpath(D + '/2099-01-01-0600.json', gate.ROOT); r['id'] = '2099-01-01-0600'; T('unpublished, unapproved Reel is refused', 'not approved content' in run(r))
 v = D + '/c.mp4'; shutil.copy(vid, v); open(v, 'ab').write(b'x'); T('changed file is refused', 'file changed' in run(R, v))
 T('bank name in text is refused', gate.text_rules(dict(text='photo Unsplash', title=''), 'tiktok')); T('exam ad on TikTok is refused', gate.text_rules(dict(text='DELF courses', title=''), 'tiktok'))
-src = open(HERE + '/ledger.py').read().replace('P = gate.LOG', f"gate.LOG = {gate.LOG!r}; gate.validated = lambda h, p: True; P = gate.LOG").replace("HERE = os.path.dirname(os.path.abspath(__file__))", f"HERE = {HERE!r}"); lp = D + '/ledger.py'; open(lp, 'w').write(src)
+src = open(HERE + '/ledger.py').read().replace('P = gate.LOG', f"gate.LOG = {gate.LOG!r}; gate.authorised = lambda i, h, p: ('test', ''); P = gate.LOG").replace("HERE = os.path.dirname(os.path.abspath(__file__))", f"HERE = {HERE!r}"); lp = D + '/ledger.py'; open(lp, 'w').write(src)
 def L(*a): return subprocess.run([sys.executable, lp, *a], capture_output=True, text=True).returncode
 T('first send allowed', L('start', 'x', 'tiktok', vid) == 0); T('second send while sending is stopped', L('start', 'x', 'tiktok', vid) != 0)
 L('fail', 'x', 'tiktok', 'unknown', 'timeout'); T('after a timeout, no blind retry', L('start', 'x', 'tiktok', vid) != 0)

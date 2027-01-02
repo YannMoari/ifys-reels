@@ -32,7 +32,7 @@ jobs:
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           for d in build/*/; do id=$(basename "$d"); t=""; n="Built and checked automatically"
-            [ -f "$d/PASS" ] && t="v-$id"; [ -f "$d/REVIEW" ] && t="review-$id" && n="NEEDS MANUAL REVIEW: to listen to only, not to be published"
+            [ -f "$d/PASS" ] && t="v-$id"; [ -f "$d/REVIEW" ] && t="review-$id" && n="NEEDS MANUAL REVIEW: to listen to. Not to be published without a manual approval of exactly this file"
             [ -n "$t" ] || continue
             gh release view "$t" >/dev/null 2>&1 || gh release create "$t" --target autopilot --prerelease --title "IFYS $id" --notes "$n"
             gh release upload "$t" "$d"*-youtube.mp4 "$d"*-tiktok.mp4 "$d"*.srt "$d"*.report.json --clobber; done

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """BLOCKING gate. Only exit 0 (PASS) may be published. Exit 1 = REFUSED. Exit 2 = NEEDS REVIEW: voice clarity could not be established (clarity.py),
-a person listens; nothing is published meanwhile. Any other exit = ERROR, not published either. The reasons go into the report email.
+a person listens; nothing is published without a manual approval of exactly this file (approve.py). Any other exit = ERROR, not published either. The reasons go into the report email.
   python3 autopilot/gate.py REPORT.json QUEUE_ID PLATFORM VIDEO     (final check; adds both results to data/validation-log.json)
   … --stage production                                              (during the build)
+  python3 autopilot/gate.py --authorised QUEUE_ID PLATFORM VIDEO    (passed, or approved by hand: approve.py)
   python3 autopilot/gate.py --pin QUEUE_ID IMAGE                    (Pinterest)"""
 import sys, os, re, json, hashlib, subprocess, difflib
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); sys.path.insert(0, ROOT + '/tools')
 import licence_check, clarity
-CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'; VLOG = ROOT + '/data/validation-log.json'
+CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'; VLOG = ROOT + '/data/validation-log.json'; ALOG = ROOT + '/data/manual-approvals.json'
 BANKS = re.compile(r'unsplash|pexels|pixabay|wikimedia|shutterstock|istock|getty|freepik|📷', re.I)
 BAD = ('partagez', 'share this', 'eleni', 'institut français', 'tag a friend')
 OKLIC = ('Unsplash License', 'Pexels License', 'Pixabay Content License')
@@ -22,6 +23,17 @@ def record(qid, plat, h, res, e, info):
 def validated(h, plat):
     """The last final check of exactly this file on this platform is a PASS."""
     x = [i for i in vlog() if i['sha256'] == h and i['platform'] == plat]; return bool(x) and x[-1]['result'] == 'PASS'
+def approvals(): return json.load(open(ALOG))['items'] if os.path.exists(ALOG) else []
+def authorised(qid, h, plat):
+    """The only two ways to be published -> (how or None, why). Exactly this file: another sha256 has no validation and no approval."""
+    q = next((x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid), {})
+    if q.get('hold'): return None, 'on hold: ' + q['hold']
+    if validated(h, plat): return 'automatic validation', 'final validation passed'
+    v = [i for i in vlog() if i['sha256'] == h and i['platform'] == plat]; a = [i for i in approvals() if i['sha256'] == h and i['platform'] == plat and i['id'] == qid]
+    if not v: return None, 'no passed final validation recorded for this file'
+    if v[-1]['result'] != 'NEEDS REVIEW' or not clarity.approvable(v[-1]['final']): return None, f"last final validation: {v[-1]['result']}, manual approval not possible"
+    if not a or a[-1]['status'] != 'approved': return None, 'waiting for Stephanie to listen and confirm in writing'
+    return 'manual approval', f"approved by {a[-1]['by']} on {a[-1]['approved_on']}"
 def dup(qid, plat, h=None):
     """Same item or same file already sent (or possibly sent) to this platform."""
     for x in log():
@@ -56,11 +68,11 @@ def video(rep_p, qid, plat, vid, stage='final'):
     v = next(x for x in p['streams'] if x['codec_type'] == 'video'); d = float(p['format']['duration'])
     if (v['width'], v['height'], v['codec_name']) != (1080, 1920, 'h264') or not any(x['codec_type'] == 'audio' for x in p['streams']): e.append('wrong video format or no sound')
     if not 39 <= d <= 61: e.append(f'{d:.0f} s (rule: 40–60 s)')
-    if any(x['match'] < CFG['limits']['min_asr_match'] for x in r['voice']['sentences']): e.append('a sentence is not spoken clearly')
     import voice
     h = sha(vid); pr = r.get('voice_validation', {}).get(plat) if stage == 'final' else None; pr = pr if (pr or {}).get('sha256') == h else None
     V = clarity.validate([x['text'] for x in r['voice']['sentences']], voice.attempts(vid), stage, pr); rv = []
-    label = ' + '.join([V['outcome'], *V['findings']]) + f": {V['reason']}" + (f" (production {pr['score']}, final {V['first_score']})" if pr else '')
+    V, unclear = clarity.sentences(V, r['voice']['sentences'], CFG['limits']['min_asr_match']); e += ['a sentence is not spoken clearly: ' + x for x in unclear]
+    label = ' + '.join([V['outcome'], *V['findings']]) + f": {V['reason']}" + (f" (production {pr.get('score')}, final {V['first_score']})" if pr else '')
     if V['outcome'] == clarity.FAILED: e.append(label)
     elif V['outcome'] != clarity.PASSED: rv.append(label)
     st = subprocess.run(['ffmpeg', '-i', vid, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
@@ -80,6 +92,8 @@ def pin(qid, f):
     if sum(x['platform'] == 'pinterest' and x['at'][:7] == m for x in log()) >= CFG['limits']['pins_per_month']: e.append('monthly limit of the free Metricool plan reached')
     x = dup(qid, 'pinterest', sha(f)); e += [x] if x else []; return e, {}
 if __name__ == '__main__':
+    if sys.argv[1] == '--authorised':     # --authorised QUEUE_ID PLATFORM VIDEO: last look before sending or preparing
+        how, why = authorised(sys.argv[2], sha(sys.argv[4]), sys.argv[3]); print(json.dumps(dict(authorised=bool(how), by=how, why=why, version=sha(sys.argv[4])[:8]), ensure_ascii=False)); sys.exit(not how)
     P = sys.argv[1] == '--pin'; stage = sys.argv[sys.argv.index('--stage') + 1] if '--stage' in sys.argv else 'final'
     e, info = pin(*sys.argv[2:4]) if P else video(*sys.argv[1:5], stage=stage)
     res = 'REFUSED' if e else 'NEEDS REVIEW' if info.get('review') else 'PASS'
