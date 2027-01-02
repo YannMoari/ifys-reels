@@ -4,7 +4,8 @@
   "_doc": "auto = ElevenLabs when ELEVENLABS_API_KEY and voice_id are both set, otherwise the free Kokoro voice."},
  "narration_enabled": {"instagram": false, "facebook": false, "youtube": true, "tiktok": true},
  "max_attempts": 3,
- "limits": {"pins_per_month": 20, "min_asr_match": 0.85},
+ "limits": {"pins_per_month": 20, "min_asr_match": 0.85,
+  "voice_clarity": {"min_score": 0.80, "max_gap": 0.10, "opening_sentences": 2, "sentence_present": 0.5, "segment_known": 0.5, "short_sentence": 12, "second_model": "medium"}},
  "slots": {"youtube": "19:00", "tiktok": "19:15", "pinterest": "17:00"},
  "timezone": "Asia/Nicosia"
 }

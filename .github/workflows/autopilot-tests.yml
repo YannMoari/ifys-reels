@@ -1,0 +1,15 @@
+name: IFYS voice clarity tests
+on:
+  workflow_dispatch:
+  push:
+    branches: [autopilot]
+    paths: ['autopilot/*.py', 'autopilot/config.json', '.github/workflows/autopilot-tests.yml']
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python3 autopilot/clarity_selftest.py

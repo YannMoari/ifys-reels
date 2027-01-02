@@ -51,7 +51,7 @@ def build(spec_path, out, platforms):
     def speak(text, override=None):
         override = override or SP.get(text)
         r = voice.say(override or text)
-        if not r['ok']: bad.append(dict(text=text, heard=r['heard'], match=r['match'], numbers=r['numbers_missed']))
+        if not r['ok']: bad.append(dict(text=text, heard=r['heard'], match=r['match'], numbers=r['numbers_missed'], reliable=r.get('reliable', True)))
         return r
     hook = speak(src['hook'].get('say_fr') or f"{src['hook']['l1']} {src['hook']['l2']}"); s['hook']['dur'] = round(max(3.0, hook['seconds'] + PAD + .3), 2)
     sc = []
@@ -63,7 +63,7 @@ def build(spec_path, out, platforms):
         for x in s['scenes']: x['dur'] = round(x['dur'] + min(2.6, gap / len(s['scenes'])), 2)
     if gap < -20: raise SystemExit(f'REFUSED: {40.4 - gap:.0f} s, longer than 60 s')
     end = speak(src['end'].get('say_fr') or src['end']['title'])
-    if bad: raise SystemExit('REFUSED (voice check): ' + json.dumps(bad, ensure_ascii=False))
+    if bad: raise SystemExit(('REFUSED (VOICE CLARITY FAILED): ' if any(x['reliable'] for x in bad) else 'NEEDS REVIEW (TRANSCRIPTION UNRELIABLE): ') + json.dumps(bad, ensure_ascii=False))
     if end['seconds'] > 5: raise SystemExit('REFUSED: closing question too long')
     tr = music_for(category(spec_path)); s['music'] = None
     for c in s.get('cards', []):

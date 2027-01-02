@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """French narration. ElevenLabs when a key and a voice are configured, else the free Kokoro voice (Apache-2.0; voice trained on SIWIS, CC BY 4.0).
 Every sentence is transcribed back and compared with the script: a badly spoken sentence is retried, then refused."""
-import os, re, json, hashlib, difflib, unicodedata, urllib.request, subprocess, time
-HERE = os.path.dirname(os.path.abspath(__file__)); CFG = json.load(open(HERE + '/config.json'))
+import os, re, sys, json, hashlib, difflib, unicodedata, urllib.request, subprocess, time
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); import clarity; CFG = json.load(open(HERE + '/config.json'))
 CACHE = os.environ.get('IFYS_CACHE', os.path.expanduser('~/.cache/ifys-voice')); os.makedirs(CACHE, exist_ok=True)
 KO = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
 
@@ -55,11 +55,31 @@ def provider():
     if p == 'auto': return 'elevenlabs' if os.environ.get('ELEVENLABS_API_KEY') and CFG['voice']['elevenlabs']['voice_id'] else 'kokoro'
     return p
 
-def heard(path):
+def _small():
     global _w
     if _w is None:
         from faster_whisper import WhisperModel; _w = WhisperModel('small', compute_type='int8')
-    return ' '.join(x.text for x in _w.transcribe(path, language='fr')[0]).strip()
+    return _w
+
+def segments(path):
+    """The usual transcription, used by both stages of the voice clarity check."""
+    return [x.text for x in _small().transcribe(path, language='fr')[0]]
+
+def second_segments(path):
+    """Same model, silence removed, no memory of the sentence before: a gap or an invented sentence cannot spread."""
+    return [x.text for x in _small().transcribe(path, language='fr', vad_filter=True, condition_on_previous_text=False, temperature=0)[0]]
+
+def heard(path): return ' '.join(segments(path)).strip()
+
+def attempts(path):
+    """Transcriptions for clarity.py, in order: the usual one, the same model with other settings, then a second and larger model. The last two run only when needed."""
+    def usual(): return 'small', segments(path)
+    def second_attempt():
+        return 'small, silence removed, no memory', second_segments(path)
+    def other_model():
+        from faster_whisper import WhisperModel; w = WhisperModel(CFG['limits']['voice_clarity']['second_model'], compute_type='int8')
+        return 'second model', [x.text for x in w.transcribe(path, language='fr', vad_filter=True, condition_on_previous_text=False)[0]]
+    return [usual, second_attempt, other_model]
 
 def match(script, h):
     """Letters-only similarity; a number must be heard as the same number."""
@@ -76,9 +96,11 @@ def say(text):
     best = None
     for sp in ((CFG['voice']['speed'], 0.88, 1.0) if pv == 'kokoro' else (None,)):
         _kokoro(s, wav, sp) if pv == 'kokoro' else _eleven(s, wav)
-        h = heard(wav); r, miss = match(s, h); ok = r >= CFG['limits']['min_asr_match'] and not miss
+        h = heard(wav); r, miss = match(s, h); ok = r >= CFG['limits']['min_asr_match'] and not miss; sure = True
+        if not ok and not clarity.assess([s], [h])['reliable']:   # an unreliable transcription never refuses a sentence: listen again, same minimum
+            h = ' '.join(second_segments(wav)).strip(); r, miss = match(s, h); ok = r >= CFG['limits']['min_asr_match'] and not miss; sure = ok or clarity.assess([s], [h])['reliable']
         sec = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', wav]))
-        c = dict(path=wav, seconds=round(sec, 2), spoken=s, heard=h, match=round(r, 3), numbers_missed=miss, ok=ok, provider=pv)
+        c = dict(path=wav, seconds=round(sec, 2), spoken=s, heard=h, match=round(r, 3), numbers_missed=miss, ok=ok, reliable=sure, provider=pv)
         if best is None or (ok, r) > (best['ok'], best['match']): best = c; subprocess.run(['cp', wav, wav + '.best'])
         if ok: break
     os.replace(wav + '.best', wav); json.dump(best, open(meta, 'w'), ensure_ascii=False); return best

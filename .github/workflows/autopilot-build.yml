@@ -26,13 +26,16 @@ jobs:
           if ! git diff --quiet data/image-sources.json; then
             git config user.name "IFYS licence check"; git config user.email "ifysnicosia@gmail.com"
             git commit -qm "Licence proofs" data/image-sources.json && git pull -q --rebase origin autopilot && git push -q origin HEAD:autopilot; fi
+      - run: python3 autopilot/clarity_selftest.py
       - run: python3 autopilot/build_jobs.py
       - name: Publish the finished files as a release (public links, nothing added to the repository)
         env: {GH_TOKEN: '${{ github.token }}'}
         run: |
-          for d in build/*/; do id=$(basename "$d"); [ -f "$d/PASS" ] || continue
-            gh release view "v-$id" >/dev/null 2>&1 || gh release create "v-$id" --target autopilot --prerelease --title "IFYS $id" --notes "Built and checked automatically"
-            gh release upload "v-$id" "$d"*-youtube.mp4 "$d"*-tiktok.mp4 "$d"*.srt "$d"*.report.json --clobber; done
+          for d in build/*/; do id=$(basename "$d"); t=""; n="Built and checked automatically"
+            [ -f "$d/PASS" ] && t="v-$id"; [ -f "$d/REVIEW" ] && t="review-$id" && n="NEEDS MANUAL REVIEW: to listen to only, not to be published"
+            [ -n "$t" ] || continue
+            gh release view "$t" >/dev/null 2>&1 || gh release create "$t" --target autopilot --prerelease --title "IFYS $id" --notes "$n"
+            gh release upload "$t" "$d"*-youtube.mp4 "$d"*-tiktok.mp4 "$d"*.srt "$d"*.report.json --clobber; done
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: build-report, path: build/summary.json, if-no-files-found: ignore}

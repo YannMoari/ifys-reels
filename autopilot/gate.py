@@ -1,16 +1,27 @@
 #!/usr/bin/env python3
-"""BLOCKING gate. Exit 1 = this item is not published; the reasons go into the report email.
-  python3 autopilot/gate.py REPORT.json QUEUE_ID PLATFORM VIDEO     (video)
+"""BLOCKING gate. Only exit 0 (PASS) may be published. Exit 1 = REFUSED. Exit 2 = NEEDS REVIEW: voice clarity could not be established (clarity.py),
+a person listens; nothing is published meanwhile. Any other exit = ERROR, not published either. The reasons go into the report email.
+  python3 autopilot/gate.py REPORT.json QUEUE_ID PLATFORM VIDEO     (final check; adds both results to data/validation-log.json)
+  … --stage production                                              (during the build)
   python3 autopilot/gate.py --pin QUEUE_ID IMAGE                    (Pinterest)"""
 import sys, os, re, json, hashlib, subprocess, difflib
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); sys.path.insert(0, ROOT + '/tools')
-import licence_check
-CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'
+import licence_check, clarity
+CFG = json.load(open(HERE + '/config.json')); LOG = ROOT + '/data/distribution-log.json'; VLOG = ROOT + '/data/validation-log.json'
 BANKS = re.compile(r'unsplash|pexels|pixabay|wikimedia|shutterstock|istock|getty|freepik|📷', re.I)
 BAD = ('partagez', 'share this', 'eleni', 'institut français', 'tag a friend')
 OKLIC = ('Unsplash License', 'Pexels License', 'Pixabay Content License')
 sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
 def log(): return json.load(open(LOG))['items'] if os.path.exists(LOG) else []
+def vlog(): return json.load(open(VLOG))['items'] if os.path.exists(VLOG) else []
+def record(qid, plat, h, res, e, info):
+    """Both results of the voice clarity rule, kept for every final check. Lines are added, never changed."""
+    import datetime as dt; v = info.get('voice') or {}
+    x = dict(id=qid, platform=plat, at=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), sha256=h, result=res, reasons=e + info.get('review', []), production=info.get('production'), final=v)
+    json.dump({'_doc': 'IFYS validation log: production and final voice clarity of every video checked before publication. Never delete a line.', 'items': vlog() + [x]}, open(VLOG + '.tmp', 'w'), ensure_ascii=False, indent=1); os.replace(VLOG + '.tmp', VLOG)
+def validated(h, plat):
+    """The last final check of exactly this file on this platform is a PASS."""
+    x = [i for i in vlog() if i['sha256'] == h and i['platform'] == plat]; return bool(x) and x[-1]['result'] == 'PASS'
 def dup(qid, plat, h=None):
     """Same item or same file already sent (or possibly sent) to this platform."""
     for x in log():
@@ -25,8 +36,9 @@ def text_rules(q, plat):
     if plat == 'tiktok' and re.search(r'DELF|DALF|IGCSE|https?://', t): e.append('sales message or link in a TikTok caption')
     if plat == 'pinterest' and not (len(q['title']) <= 100 and len(t) <= 500 and q['link'].startswith('https://ifys.nanocorp.app/')): e.append('Pin title, description or link')
     return e
-def video(rep_p, qid, plat, vid):
-    e = []; r = json.load(open(rep_p)); q = next(x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid); s = json.load(open(f"{ROOT}/{r['spec']}")); q = dict(id=qid, **q[plat])
+def video(rep_p, qid, plat, vid, stage='final'):
+    e = []; r = json.load(open(rep_p)); q = next(x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid); s = json.load(open(f"{ROOT}/{r['spec']}")); q = dict(id=qid, hold=q.get('hold'), **q[plat])
+    if q['hold']: e.append('on hold: ' + q['hold'])
     J = json.load(open(ROOT + '/data/image-sources.json'))['images']; dep = json.load(open(ROOT + '/data/image-sources.json'))
     day = os.path.basename(r['spec'])[:10]
     if r['id'] != next(x for x in json.load(open(HERE + '/queue.json'))['videos'] if x['id'] == qid)['reel']: e.append('report belongs to another Reel')
@@ -46,15 +58,18 @@ def video(rep_p, qid, plat, vid):
     if not 39 <= d <= 61: e.append(f'{d:.0f} s (rule: 40–60 s)')
     if any(x['match'] < CFG['limits']['min_asr_match'] for x in r['voice']['sentences']): e.append('a sentence is not spoken clearly')
     import voice
-    full = voice.heard(vid); ratio = difflib.SequenceMatcher(None, ''.join(voice._norm(' '.join(x['text'] for x in r['voice']['sentences']))), ''.join(voice._norm(full)), autojunk=False).ratio()
-    if ratio < .80: e.append(f'voice not clear enough over the music ({ratio:.2f})')
+    h = sha(vid); pr = r.get('voice_validation', {}).get(plat) if stage == 'final' else None; pr = pr if (pr or {}).get('sha256') == h else None
+    V = clarity.validate([x['text'] for x in r['voice']['sentences']], voice.attempts(vid), stage, pr); rv = []
+    label = ' + '.join([V['outcome'], *V['findings']]) + f": {V['reason']}" + (f" (production {pr['score']}, final {V['first_score']})" if pr else '')
+    if V['outcome'] == clarity.FAILED: e.append(label)
+    elif V['outcome'] != clarity.PASSED: rv.append(label)
     st = subprocess.run(['ffmpeg', '-i', vid, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', st)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+) dBFS', st)[-1])
     if not -20 <= I <= -13 or pk > -0.3: e.append(f'sound level {I} LUFS, peak {pk}')
     bl = subprocess.run(['ffmpeg', '-i', vid, '-vf', 'crop=1080:1400:0:300,blackdetect=d=0.06:pix_th=0.06:pic_th=0.98', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
     if 'black_start' in bl: e.append('black moment at ' + ', '.join(re.findall(r'black_start:([\d.]+)', bl)) + ' s')
-    e += text_rules(q, plat); x = dup(qid, plat, sha(vid)); e += [x] if x else []
-    return e, dict(loudness=I, peak=pk, clear=round(ratio, 2), seconds=round(d, 1))
+    e += text_rules(q, plat); x = dup(qid, plat, h); e += [x] if x else []
+    return e, dict(loudness=I, peak=pk, clear=V['score'], seconds=round(d, 1), voice=V, production=pr and {k: pr[k] for k in ('outcome', 'score', 'findings') if k in pr}, review=rv)
 def pin(qid, f):
     from PIL import Image
     q = next(x for x in json.load(open(HERE + '/queue.json'))['pins'] if x['id'] == qid); e = text_rules(q, 'pinterest'); im = Image.open(f)
@@ -65,5 +80,8 @@ def pin(qid, f):
     if sum(x['platform'] == 'pinterest' and x['at'][:7] == m for x in log()) >= CFG['limits']['pins_per_month']: e.append('monthly limit of the free Metricool plan reached')
     x = dup(qid, 'pinterest', sha(f)); e += [x] if x else []; return e, {}
 if __name__ == '__main__':
-    e, info = pin(*sys.argv[2:4]) if sys.argv[1] == '--pin' else video(*sys.argv[1:5])
-    print(json.dumps(dict(result='REFUSED' if e else 'PASS', reasons=e, measures=info), ensure_ascii=False, indent=1)); sys.exit(bool(e))
+    P = sys.argv[1] == '--pin'; stage = sys.argv[sys.argv.index('--stage') + 1] if '--stage' in sys.argv else 'final'
+    e, info = pin(*sys.argv[2:4]) if P else video(*sys.argv[1:5], stage=stage)
+    res = 'REFUSED' if e else 'NEEDS REVIEW' if info.get('review') else 'PASS'
+    if not P and stage == 'final': record(sys.argv[2], sys.argv[3], sha(sys.argv[4]), res, e, info)
+    print(json.dumps(dict(result=res, reasons=e + info.get('review', []), measures=info), ensure_ascii=False, indent=1)); sys.exit({'PASS': 0, 'REFUSED': 1, 'NEEDS REVIEW': 2}[res])
