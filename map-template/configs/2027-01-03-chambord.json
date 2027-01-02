@@ -1,0 +1,14 @@
+{
+ "mode": "france",
+ "place": "Chambord",
+ "lat": 47.6162,
+ "lon": 1.5170,
+ "dept_code": "41",
+ "dept_name": "Loir-et-Cher",
+ "region": "Centre-Val de Loire",
+ "facts": [
+  "Double-helix staircase",
+  "Largest walled park in Europe"
+ ],
+ "out": "out/2027-01-03-chambord"
+}

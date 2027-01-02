@@ -1,0 +1,19 @@
+{
+ "dest": "Chambord",
+ "region": "Loir-et-Cher ·|Centre-Val de Loire",
+ "series": "famille",
+ "lat": 47.6162,
+ "lon": 1.517,
+ "dept_code": "41",
+ "fr": "Chambord en famille",
+ "en": "The complete Chambord guide",
+ "focus_x": 0.5,
+ "focus_y": 0.5,
+ "candidates": [
+  "https://images.unsplash.com/photo-1571301092535-61a418b457dd",
+  "https://images.unsplash.com/photo-1576871995131-bb6309467ac5",
+  "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd"
+ ],
+ "photo": "https://images.unsplash.com/photo-1576871995131-bb6309467ac5",
+ "chosen": "Visiteuse devant le château (Antonin Carvalho, page vérifiée, lieu Château-de-Chambord) : l'idée de la visite ; comparée à la façade (Wilfried Santer) et au reflet (Michel Meuleman)"
+}

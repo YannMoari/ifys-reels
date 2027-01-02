@@ -1,0 +1,16 @@
+01 (couverture)
+02 https://www.chateaux-france.fr/chambord
+03 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf
+04 https://www.chateaux-france.fr/chambord
+05 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2021/07/plan-promenades-de-Chambord.pdf
+06 https://www.chambord.org/en/history/
+07 https://www.france.fr/fr/article/chambord-ou-le-genie-de-ses-prouesses-architecturales/
+08 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf
+09 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2019/05/Le-dossier-présentation-2019-hd-compressé.pdf
+10 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf
+11 (carte)
+12 https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf
+13 https://www.chateaux-france.fr/chambord
+14 https://chambord.org/fr/wp-content/uploads/sites/2/2016/11/DOMAINE_CHAMBORD_DOSSIER_PRESENTATION_2017.pdf
+15 https://www.chambord.org/en/history/the-park-of-chambord/fauna-and-flora/
+16 https://artsandculture.google.com/exhibit/hAISgMXgYCntIA

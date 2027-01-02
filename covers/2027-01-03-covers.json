@@ -1,0 +1,51 @@
+[
+ {
+  "dest": "Chambord",
+  "sub": "Loir-et-Cher · Val de Loire",
+  "lat": 47.6162,
+  "lon": 1.517,
+  "dept_code": "41",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "L'escalier|magique",
+  "en": "The magic staircase",
+  "photo": "/tmp/d03/img/1642245471771-a9e1d1a65236.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1642245471771-a9e1d1a65236",
+  "out": "covers/2027-01-03-0600.jpg",
+  "focus_x": 0.5,
+  "focus_y": 0.4
+ },
+ {
+  "dest": "Chambord",
+  "sub": "Loir-et-Cher · Val de Loire",
+  "lat": 47.6162,
+  "lon": 1.517,
+  "dept_code": "41",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "Un château|plein d'énigmes",
+  "en": "A castle full of riddles",
+  "photo": "/tmp/d03/img/1576871995131-bb6309467ac5.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1576871995131-bb6309467ac5",
+  "out": "covers/2027-01-03-1400.jpg",
+  "focus_x": 0.45,
+  "focus_y": 0.5
+ },
+ {
+  "dest": "Chambord",
+  "sub": "Loir-et-Cher · Val de Loire",
+  "lat": 47.6162,
+  "lon": 1.517,
+  "dept_code": "41",
+  "series": "famille",
+  "licence": "Unsplash License",
+  "fr": "Tout Chambord",
+  "en": "The complete Chambord guide",
+  "photo": "/tmp/d03/img/1571301092535-61a418b457dd.jpg",
+  "photo_url": "https://images.unsplash.com/photo-1571301092535-61a418b457dd",
+  "out": "covers/2027-01-03-2030.jpg",
+  "focus_x": 0.5,
+  "focus_y": 0.5,
+  "slot": "carnet"
+ }
+]

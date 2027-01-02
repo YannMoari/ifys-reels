@@ -1,0 +1,29 @@
+{
+ "date": "2027-01-03",
+ "loc": "Chambord",
+ "title_l1": "Chambord",
+ "title_l2": "Val de Loire",
+ "carnet_label": "Chambord en famille",
+ "hero": "/tmp/d03/img/1571301092535-61a418b457dd.jpg",
+ "hero_focus_y": 0.5,
+ "cards": {
+  "lieux": [
+   "../stories/2027-01-03/carousel-0900-07.jpg",
+   "../stories/2027-01-03/carousel-0900-08.jpg"
+  ],
+  "activites": [
+   "../stories/2027-01-03/carousel-0900-13.jpg",
+   "../stories/2027-01-03/carousel-0900-15.jpg"
+  ],
+  "conseils": "../stories/2027-01-03/carousel-0900-03.jpg",
+  "carte": "../stories/2027-01-03/carousel-0900-11.jpg",
+  "grid_cover": "../stories/2027-01-03/carousel-0900-01.jpg",
+  "saveurs": [
+   "../stories/2027-01-03/carousel-0900-03.jpg",
+   "../stories/2027-01-03/carousel-0900-16.jpg"
+  ]
+ },
+ "cons_fr": "Quand venir · en famille avec les 7-12 ans",
+ "cons_en": "When to come, with children aged 7-12 · Πότε να έρθεις",
+ "cat3_label": "EN FAMILLE"
+}

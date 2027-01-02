@@ -1235,6 +1235,31 @@
    "category": "villes-villages-historiques",
    "famous": "no",
    "note": "01/01 : marché du samedi (cours Jean-Jaurès, 8h–13h, herault-tourisme.com) et petits pâtés de Lord Clive (1768). Seulement 4 photos Unsplash : chercher d'autres photos vérifiées avant production."
+  },
+  {
+   "id": "chambord",
+   "name": "Chambord",
+   "dept": "Loir-et-Cher",
+   "dept_code": "41",
+   "region": "Centre-Val de Loire",
+   "date": "2027-01-03",
+   "series": "famille",
+   "status": "programmed",
+   "category": "campagne-nature",
+   "famous": "yes",
+   "selection_reason": "Dimanche en famille : château ouvert en janvier, escalier à double révolution (jeu pour les enfants), carnets d'énigmes 7-12 ans, plus grand parc clos d'Europe ; nouvelle région et nouveau département. Gérardmer écarté : pas assez de photos sous licence vérifiée.",
+   "note": "SAVEURS tarte Tatin (Lamotte-Beuvron, 41) en attente : aucune photo de tarte Tatin vérifiée (Unsplash/CC0)."
+  },
+  {
+   "id": "gerardmer",
+   "name": "Gérardmer",
+   "dept": "Vosges",
+   "dept_code": "88",
+   "region": "Grand Est",
+   "status": "identified",
+   "category": "lacs-rivieres",
+   "famous": "no",
+   "note": "02/01 : idée dimanche en famille d'hiver (lac, luge). Seulement 2 photos Unsplash localisées (Quentin Rogeret wrL01CiWz6Y, Pierre Gui My7Ho3mFENo) : chercher d'autres photos vérifiées avant production."
   }
  ]
 }

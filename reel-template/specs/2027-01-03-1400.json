@@ -1,0 +1,45 @@
+{
+ "mode": "story",
+ "location": "Chambord · Loir-et-Cher",
+ "series": "EN FAMILLE",
+ "cards": [
+  {"img": "maps/2027-01-03-chambord.png", "after": "scene1", "dur": 2.8}
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/carefree.mp3",
+ "hook": {
+  "img": "/tmp/d03/img/1576871995131-bb6309467ac5.jpg",
+  "src_url": "https://images.unsplash.com/photo-1576871995131-bb6309467ac5",
+  "l1": "Un château",
+  "l2": "plein d'énigmes ?",
+  "sub": "A castle full of riddles? · Ένα κάστρο γεμάτο γρίφους;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {"img": "https://images.unsplash.com/photo-1705591933301-cd2bd4acac7b?fm=jpg&q=88&w=2000", "place": "Chambord",
+   "text": "Chambord se visite en famille, même en hiver",
+   "sub": "Chambord welcomes families, even in winter · Το Σαμπόρ για όλη την οικογένεια, ακόμα και τον χειμώνα",
+   "expr": {"fr": "en famille", "say": "ahn fa-MEE-yuh", "en": "as a family", "gr": "με την οικογένεια"}},
+  {"img": "https://images.unsplash.com/photo-1589353454576-481d1c289956?fm=jpg&q=88&w=2000", "place": "Chambord",
+   "text": "Pour les 7-12 ans : un carnet d'énigmes dans le château",
+   "sub": "For ages 7-12: a riddle booklet inside the castle · Για 7-12 ετών: βιβλιαράκι με γρίφους",
+   "expr": {"fr": "l'énigme", "say": "lay-NEEGM", "en": "the riddle", "gr": "ο γρίφος"}},
+  {"img": "https://images.unsplash.com/photo-1571301092535-61a418b457dd?fm=jpg&q=88&w=2000", "place": "Les jardins",
+   "text": "Et un autre carnet pour les jardins à la française",
+   "sub": "And another booklet for the formal gardens · Και ένα ακόμα για τους κήπους"},
+  {"img": "https://images.unsplash.com/photo-1763827827402-0009c76dc0c8?fm=jpg&q=88&w=2000", "place": "Les terrasses",
+   "text": "En haut, les terrasses : une forêt de tours et de cheminées",
+   "sub": "Up top, the terraces: a forest of towers and chimneys · Στις ταράτσες: δάσος από πύργους"},
+  {"img": "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd?fm=jpg&q=88&w=2000", "place": "Le parc",
+   "text": "Autour : le plus grand parc clos de murs d'Europe",
+   "sub": "All around: Europe's largest walled park · Γύρω: το μεγαλύτερο περιφραγμένο πάρκο της Ευρώπης",
+   "expr": {"fr": "le parc", "say": "luh PARK", "en": "the park", "gr": "το πάρκο"}}
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1576871995131-bb6309467ac5?fm=jpg&q=88&w=2000",
+  "title": "On y va dimanche ?",
+  "sub": "Shall we go on Sunday? · Πάμε την Κυριακή;",
+  "chip": "Chambord · Val de Loire",
+  "carnet": "Le Carnet de Chambord · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}

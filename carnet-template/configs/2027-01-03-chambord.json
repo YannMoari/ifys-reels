@@ -1,0 +1,263 @@
+{
+ "date": "2027-01-03",
+ "dest": "Chambord",
+ "cover_spec": "carnet-template/configs/2027-01-03-chambord-cover.json",
+ "cards": [
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1705591933301-cd2bd4acac7b",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "Quand venir",
+   "fr": "« l'hiver » /lee-VAIR/",
+   "en": "open in winter, except 1 January and a few Mondays: check chambord.org",
+   "gr": "Ανοιχτό τον χειμώνα, εκτός 1ης Ιανουαρίου και μερικών Δευτερών",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chateaux-france.fr",
+   "info_url": "https://www.chateaux-france.fr/chambord",
+   "sources": [
+    "https://www.chateaux-france.fr/chambord"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1576871995131-bb6309467ac5",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "En famille",
+   "fr": "« en famille » /ahn fa-MEE-yuh/",
+   "en": "two riddle booklets for ages 7 to 12: one for the castle, one for the gardens",
+   "gr": "Δύο βιβλιαράκια με γρίφους για 7-12 ετών",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1704023521813-aa65e4bb2937?ifyscrop=ch1",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "Arriver tôt",
+   "fr": "« tôt » /TOH/",
+   "en": "last entry 30 minutes before closing time",
+   "gr": "Τελευταία είσοδος 30 λεπτά πριν κλείσει",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chateaux-france.fr",
+   "info_url": "https://www.chateaux-france.fr/chambord",
+   "sources": [
+    "https://www.chateaux-france.fr/chambord"
+   ]
+  },
+  {
+   "cat": "CONSEILS",
+   "img": "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd?ifyscrop=ch2",
+   "license": "Unsplash License",
+   "place": "Le parc",
+   "title": "Se promener",
+   "fr": "« le sentier » /luh sahn-TYAY/",
+   "en": "1,000 hectares of forest and over 20 km of trails are open to walkers",
+   "gr": "1.000 εκτάρια δάσους και πάνω από 20 χλμ. μονοπάτια",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2021/07/plan-promenades-de-Chambord.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2021/07/plan-promenades-de-Chambord.pdf"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1571301092535-61a418b457dd",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "1519",
+   "fr": "« le roi » /luh RWAH/",
+   "en": "King Francis I starts building Chambord in 1519",
+   "gr": "Ο βασιλιάς Φραγκίσκος Α΄ ξεκινά το Σαμπόρ το 1519",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chambord.org",
+   "info_url": "https://www.chambord.org/en/history/",
+   "sources": [
+    "https://www.chambord.org/en/history/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1642245471771-a9e1d1a65236",
+   "license": "Unsplash License",
+   "place": "La lanterne",
+   "title": "L'escalier",
+   "fr": "« l'escalier » /less-ka-LYAY/",
+   "en": "a double-helix staircase: two people climb it at once and never meet",
+   "gr": "Διπλή ελικοειδής σκάλα: δύο άνθρωποι ανεβαίνουν χωρίς να συναντηθούν",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "france.fr",
+   "info_url": "https://www.france.fr/fr/article/chambord-ou-le-genie-de-ses-prouesses-architecturales/",
+   "sources": [
+    "https://www.france.fr/fr/article/chambord-ou-le-genie-de-ses-prouesses-architecturales/"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1704023521813-aa65e4bb2937",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "Léonard de Vinci",
+   "fr": "« le génie » /luh zhay-NEE/",
+   "en": "the staircase is inspired by the work of Leonardo da Vinci",
+   "gr": "Η σκάλα είναι εμπνευσμένη από το έργο του Λεονάρντο ντα Βίντσι",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "UNESCO",
+   "fr": "« le patrimoine » /luh pa-tree-MWAN/",
+   "en": "on the UNESCO World Heritage list since 1981",
+   "gr": "Μνημείο Παγκόσμιας Κληρονομιάς της UNESCO από το 1981",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2019/05/Le-dossier-présentation-2019-hd-compressé.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2019/05/Le-dossier-présentation-2019-hd-compressé.pdf"
+   ]
+  },
+  {
+   "cat": "LIEUX",
+   "img": "https://images.unsplash.com/photo-1705591933301-cd2bd4acac7b?ifyscrop=ch3",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "80 pièces",
+   "fr": "« la pièce » /lah PYESS/",
+   "en": "more than 80 rooms are open to visitors",
+   "gr": "Πάνω από 80 δωμάτια ανοιχτά στο κοινό",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf"
+   ]
+  },
+  {
+   "map": "map-template/out/2027-01-03-chambord-feed.png",
+   "map_config": "configs/2027-01-03-chambord.json"
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1589353454576-481d1c289956",
+   "license": "Unsplash License",
+   "place": "Chambord",
+   "title": "Les énigmes",
+   "fr": "« l'énigme » /lay-NEEGM/",
+   "en": "children solve riddles as they explore the castle",
+   "gr": "Τα παιδιά λύνουν γρίφους εξερευνώντας το κάστρο",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chambord.org",
+   "info_url": "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf",
+   "sources": [
+    "https://cdn1.chambord.org/fr/wp-content/uploads/sites/2/2026/01/doc-appel-Chambord-2026-web.pdf"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1763827827402-0009c76dc0c8",
+   "license": "Unsplash License",
+   "place": "Les terrasses",
+   "title": "Les terrasses",
+   "fr": "« la terrasse » /lah teh-RASS/",
+   "en": "the rooftop terraces: a forest of towers, chimneys and lanterns",
+   "gr": "Οι ταράτσες: δάσος από πύργους και καμινάδες",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chateaux-france.fr",
+   "info_url": "https://www.chateaux-france.fr/chambord",
+   "sources": [
+    "https://www.chateaux-france.fr/chambord"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1571301092535-61a418b457dd?ifyscrop=ch4",
+   "license": "Unsplash License",
+   "place": "Les jardins",
+   "title": "Les jardins",
+   "fr": "« le jardin » /luh zhar-DAN/",
+   "en": "the formal French gardens, restored in 2017",
+   "gr": "Οι γαλλικοί κήποι, αποκατεστημένοι το 2017",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "chambord.org",
+   "info_url": "https://chambord.org/fr/wp-content/uploads/sites/2/2016/11/DOMAINE_CHAMBORD_DOSSIER_PRESENTATION_2017.pdf",
+   "sources": [
+    "https://chambord.org/fr/wp-content/uploads/sites/2/2016/11/DOMAINE_CHAMBORD_DOSSIER_PRESENTATION_2017.pdf"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd?ifyscrop=ch5",
+   "license": "Unsplash License",
+   "place": "Le parc",
+   "title": "Grand comme Paris",
+   "fr": "« le mur » /luh MÜR/",
+   "en": "5,440 hectares inside a 32 km wall: Europe's largest walled park",
+   "gr": "5.440 εκτάρια, τείχος 32 χλμ.: το μεγαλύτερο περιφραγμένο πάρκο της Ευρώπης",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": -1,
+   "info_domain": "chambord.org",
+   "info_url": "https://www.chambord.org/en/history/the-park-of-chambord/fauna-and-flora/",
+   "sources": [
+    "https://www.chambord.org/en/history/the-park-of-chambord/fauna-and-flora/"
+   ]
+  },
+  {
+   "cat": "ACTIVITÉS",
+   "img": "https://images.unsplash.com/photo-1642245471771-a9e1d1a65236?ifyscrop=ch6",
+   "license": "Unsplash License",
+   "place": "La lanterne",
+   "title": "Le jeu de l'escalier",
+   "fr": "« se croiser » /suh krwa-ZAY/",
+   "en": "one on each side: you see each other through the openings, but never meet",
+   "gr": "Ο καθένας από μια πλευρά: βλέπεστε, αλλά δεν συναντιέστε",
+   "cx": 0.5,
+   "cy": 0.5,
+   "angle": 1,
+   "info_domain": "artsandculture.google.com",
+   "info_url": "https://artsandculture.google.com/exhibit/hAISgMXgYCntIA",
+   "sources": [
+    "https://artsandculture.google.com/exhibit/hAISgMXgYCntIA"
+   ]
+  }
+ ]
+}

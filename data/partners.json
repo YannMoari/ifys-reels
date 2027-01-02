@@ -210,6 +210,36 @@
    "ifys_value": "Reel Le diamant noir",
    "status": "identifié",
    "contacted": false
+  },
+  {
+   "name": "Domaine national de Chambord",
+   "type": "monument / domaine",
+   "official_site": "https://www.chambord.org/",
+   "destination": "chambord",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Reels L'escalier magique et Un château plein d'énigmes",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Office de tourisme Blois-Chambord",
+   "type": "office de tourisme",
+   "official_site": "https://www.bloischambord.com/",
+   "destination": "chambord",
+   "marketing_seen": "à analyser",
+   "ifys_value": "Carnet Chambord en famille",
+   "status": "identifié",
+   "contacted": false
+  },
+  {
+   "name": "Maison Tatin (Lamotte-Beuvron)",
+   "type": "restaurant historique",
+   "official_site": "https://www.lamaisontatin.fr",
+   "destination": "chambord",
+   "marketing_seen": "à analyser",
+   "ifys_value": "SAVEURS tarte Tatin (en attente)",
+   "status": "identifié",
+   "contacted": false
   }
  ]
 }

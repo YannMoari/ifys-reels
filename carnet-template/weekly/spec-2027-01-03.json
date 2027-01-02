@@ -1,0 +1,60 @@
+{
+ "date": "2027-01-03",
+ "label": "Du lundi 28 décembre au samedi 2 janvier",
+ "days": [
+  {
+   "day": "Lun 28",
+   "dest": "Bordeaux",
+   "img": "../../stories/2026-12-28/carousel-0900-01.jpg",
+   "latlon": [
+    44.8378,
+    -0.5792
+   ]
+  },
+  {
+   "day": "Mar 29",
+   "dest": "Saint-Malo",
+   "img": "../../stories/2026-12-29/carousel-0900-01.jpg",
+   "latlon": [
+    48.6493,
+    -2.0257
+   ]
+  },
+  {
+   "day": "Mer 30",
+   "dest": "Nice",
+   "img": "../../stories/2026-12-30/carousel-0900-01.jpg",
+   "latlon": [
+    43.7102,
+    7.262
+   ]
+  },
+  {
+   "day": "Jeu 31",
+   "dest": "Vieux-Lyon",
+   "img": "../../stories/2026-12-31/carousel-0900-01.jpg",
+   "latlon": [
+    45.7622,
+    4.8271
+   ]
+  },
+  {
+   "day": "Ven 1er",
+   "dest": "Étretat",
+   "img": "../../stories/2027-01-01/carousel-0900-01.jpg",
+   "latlon": [
+    49.7074,
+    0.2034
+   ]
+  },
+  {
+   "day": "Sam 2",
+   "dest": "Sarlat",
+   "img": "../../stories/2027-01-02/carousel-0900-01.jpg",
+   "latlon": [
+    44.889,
+    1.2165
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "mode": "story",
+ "location": "Chambord · Loir-et-Cher",
+ "series": "EN FAMILLE",
+ "cards": [
+  {"img": "maps/2027-01-03-chambord.png", "after": "scene1", "dur": 2.8}
+ ],
+ "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
+ "hook": {
+  "img": "/tmp/d03/img/1642245471771-a9e1d1a65236.jpg",
+  "src_url": "https://images.unsplash.com/photo-1642245471771-a9e1d1a65236",
+  "l1": "Deux escaliers",
+  "l2": "qui ne se croisent jamais ?",
+  "sub": "Two staircases that never meet? · Δύο σκάλες που δεν συναντιούνται ποτέ;",
+  "dur": 3.8
+ },
+ "scenes": [
+  {"img": "https://images.unsplash.com/photo-1571301092535-61a418b457dd?fm=jpg&q=88&w=2000", "place": "Chambord",
+   "text": "En 1519, François Ier lance le chantier de Chambord",
+   "sub": "In 1519, King Francis I begins building Chambord · Το 1519 ο Φραγκίσκος Α΄ ξεκινά το Σαμπόρ",
+   "expr": {"fr": "le château", "say": "luh sha-TOH", "en": "the castle", "gr": "το κάστρο"}},
+  {"img": "https://images.unsplash.com/photo-1704023521813-aa65e4bb2937?fm=jpg&q=88&w=2000", "place": "Chambord",
+   "text": "Tout le château est construit autour d'un escalier",
+   "sub": "The whole castle is built around one staircase · Όλο το κάστρο χτίστηκε γύρω από μια σκάλα",
+   "expr": {"fr": "l'escalier", "say": "less-ka-LYAY", "en": "the staircase", "gr": "η σκάλα"}},
+  {"img": "https://images.unsplash.com/photo-1642245471771-a9e1d1a65236?fm=jpg&q=88&w=2000", "place": "La lanterne",
+   "text": "Un escalier à double révolution : deux vis l'une dans l'autre",
+   "sub": "A double-helix staircase: two spirals, one inside the other · Δύο έλικες, η μία μέσα στην άλλη"},
+  {"img": "https://images.unsplash.com/photo-1763827827402-0009c76dc0c8?fm=jpg&q=88&w=2000", "place": "Les terrasses",
+   "text": "Deux personnes montent en même temps… sans jamais se croiser",
+   "sub": "Two people climb at the same time… and never meet · Δύο άνθρωποι ανεβαίνουν χωρίς να συναντηθούν",
+   "expr": {"fr": "se croiser", "say": "suh krwa-ZAY", "en": "to cross paths", "gr": "διασταυρώνομαι"}},
+  {"img": "https://images.unsplash.com/photo-1702311009028-4bc992bb1ebd?fm=jpg&q=88&w=2000", "place": "Chambord",
+   "text": "Une idée inspirée de l'œuvre de Léonard de Vinci",
+   "sub": "An idea inspired by Leonardo da Vinci's work · Εμπνευσμένο από το έργο του Λεονάρντο ντα Βίντσι"}
+ ],
+ "end": {
+  "img": "https://images.unsplash.com/photo-1571301092535-61a418b457dd?fm=jpg&q=88&w=2000",
+  "title": "On fait la course ?",
+  "sub": "Shall we race? · Κάνουμε αγώνα;",
+  "chip": "Chambord · Val de Loire",
+  "carnet": "Le Carnet de Chambord · sur notre profil",
+  "small": "IFYS · Discover France"
+ }
+}
