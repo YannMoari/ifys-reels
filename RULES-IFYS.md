@@ -266,9 +266,16 @@ Facebook n'ont pas de voix ; la règle s'y applique dès qu'une narration y est 
 2. On vérifie d'abord la transcription : ouverture présente, rien de sauté, rien d'inventé. Si elle n'est pas fiable, sa note ne compte
    ni pour refuser ni pour accepter.
 3. Transcription non fiable, ou écart de plus de 0,10 entre les deux contrôles : vérification supplémentaire (autre réglage, puis autre modèle).
-4. Toujours pas réglé : NEEDS MANUAL REVIEW. La vidéo n'est pas publiée, Stephanie l'écoute et décide.
+4. Toujours pas réglé : NEEDS MANUAL REVIEW. La vidéo reste bloquée jusqu'à l'approbation écrite de Stephanie (point 6).
 5. Résultats : VOICE CLARITY FAILED, TRANSCRIPTION UNRELIABLE, VALIDATION INCONSISTENT, NEEDS MANUAL REVIEW, VALIDATION PASSED.
-   Seule une vidéo VALIDATION PASSED peut être publiée. Les minimums (0,80 pour la vidéo, 0,85 par phrase) ne baissent pas.
+   Les minimums (0,80 pour la vidéo, 0,85 par phrase) ne baissent pas.
+6. Exception d'approbation manuelle (Stephanie, 02/01/2027). Une vidéo n'est publiée que dans deux cas : VALIDATION PASSED, ou
+   approbation écrite de Stephanie après écoute du fichier final.
+   - Seulement si la validation est incertaine (TRANSCRIPTION UNRELIABLE ou VALIDATION INCONSISTENT). Jamais pour VOICE CLARITY FAILED
+     ni pour un autre refus (photo, licence, musique, format, doublon).
+   - L'approbation vaut pour ce fichier exact (empreinte sha256) et cette plateforme. Vidéo modifiée ou refaite : approbation
+     annulée, validation complète à refaire.
+   - Ses mots, la version et la raison sont notés dans `data/manual-approvals.json` (branche autopilot).
 
 ## 9. Communication avec Stephanie (pas de validation depuis le 21/12)
 - Avant 17:00 : e-mail « IFYS – Programme de demain {jour dd/mm} », pour information.
