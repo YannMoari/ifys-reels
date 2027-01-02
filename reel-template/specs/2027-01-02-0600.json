@@ -11,7 +11,7 @@
  ],
  "music": "/home/claude/ifys-reels/assets/music/folk.mp3",
  "hook": {
-  "img": "/tmp/d02/img/market_bw.jpg",
+  "img": "https://images.unsplash.com/photo-1699102471535-890cce2b2bdd?fm=jpg&q=88&rect=0.097,0.044,0.903,0.912&w=2000",
   "src_url": "https://images.unsplash.com/photo-1699102471535-890cce2b2bdd",
   "l1": "Un marché",
   "l2": "dans une église ?",
